@@ -1305,6 +1305,10 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
     pdoc.querySelector('[data-copy="b1"]').dispatchEvent(new pd.window.MouseEvent('click', { bubbles: true })); await sleep(10);
     ok(/free Nepali party game/.test(copied || '') && /jhapat\.live/.test(copied || ''), 'Copy puts a blurb on the clipboard');
     ok(new JSDOM(html).window.document.querySelector('.foot a[href="press/"]') && sitemap.includes('https://jhapat.live/press/'), 'the footer and the sitemap link the press kit');
+    { const fd = new JSDOM(html).window.document, cr = fd.querySelector('.foot .credit');
+      ok(cr && /Made by Shishir Acharya/.test(cr.textContent) && /Sachin Kafle/.test(cr.textContent) && cr.querySelector('a[href="https://www.tiktok.com/@shishiracharya6"]') && cr.querySelector('a[href="https://www.tiktok.com/@el_sachin0"]') &&
+        /Shishir Acharya/.test(pdoc.querySelector('dl').textContent) && pdoc.querySelector('dl a[href="https://www.tiktok.com/@el_sachin0"]'),
+        'the footer and the press kit say who made it, with both TikToks (v55)'); }
     pd.window.close(); }
 
   console.log(fails ? `\n${fails} FAILED` : '\nall passed');

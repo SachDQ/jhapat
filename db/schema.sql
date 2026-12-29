@@ -1040,3 +1040,22 @@ begin
 end $$;
 revoke execute on function public.tally(jsonb) from public;
 grant execute on function public.tally(jsonb) to anon, authenticated;
+
+-- v58 (30 Dec 2026): word-by-word timing for the karaoke page, tapped in at karaoke/ > Settings > Tap the words in. One row a song:
+-- { line key: [seconds after the line starts, one a word] }. The key is a short code of the line's words (lineKey in lib/words.js), so a
+-- chorus tapped once times every repeat, and timings survive a song's lines being timed again. Anyone reads, editors write. The pages work
+-- without this table: they estimate word times from each line. It doesn't move the catalog stamp.
+create table if not exists public.word_times (
+  song_id    text primary key references public.songs (id) on update cascade on delete cascade,
+  times      jsonb not null default '{}'::jsonb check (jsonb_typeof(times) = 'object' and length(times::text) < 60000),
+  updated_at timestamptz not null default now()
+);
+alter table public.word_times enable row level security;
+grant select on public.word_times to anon, authenticated;                       -- spelled out: Supabase may not expose a new table by itself
+grant insert, update, delete on public.word_times to authenticated;
+drop policy if exists "read word times" on public.word_times;
+create policy "read word times" on public.word_times for select using (true);
+drop policy if exists "edit word times" on public.word_times;
+create policy "edit word times" on public.word_times for all to authenticated using (public.is_editor()) with check (public.is_editor());
+drop trigger if exists word_times_touch on public.word_times;
+create trigger word_times_touch before update on public.word_times for each row execute function public.touch();

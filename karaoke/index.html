@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F0B1E">
+<meta name="robots" content="noindex">
+<title>Jhapat Karaoke · sing Nepali songs</title>
+<meta name="description" content="Sing along to over 1,300 Nepali songs: every word lights up as it's sung, with its emoji, and a tap tells you what it means in English.">
+<meta property="og:title" content="Jhapat Karaoke">
+<meta property="og:description" content="Sing Nepali songs. Every word lights up with its emoji; tap one for its English.">
+<meta property="og:image" content="https://jhapat.live/img/og.jpg">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/icon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="../lib/look.css?v=58">
+<style>
+/* A Nepali night concert: the video is the big screen at the back, the words are out front, and the crowd jumps on every word.
+   Nothing ever sits over the video. Everything that moves is transform or opacity and stops for anyone who turned motion down. */
+body{overflow-x:hidden}
+#show{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden;position:relative}
+.bar{display:flex;align-items:center;gap:8px;padding:4px 10px 8px;flex:none;position:relative;z-index:3}
+.bar .t{min-width:0;flex:1;text-align:center}
+.bar b{font:400 19px/1.15 var(--display);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar span{color:var(--muted);font-size:13.5px;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ico{width:46px;height:46px;flex:none;border-radius:14px;border:1px solid var(--line-2);background:var(--raise);cursor:pointer;font-size:19px;display:grid;place-items:center;padding:0}
+.ico:active{transform:scale(.94)}
+.tv{flex:none;position:relative;z-index:3;width:100%;margin:0 auto}
+.tv .screen{border-radius:0;border-width:1px 0;box-shadow:0 0 46px rgba(255,138,0,.28)}
+.tv .taphint{margin:8px 12px 0}
+
+/* the stage */
+.stage{flex:1;min-height:0;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;isolation:isolate}
+.sky{position:absolute;inset:0;z-index:-3;background:radial-gradient(90% 70% at 50% 100%,#43206B 0,#1D1240 48%,var(--bg) 100%)}
+.sky::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 22%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 32% 9%,#fff 0 1.2px,transparent 1.8px),radial-gradient(circle at 57% 26%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 78% 12%,#fff 0 1.3px,transparent 1.9px),radial-gradient(circle at 91% 31%,#fff 0 1px,transparent 1.6px),radial-gradient(circle at 44% 40%,#fff 0 1px,transparent 1.5px);animation:twinkle 3.4s ease-in-out infinite;opacity:.8}
+.beam{position:absolute;z-index:-2;bottom:-6%;left:50%;width:150vmax;height:120%;margin-left:-75vmax;transform-origin:50% 100%;mix-blend-mode:screen;opacity:.6;pointer-events:none;-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 92%);mask-image:linear-gradient(to top,#000 10%,transparent 92%)}
+.beam.a{left:8%;background:conic-gradient(from -12deg at 50% 100%,transparent,rgba(255,210,94,.5) 12deg,transparent 24deg);animation:sweepA 7s ease-in-out infinite alternate}
+.beam.b{left:92%;background:conic-gradient(from -12deg at 50% 100%,transparent,rgba(255,90,110,.5) 12deg,transparent 24deg);animation:sweepB 8.5s ease-in-out infinite alternate}
+.beam.c{background:conic-gradient(from -10deg at 50% 100%,transparent,rgba(126,170,255,.42) 10deg,transparent 20deg);animation:sweepC 11s ease-in-out infinite alternate}
+@keyframes sweepA{from{transform:rotate(6deg)}to{transform:rotate(38deg)}}
+@keyframes sweepB{from{transform:rotate(-38deg)}to{transform:rotate(-4deg)}}
+@keyframes sweepC{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.stage.beat .beam{opacity:.95}
+.beam{transition:opacity .18s}
+.hills{position:absolute;z-index:-1;left:0;right:0;bottom:58px;height:74px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 72' preserveAspectRatio='none'%3E%3Cpath d='M0 72V50l40-16 30 12 50-34 30 18 25-8 40 26 45-22 30 12 40-30 40 26 30-6 45 24 45-28 30 12 40-6 40 20v22z' fill='%23241B47'/%3E%3Cpath d='M106 21.5 120 12l14 8.4-6-1.4-5 4-6-3-5 3zM316 18.5 330 8l14 9.1-6-1.1-5 4-6-4-6 4zM480 30.2l10-6.2 10 4h-5l-4 3-5-2z' fill='%23FFF4E0' fill-opacity='.9'/%3E%3C/svg%3E") center bottom/600px 72px repeat-x;opacity:.9}
+.hills::after{content:"";position:absolute;left:0;right:0;top:100%;height:100px;background:linear-gradient(#241B47,#150F2D)}
+.crowd{position:absolute;z-index:0;left:0;right:0;bottom:4px;display:flex;justify-content:space-around;font-size:34px;line-height:1.2;pointer-events:none;filter:saturate(1.05)}
+.crowd i{font-style:normal;display:block;animation:bob 1.1s ease-in-out infinite;animation-delay:calc(var(--i)*-.17s)}
+.crowd i.jump{animation:jump .38s cubic-bezier(.3,1.5,.5,1)}
+@keyframes bob{50%{transform:translateY(-5px) rotate(4deg)}}
+@keyframes jump{40%{transform:translateY(-26px) rotate(-10deg) scale(1.12)}}
+.idle .crowd i{animation-duration:2.6s}
+
+/* the words */
+.lines{position:relative;z-index:1;padding:6px 12px 62px;text-align:center}
+.line{display:flex;flex-wrap:wrap;justify-content:center;gap:.2em .34em;font-size:var(--fs,34px);line-height:1.24}
+.line.now{min-height:2.6em;align-content:center;animation:stepup .34s cubic-bezier(.2,.9,.3,1.15)}
+@keyframes stepup{from{transform:translateY(.95em) scale(.72);opacity:.45}}
+.line.next{font-size:max(17px,calc(var(--fs,34px)*.56));opacity:.62;margin-top:14px;pointer-events:none}
+.kw{border:0;background:none;padding:0 .06em;cursor:pointer;display:inline-grid;justify-items:center;position:relative;border-radius:12px;line-height:1.2;max-width:100%}
+.kw .e{font-size:.82em;line-height:1.15;height:1.15em;transition:transform .12s}
+.kw .d{font-family:var(--body);font-weight:800;padding:.06em .02em 0;background:linear-gradient(90deg,var(--gold-fill),var(--gold) 0) 0 0/var(--p,0%) 100% no-repeat,linear-gradient(var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 rgba(15,11,30,.9)) drop-shadow(0 0 10px rgba(15,11,30,.8))}
+.kw .rm{font:600 max(12.5px,.4em)/1.2 var(--body);color:var(--muted)}
+.kw .en{font:700 max(12px,.36em)/1.2 var(--body);color:var(--gold);max-width:13ch}
+.kw.hit .d{animation:hit .34s cubic-bezier(.3,1.8,.5,1)}
+.kw.hit .e{animation:hop .5s cubic-bezier(.3,1.6,.5,1)}
+.kw.done .rm{color:var(--gold)}
+@keyframes hit{45%{transform:scale(1.17) rotate(-2deg)}}
+@keyframes hop{40%{transform:translateY(-.55em) scale(1.45) rotate(9deg)}}
+.fly{position:absolute;z-index:0;font-size:38px;pointer-events:none;animation:rise 2.6s ease-out forwards}
+@keyframes rise{0%{transform:translate(-50%,0) scale(.5);opacity:0}15%{opacity:.95}100%{transform:translate(calc(-50% + var(--x,0px)),-46vh) scale(1.5) rotate(var(--r,0deg));opacity:0}}
+.gapnote{display:grid;justify-items:center;gap:10px;min-height:110px;align-content:center}
+.gapnote .band{font-size:46px;line-height:1.1;display:flex;gap:10px}
+.gapnote .band i{font-style:normal;display:block;animation:bob .72s ease-in-out infinite;animation-delay:calc(var(--i)*-.2s)}
+.count{display:flex;gap:12px;height:20px}
+.count i{width:18px;height:18px;border-radius:50%;background:var(--line-2);transition:background .15s,transform .15s}
+.count i.on{background:var(--gold-fill);transform:scale(1.25);box-shadow:0 0 16px var(--gold-fill)}
+
+.keys{flex:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;padding:8px 10px calc(10px + env(safe-area-inset-bottom,0px));position:relative;z-index:3;background:var(--bg);border-top:1px solid var(--line);width:100%;max-width:720px;margin:0 auto}
+.keys .btn{padding:8px 4px;font-size:14px;min-height:50px}
+
+/* picking a song */
+#pick{position:relative}
+.pickhead{display:flex;align-items:center;gap:10px;padding:12px 0 6px}
+.pickhead img{width:66px;height:48px;margin:-4px 0 -4px -6px}
+.pickhead h1{font-size:32px}
+.lede{color:var(--muted);margin:0 0 12px;max-width:46ch}
+.lists{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;margin-right:-16px;padding-right:16px;scrollbar-width:none}
+.lists::-webkit-scrollbar{display:none}
+.lists .btn{flex:none;white-space:nowrap;border-radius:999px;padding:9px 15px}
+.songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:12px}
+.sg{border:1px solid var(--line);background:var(--surface);border-radius:16px;overflow:hidden;padding:0 0 10px;text-align:left;cursor:pointer;transition:transform .16s,border-color .16s;min-width:0}
+.sg img,.sg .no{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--raise);display:block}
+.sg b{display:block;padding:9px 11px 0;line-height:1.22;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sg span{display:block;padding:2px 11px 0;color:var(--muted);font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg:hover{transform:translateY(-4px) rotate(-.6deg);border-color:var(--gold-fill)}
+.sg:active{transform:scale(.97)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.empty{padding:26px 6px;text-align:center;color:var(--muted)}
+
+/* settings, and tapping the words in */
+.set{display:grid;gap:14px}
+.set h2{font-size:21px;padding-right:44px}
+.set .lab{font-weight:700;margin-bottom:6px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
+.seg .btn{padding:9px 6px;font-size:14px}
+.nudge{display:flex;align-items:center;gap:10px}
+.nudge output{min-width:9ch;text-align:center;font-weight:700}
+#tapper{padding:10px 12px 12px;display:grid;gap:10px;align-content:center;text-align:center;position:relative;z-index:1}
+#tapper .tws{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;font-size:26px;font-weight:800}
+#tapper .tws span{padding:3px 11px;border-radius:12px;background:var(--raise);border:2px solid transparent}
+#tapper .tws .hit{background:var(--gold-fill);color:var(--gold-ink)}
+#tapper .tws .want{border-color:var(--gold-fill)}
+#tapper .big{min-height:104px;font-size:32px;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.meter{height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--gold-fill)}
+
+@media (min-width:900px) and (min-height:560px){
+  .tv{width:min(56vw,calc(39vh*16/9))} .tv .screen{border-radius:18px;border-width:1px}
+  .bar{padding:8px 20px} .bar b{font-size:24px}
+  .lines{padding-bottom:80px} .crowd{font-size:46px;bottom:6px} .hills{bottom:74px;height:110px;background-size:900px 110px}
+}
+@media (max-height:620px) and (min-width:600px){ /* a phone on its side: the video on the left, the words on the right */
+  #show{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);grid-template-rows:auto 1fr auto}
+  .bar{grid-column:1/-1;padding:2px 10px} .tv{align-self:center} .stage{grid-row:2/4;grid-column:2} .keys{grid-column:1;border:0} .lights{display:none}
+}
+@media (max-height:700px) and (max-width:599px){.crowd{font-size:26px}.lines{padding-bottom:44px}.hills{bottom:38px}.keys .btn{min-height:46px}}
+@media (prefers-reduced-motion:reduce){.fly,.beam{display:none}}
+</style>
+</head>
+<body>
+<button class="btn primary" id="update" data-act="reload" hidden></button>
+<div id="pick">
+  <div class="lights" aria-hidden="true"></div>
+  <div class="wrap" style="max-width:1080px">
+    <header class="pickhead"><a href="../" aria-label="Jhapat, the game"><img src="../img/jhapat-mark.webp" width="66" height="48" alt=""></a><h1>Karaoke</h1></header>
+    <div class="dhaka" aria-hidden="true"></div>
+    <p class="lede" style="margin-top:14px">Every word lights up as it’s sung. Tap one to see what it means.</p>
+    <div class="row2"><div><label class="sr" for="q">Find a song</label><input class="field" type="search" id="q" placeholder="Find a song or artist" autocomplete="off"></div><button class="btn primary" data-act="any">🎲 Surprise me</button></div>
+    <div class="lists" id="lists" role="group" aria-label="Playlists"></div>
+    <div id="songs"><p class="empty">Getting the songs…</p></div>
+  </div>
+</div>
+<div id="show" class="idle" hidden>
+  <div class="lights" aria-hidden="true"></div>
+  <div class="bar"><button class="ico" data-act="songs" aria-label="Pick another song">♫</button><div class="t"><b id="sTitle"></b><span id="sArtist"></span></div><button class="ico" data-act="settings" aria-label="Settings">⚙️</button></div>
+  <div class="tv"><div class="screen"><div id="yt"></div><div class="tapring" id="ring" hidden></div></div><p class="taphint" id="hint" hidden></p></div>
+  <div class="stage" id="stage">
+    <div class="sky" aria-hidden="true"></div><div class="beam a" aria-hidden="true"></div><div class="beam b" aria-hidden="true"></div><div class="beam c" aria-hidden="true"></div><div class="hills" aria-hidden="true"></div>
+    <div class="lines" id="lines"></div>
+    <div id="tapper" hidden></div>
+    <div class="crowd" id="crowd" aria-hidden="true"></div>
+  </div>
+  <div class="keys" id="keys">
+    <button class="btn" data-act="prev" aria-label="Line before">⏮</button>
+    <button class="btn primary" data-act="play" id="playBtn">▶ Sing</button>
+    <button class="btn" data-act="next" aria-label="Next line">⏭</button>
+    <button class="btn" data-act="slow" id="slowBtn" aria-pressed="false">🐢 Slow</button>
+    <button class="btn" data-act="full" id="fullBtn" aria-label="Full screen">⛶ Full</button>
+  </div>
+</div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="../lib/words.js?v=58"></script>
+<script src="../lib/songs.js?v=58"></script>
+<script>
+(() => {
+'use strict';
+const VERSION = 58; // `npm run bump` raises it with the other pages
+const W = window.JWords, J = window.JSongs, esc = J.esc, $ = s => document.querySelector(s);
+const KEY = 'jhapat.karaoke', TAPS = 'jhapat.taps';
+const LAG = 0.12;                              // seconds between a word being sung and the tap landing, when you're tapping along in time
+const CROWD = ['🕺', '💃', '🐯', '🥁', '👏', '🎺', '💃', '🕺', '🪈'], BAND = ['🥁', '🪈', '🎻', '🎺'];
+
+/* ---------- kept on this phone ---------- */
+const S = (() => { const d = { script: 'both', en: false, nudge: {}, last: [] }; try { return Object.assign(d, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { return d; } })();
+const taps = (() => { try { return JSON.parse(localStorage.getItem(TAPS) || '{}') || {}; } catch (e) { return {}; } })(); // { songId: { lineKey: [seconds after the line starts, …] } }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); localStorage.setItem(TAPS, JSON.stringify(taps)); } catch (e) {} };
+let toastT = null;
+function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 3800); }
+
+/* ---------- picking a song ---------- */
+let B = null, CAT = null, q = '', list = 'all', shown = 48, route = null;
+const byId = id => CAT && CAT.songs.find(s => s.id === id);
+function songsIn() { const p = CAT.playlists.find(x => x.id === list); return list === 'last' ? S.last.map(byId).filter(Boolean) : p ? p.songs.map(byId).filter(Boolean) : CAT.songs; }
+function renderPick() {
+  if (!CAT) return;
+  const L = [['all', 'All songs']].concat(S.last.length ? [['last', 'Sung lately']] : [], CAT.playlists.filter(p => p.songs.length).map(p => [p.id, p.name]));
+  $('#lists').innerHTML = L.map(([id, n]) => '<button class="btn" data-act="list" data-arg="' + esc(id) + '" aria-pressed="' + (id === list) + '">' + esc(n) + '</button>').join('');
+  renderSongs();
+}
+function renderSongs() {
+  const L = J.find(q ? CAT.songs : songsIn(), q);
+  $('#songs').innerHTML = L.length ? '<div class="songs">' + L.slice(0, shown).map(s => { const c = J.cover(s); return '<button class="sg" data-act="open" data-arg="' + esc(s.id) + '">' + (c ? '<img src="' + c + '" alt="" loading="lazy" width="320" height="180">' : '<span class="no"></span>') + '<b>' + esc(s.title) + '</b><span>' + esc(s.artist || '') + '</span></button>'; }).join('') + '</div>' +
+    (L.length > shown ? '<button class="btn wide" style="margin-top:14px" data-act="more">Show more</button>' : '') : '<p class="empty">No song by that name in Jhapat yet.</p>';
+}
+
+/* ---------- the song on stage ---------- */
+let cur = null, tube = null; // cur: { s, L (lines with timed words), at, w, vi, mode: 'sing' | 'tap', tap }
+const vid = () => cur && cur.s.videos[cur.vi], off = () => (vid() ? vid().offset : 0) + (cur ? S.nudge[cur.s.id] || 0 : 0), now = () => tube.time() - off();
+function needTube() {
+  if (tube) return;
+  tube = J.tube('yt', {
+    state(st) { const on = st === 1 || st === 3; $('#playBtn').textContent = on ? '⏸ Pause' : '▶ Sing'; $('#show').classList.toggle('idle', st !== 1); if (st === 1) { awake(); if (cur && cur.over) { cur.over = false; cur.at = -2; } } if (st === 0 && cur) ended(); },
+    tap(m) { $('#hint').hidden = $('#ring').hidden = !m; if (m) $('#hint').textContent = m; },
+    error(c) { if (!cur) return; if (c !== 'net' && cur.vi < cur.s.videos.length - 1) { cur.vi++; tube.load(vid().yt, 0, true); toast('That upload won’t play here, so it switched to another one.'); } else toast(c === 'net' ? 'YouTube didn’t load. Check your connection.' : 'This song’s video won’t play here. Pick another song.'); }
+  });
+}
+let lock = null; async function awake() { try { if (!lock && navigator.wakeLock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); } } catch (e) {} }
+function ready(s) { // every line with its words timed and looked up; taps kept on this phone win over the database's
+  const L = W.timeline(s.lines, Object.assign({}, s.times, taps[s.id]));
+  L.forEach(l => { l.dev = W.isDev(l.x); l.words.forEach(o => { const b = W.bare(o.w); o.r = /\p{L}/u.test(b) ? B.look(b, l.dev) : null; o.rm = W.isDev(b) ? (o.r && o.r.roman) || W.roman(b) : ''; }); });
+  return L;
+}
+async function openSong(id, play) {
+  if (cur && cur.s.id === id) return;
+  const c = byId(id); $('#pick').hidden = true; $('#show').hidden = false; hideSheet(); $('#tapper').hidden = true; $('#lines').hidden = false; $('#keys').hidden = false;
+  $('#sTitle').textContent = c ? c.title : ''; $('#sArtist').textContent = c ? c.artist || '' : ''; $('#lines').innerHTML = '<p class="empty">Getting the words…</p>'; if (tube) tube.pause();
+  cur = null; needTube(); const s = await J.song(id); if (route !== id) return;
+  if (!s) { $('#lines').innerHTML = '<p class="empty">Couldn’t reach Jhapat’s database.</p><button class="btn" data-act="retry" style="margin:auto">Try again</button>'; return; }
+  cur = { s, L: ready(s), at: -2, w: -1, vi: 0, mode: 'sing', gap: null }; $('#sTitle').textContent = s.title; $('#sArtist').textContent = s.artist;
+  S.last = [id].concat(S.last.filter(x => x !== id)).slice(0, 24); save();
+  if (vid()) tube.load(vid().yt, 0, !!play); else toast('This song has no video in Jhapat.');
+  if (!cur.L.length) $('#lines').innerHTML = '<p class="empty">This one has no timed lyrics yet, so there’s nothing to follow. Pick another?</p>'; else paint(-1);
+}
+function leave() { if (tube) tube.pause(); cur = null; $('#show').hidden = true; $('#pick').hidden = false; hideSheet(); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); renderPick(); window.scrollTo(0, 0); }
+
+/* drawing the words */
+const wide = () => window.innerWidth >= 900;
+function size(l) { const w = Math.min($('#stage').clientWidth || window.innerWidth, 1200) - 24, n = Math.max(8, l.x.length + l.words.length); return Math.round(Math.max(27, Math.min(wide() ? 68 : 46, w * (wide() ? 1.8 : 2.5) / n, wide() ? $('#stage').clientHeight / 5.1 || 68 : 46))); }
+function wordHTML(o, i, j) {
+  const both = S.script === 'both', rom = S.script === 'roman' && o.rm;
+  return '<button class="kw" data-act="say" data-arg="' + i + ':' + j + '" data-j="' + j + '"><span class="e">' + ((o.r && o.r.emoji) || '') + '</span><span class="d">' + esc(rom ? W.bare(o.rm) || o.w : o.w) + '</span>' + (both && o.rm ? '<span class="rm">' + esc(o.rm) + '</span>' : '') + (S.en ? '<span class="en">' + esc(o.r ? o.r.short : '') + '</span>' : '') + '</button>';
+}
+const lineHTML = (l, cls) => '<div class="line ' + cls + '" style="--fs:' + size(l) + 'px">' + l.words.map((o, j) => wordHTML(o, l.i, j)).join('') + '</div>';
+const nextSung = i => { for (let k = i + 1; k < cur.L.length; k++) if (cur.L[k].x) return cur.L[k]; return null; };
+function paint(i) { // line i out front with the next one under it; a gap in the singing shows the band and counts the singer in
+  cur.at = i; cur.w = -1; const l = cur.L[i], n = nextSung(i), box = $('#lines');
+  if (!l || !l.x || cur.gap) { box.innerHTML = '<div class="gapnote"><div class="band" aria-hidden="true">' + BAND.map((b, k) => '<i style="--i:' + k + '">' + b + '</i>').join('') + '</div><div class="count" id="count" aria-hidden="true"><i></i><i></i><i></i></div></div>' + (n ? lineHTML(n, 'next') : ''); box.querySelectorAll('.line').forEach(even); return; }
+  box.innerHTML = lineHTML(l, 'now') + (n ? lineHTML(n, 'next') : ''); box.querySelectorAll('.line').forEach(even);
+}
+function even(el) { // a line that wraps gets rows of about the same length, not one word left over
+  const ws = [...el.children].map(x => x.offsetWidth), room = el.clientWidth, gap = parseFloat(el.style.getPropertyValue('--fs')) * (el.classList.contains('next') ? 0.19 : 0.34), sum = ws.reduce((a, b) => a + b + gap, 0); if (!room || sum <= room) return;
+  const rows = Math.ceil(sum / room); for (let w = sum / rows; w < room; w += room / 24) { let n = 1, x = 0; for (const k of ws) { if (x && x + k > w) { n++; x = 0; } x += k + gap; } if (n <= rows) { el.style.maxWidth = Math.ceil(w + 2) + 'px'; el.style.marginInline = 'auto'; return; } }
+}
+const crowd = $('#crowd');
+function fillCrowd() { const n = wide() ? 14 : 8; crowd.innerHTML = Array.from({ length: n }, (_, i) => '<i style="--i:' + i + '">' + CROWD[i % CROWD.length] + '</i>').join(''); }
+function beat(em, from) { // a word is sung: the crowd jumps, the lights lift, its emoji floats up
+  if (J.reduced()) return;
+  const st = $('#stage'); st.classList.add('beat'); clearTimeout(beat.t); beat.t = setTimeout(() => st.classList.remove('beat'), 160);
+  const k = crowd.children, el = k[Math.floor(Math.random() * k.length)]; if (el) { el.classList.remove('jump'); void el.offsetWidth; el.classList.add('jump'); setTimeout(() => el.classList.remove('jump'), 400); }
+  if (!em || document.querySelectorAll('.fly').length > 9) return;
+  const r = from.getBoundingClientRect(), s = st.getBoundingClientRect(), f = document.createElement('span'); f.className = 'fly'; f.textContent = em;
+  f.style.left = (r.left + r.width / 2 - s.left) + 'px'; f.style.top = (from.parentNode.getBoundingClientRect().top - s.top - 8) + 'px'; // from above the line, so it never crosses the words
+  f.style.setProperty('--x', Math.round(Math.random() * 120 - 60) + 'px'); f.style.setProperty('--r', Math.round(Math.random() * 50 - 25) + 'deg');
+  st.appendChild(f); setTimeout(() => f.remove(), 2650);
+}
+const lineAt = t => { const L = cur.L; let a = -1; for (let i = 0; i < L.length && L[i].t <= t + 0.06; i++) a = i; return a; };
+function tick() {
+  if (cur && tube && cur.L.length) { if (cur.mode === 'tap') tapTick(); else singTick(now()); }
+  requestAnimationFrame(tick);
+}
+function singTick(t) {
+  if (cur.over) return;                                                                                          // the song has ended: well done, and what next
+  let i = lineAt(t); const l = cur.L[i], last = l && l.words[l.words.length - 1], n = nextSung(i), resting = !l || !l.x || (last && t > last.e + 0.8 && (!n || n.t - last.e > 4.5)); // 4.5 s or more without singing is a gap
+  if (n && !resting && n.t - t < 0.35 && last && t > last.e) i = n.i;                                                                                     // the next line steps up just before it's sung
+  if (i !== cur.at || !!resting !== !!cur.gap) { cur.gap = resting; paint(i); }
+  if (resting) { const c = $('#count'); if (c && n) { const left = n.t - t; [...c.children].forEach((d, k) => d.classList.toggle('on', left <= 3 - k && left > 0)); } return; }
+  const line = cur.L[cur.at]; if (!line) return;
+  const box = document.querySelector('.line.now'); if (!box) return;
+  line.words.forEach((o, j) => { const el = box.children[j]; if (!el) return; const p = t <= o.s ? 0 : t >= o.e ? 100 : Math.round((t - o.s) / Math.max(0.05, o.e - o.s) * 100);
+    if (el.p !== p) { el.p = p; el.querySelector('.d').style.setProperty('--p', p + '%'); }
+    if (p === 100) el.classList.add('done'); else el.classList.remove('done');
+    if (t >= o.s && t < o.e && cur.w !== j) { cur.w = j; if (tube.playing()) { el.classList.add('hit'); beat(o.r && o.r.emoji, el); } } });
+}
+function ended() { if (cur.mode === 'tap') { tapDone(); return; } cur.over = true; J.burst(['🎉', '🎤', '🐯', '✨', '👏'], null, 26, 1.6); cur.gap = true; $('#lines').innerHTML = '<div class="gapnote"><h1>स्याबास! 👏</h1><div class="row" style="justify-content:center"><button class="btn primary big" data-act="again">Again</button><button class="btn big" data-act="any">🎲 Another</button></div></div>'; }
+function jump(d) { if (!cur || !cur.L.length) return; const L = cur.L, t = now(); let i = lineAt(t + (d < 0 ? -1.2 : 0)) + (d > 0 ? 1 : 0); while (L[i] && !L[i].x) i += d; const l = L[i] || (d < 0 ? L[0] : null); if (l) { cur.over = false; tube.seek(l.t + off() - 0.8); } }
+
+/* ---------- a word's meaning ---------- */
+let sheetT = null;
+function wordSheet(i, j) {
+  const o = cur.L[i].words[j], b = W.bare(o.w), r = o.r, form = r && (r.ends.length || ((r.verb || r.given) && W.fold(b) !== W.fold(r.base)));
+  $('#sheet').innerHTML = '<button class="x" data-act="hide" aria-label="Close">✕</button><div class="head"><span class="em">' + ((r && r.emoji) || '💬') + '</span><div><div class="nw">' + esc(b) + '</div><div class="muted">' + esc(o.rm) + '</div></div></div><p class="mean">' + esc(r ? (form ? r.mean : r.baseMean) : cur.L[i].dev && !W.isDev(b) ? 'An English word' : 'No meaning in the word bank yet') + '</p>' +
+    (form ? '<div class="parts"><span><b>' + esc(r.base) + '</b> ' + esc(r.baseMean) + '</span>' + r.ends.map(e => '<span><b>+ ' + esc(e.x) + '</b> ' + esc(e.m) + '</span>').join('') + '</div>' : '') + '<div class="row" style="margin-top:12px"><button class="btn" data-act="hear" data-arg="' + i + '">↩ Sing that line again</button></div>';
+  $('#sheet').hidden = false; clearTimeout(sheetT); sheetT = setTimeout(hideSheet, 9000);
+}
+function hideSheet() { $('#sheet').hidden = true; clearTimeout(sheetT); }
+const seg = (act, opts, on) => '<div class="seg">' + opts.map(([v, n]) => '<button class="btn" data-act="' + act + '" data-arg="' + v + '" aria-pressed="' + (String(v) === String(on)) + '">' + n + '</button>').join('') + '</div>';
+function settings() {
+  const n = cur ? S.nudge[cur.s.id] || 0 : 0, done = cur && cur.L.filter(l => l.x && l.tapped).length, all = cur ? cur.L.filter(l => l.x).length : 0;
+  $('#sheet').innerHTML = '<button class="x" data-act="hide" aria-label="Close">✕</button><div class="set"><h2>Settings</h2><div><p class="lab">Letters</p>' + seg('script', [['dev', 'नेपाली'], ['both', 'Both'], ['roman', 'Roman']], S.script) + '</div><div><p class="lab">English under every word</p>' + seg('en', [['0', 'Only when I tap'], ['1', 'Always']], S.en ? 1 : 0) + '</div>' +
+    (cur && all ? '<div><p class="lab">Words early or late on this song?</p><div class="nudge"><button class="btn" data-act="nudge" data-arg="-0.1">Sooner</button><output>' + (n ? Math.abs(n).toFixed(1) + ' s ' + (n < 0 ? 'sooner' : 'later') : 'On time') + '</output><button class="btn" data-act="nudge" data-arg="0.1">Later</button></div></div>' +
+      '<div><p class="lab">Word-by-word timing</p><p class="muted small" style="margin-bottom:8px">' + (done === all ? 'Every line of this song is tapped in.' : done ? done + ' of ' + all + ' lines are tapped in; the rest are estimates.' : 'Estimated from each line’s timing. Tap along once to make it exact.') + '</p><button class="btn wide" data-act="tapOn">' + (done ? 'Tap it again' : 'Tap the words in') + '</button></div>' : '') + '</div>';
+  $('#sheet').hidden = false; clearTimeout(sheetT);
+}
+
+/* ---------- tapping the words in ----------
+   Play the song and tap once as each word starts. A line that comes back later (a chorus) is tapped once and copied to every repeat, and
+   playing skips ahead over parts that are done. Words missed at the end of a line are spread over what's left of it, and the line is offered
+   again at the end. Saved on this phone at once; an editor signed in at the studio saves it for everyone. */
+function tapStart(only) {
+  hideSheet(); const uniq = new Map(); cur.L.forEach(l => { if (l.x && !uniq.has(l.key)) uniq.set(l.key, l); });
+  cur.mode = 'tap'; cur.tap = { uniq, todo: new Set(only || uniq.keys()), got: {}, rough: new Set(), line: null, hits: [], n: (only || [...uniq.keys()]).length };
+  if (!only) tube.rate(0.75); $('#lines').hidden = true; $('#keys').hidden = true; $('#tapper').hidden = false; $('#crowd').hidden = true; tapPaint(); tapGo();
+}
+const tapNext = t => cur.L.find(l => l.x && cur.tap.todo.has(l.key) && l.t > t - 0.2) || cur.L.find(l => l.x && cur.tap.todo.has(l.key));
+function tapGo() { const l = tapNext(now()); if (!l) { tapDone(); return; } if (Math.abs(now() - l.t) > 3.2 || now() > l.t) tube.seek(l.t + off() - 2.2); tube.play(); cur.hold = Date.now() + 700; }
+function tapTick() {
+  const T = cur.tap; if (!T || T.over || Date.now() < (cur.hold || 0)) return; const t = now();
+  if (!T.line) { const l = tapNext(t); if (!l) { tapDone(); return; } if (T.wait !== l.i) { T.wait = l.i; tapPaint(); } if (t >= l.t - 0.45 && t < l.t + 1.2) { T.line = l; T.hits = []; tapPaint(); } else if (t > l.t + 1.2 || l.t - t > 6) tapGo(); return; }
+  const l = T.line, end = l.i + 1 < cur.L.length ? cur.L[l.i + 1].t : l.end; if (t > end + 0.25) lineDone(true);
+}
+function hit() {
+  const T = cur && cur.tap; if (!T || T.over) return; if (!tube.playing()) { tube.play(); return; }
+  if (!T.line) { const l = tapNext(now()); if (l && l.t - now() < 1) { T.line = l; T.hits = []; } else return; }
+  const at = Math.round((now() - LAG * tube.rate() - T.line.t) * 100) / 100, prev = T.hits[T.hits.length - 1]; T.hits.push(Math.max(prev == null ? -0.3 : prev + 0.05, at));
+  if (navigator.vibrate) navigator.vibrate(12); if (T.hits.length >= T.line.words.length) lineDone(false); else tapPaint();
+}
+function lineDone(late) { // keep this line's taps; words missed are spread over the rest of the line
+  const T = cur.tap, l = T.line, n = l.words.length, h = T.hits.slice(); T.line = null; T.hits = []; T.wait = null;
+  if (!h.length) { T.rough.add(l.key); T.todo.delete(l.key); tapPaint(); return; }
+  if (h.length < n) { const from = h[h.length - 1], end = Math.max(from + 0.3, l.end - l.t - 0.2), step = (end - from) / (n - h.length + 1); while (h.length < n) h.push(Math.round((h[h.length - 1] + step) * 100) / 100); T.rough.add(l.key); }
+  T.got[l.key] = h; T.todo.delete(l.key); tapPaint(); if (!T.todo.size) setTimeout(() => { if (cur && cur.tap === T) tapDone(); }, 600);
+}
+function tapPaint() {
+  const T = cur.tap, l = T.line || (cur.L[T.wait] || null), done = T.n - T.todo.size;
+  $('#tapper').innerHTML = '<div class="meter"><i style="width:' + Math.round(done / T.n * 100) + '%"></i></div><p class="muted">' + (T.line ? 'Tap as each word starts' : l ? 'Next line coming up…' : 'Getting ready…') + ' · ' + done + ' of ' + T.n + ' lines</p><div class="tws">' + (l ? l.words.map((o, j) => '<span class="' + (T.line && j < T.hits.length ? 'hit' : T.line && j === T.hits.length ? 'want' : '') + '">' + esc(W.bare(o.w) || o.w) + '</span>').join('') : '') + '</div>' +
+    '<button class="btn primary big wide" id="tapBtn">TAP</button><div class="row" style="justify-content:center"><button class="btn" data-act="tapRedo">↩ Line again</button><button class="btn" data-act="tapRate">' + tube.rate() + '× speed</button><button class="btn" data-act="tapStop">Stop</button></div>';
+}
+function tapRedo() { const T = cur.tap; let l = T.line; if (!l || !T.hits.length) { const keys = Object.keys(T.got); const k = keys[keys.length - 1]; if (k) { l = T.uniq.get(k); delete T.got[k]; T.todo.add(k); T.rough.delete(k); } } T.line = null; T.hits = []; T.wait = null; if (l) { tube.seek(l.t + off() - 2.2); tube.play(); cur.hold = Date.now() + 700; } tapPaint(); }
+function tapDone() {
+  const T = cur.tap; if (!T || T.over) return; T.over = true; tube.pause(); tube.rate(1); const n = Object.keys(T.got).length;
+  if (n) { taps[cur.s.id] = Object.assign({}, taps[cur.s.id], T.got); save(); cur.L = ready(cur.s); }
+  $('#tapper').innerHTML = '<h1>' + (n ? n + (n === 1 ? ' line' : ' lines') + ' tapped in 🎯' : 'Nothing tapped yet') + '</h1><p class="muted">' + (T.rough.size ? T.rough.size + (T.rough.size === 1 ? ' line has' : ' lines have') + ' missed words. Do those again, or leave them as estimates.' : n ? 'It’s on this phone now. Save it for everyone, or sing it to check.' : 'Press Tap the words in to start again.') + '</p>' +
+    '<div class="row" style="justify-content:center">' + (T.rough.size ? '<button class="btn" data-act="tapRough">Do those again</button>' : '') + (n ? '<button class="btn primary" data-act="tapSave" id="tapSave">Save for everyone</button>' : '') + '<button class="btn" data-act="tapSing">' + (n ? 'Sing it' : 'Back') + '</button></div><p class="small muted" id="tapMsg"></p>';
+}
+function tapEnd() { cur.mode = 'sing'; cur.tap = null; cur.at = -2; cur.gap = null; tube.rate(1); $('#tapper').hidden = true; $('#lines').hidden = false; $('#keys').hidden = false; $('#crowd').hidden = false; }
+/* Saving for everyone needs an editor's sign-in, the same one the studio uses on this site. */
+let sbP = null;
+const sb = () => sbP || (sbP = window.__fakeSb ? Promise.resolve(window.__fakeSb) : new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js'; s.onload = () => res(window.supabase.createClient(J.REST.replace('/rest/v1/', ''), J.KEY)); s.onerror = () => { sbP = null; rej(new Error('offline')); }; document.head.appendChild(s); }));
+async function tapSave() {
+  const msg = t => { const m = $('#tapMsg'); if (m) m.innerHTML = t; }, id = cur.s.id, times = Object.assign({}, cur.s.times, taps[id]); msg('Saving…');
+  try {
+    const c = await sb(), { data } = await c.auth.getSession(); if (!data || !data.session) { msg('It’s safe on this phone. To save it for everyone, <a href="../studio/" target="_blank" rel="noopener">sign in at the studio</a> in this browser, then press Save again.'); return; }
+    const { error } = await c.from('word_times').upsert({ song_id: id, times }, { onConflict: 'song_id' }); if (error) throw error;
+    if (cur && cur.s.id === id) cur.s.times = times; msg('Saved. Everyone sings it with your timing now. 🎉'); J.burst(['🎯', '🎉', '✨'], $('#tapSave'), 14, 1.1);
+  } catch (e) { const m = String((e && e.message) || ''); msg(/word_times|relation|schema cache|404/.test(m) ? 'It’s safe on this phone. The database doesn’t have a place for word timings yet (run the word_times part of db/schema.sql).' : /row-level|permission|policy|401|403/.test(m) ? 'It’s safe on this phone. This account isn’t on the editor list.' : 'It’s safe on this phone, but the database didn’t answer. Press Save again in a bit.'); }
+}
+
+/* ---------- taps and keys ---------- */
+document.addEventListener('pointerdown', e => { if (e.target.closest('#tapBtn')) { e.preventDefault(); hit(); } });
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) { if (!$('#sheet').hidden && !e.target.closest('#sheet')) hideSheet(); return; }
+  const arg = b.dataset.arg;
+  switch (b.dataset.act) {
+    case 'reload': location.href = location.pathname + '?v=' + b.dataset.v + location.hash; break;
+    case 'list': list = arg; q = ''; $('#q').value = ''; shown = 48; renderPick(); break;
+    case 'more': shown += 48; renderSongs(); break;
+    case 'any': { const L = CAT ? CAT.songs.filter(s => !cur || s.id !== cur.s.id) : []; if (L.length) { wantPlay = true; location.hash = '#song=' + L[Math.floor(Math.random() * L.length)].id; } break; }
+    case 'open': wantPlay = true; location.hash = '#song=' + arg; break;
+    case 'songs': location.hash = '#'; break;
+    case 'retry': { const id = route; J.forget(id); openSong(id, true); break; }
+    case 'settings': if ($('#sheet').hidden || !$('#sheet .set')) settings(); else hideSheet(); break;
+    case 'script': S.script = arg; save(); settings(); if (cur && cur.mode === 'sing') paint(cur.at); break;
+    case 'en': S.en = arg === '1'; save(); settings(); if (cur && cur.mode === 'sing') paint(cur.at); break;
+    case 'nudge': { const n = Math.round(((S.nudge[cur.s.id] || 0) + Number(arg)) * 10) / 10; if (n) S.nudge[cur.s.id] = n; else delete S.nudge[cur.s.id]; save(); settings(); break; }
+    case 'play': if (cur) { if (!vid()) toast('This song has no video in Jhapat.'); else tube.toggle(); } break;
+    case 'prev': jump(-1); break;
+    case 'next': jump(1); break;
+    case 'slow': { const r = tube && tube.rate() === 1 ? 0.75 : 1; if (tube) tube.rate(r); b.setAttribute('aria-pressed', String(r !== 1)); break; }
+    case 'full': full(); break;
+    case 'again': tube.seek(0); tube.play(); cur.at = -2; cur.gap = null; break;
+    case 'say': { const [i, j] = arg.split(':').map(Number); wordSheet(i, j); break; }
+    case 'hear': { const l = cur.L[Number(arg)]; tube.seek(l.t + off() - 0.8); tube.play(); hideSheet(); break; }
+    case 'hide': hideSheet(); break;
+    case 'tapOn': tapStart(); break;
+    case 'tapRedo': tapRedo(); break;
+    case 'tapRate': { const r = { 1: 0.75, 0.75: 0.5, 0.5: 1 }[tube.rate()] || 1; tube.rate(r); tapPaint(); break; }
+    case 'tapStop': tapDone(); break;
+    case 'tapRough': { const k = [...cur.tap.rough]; tapStart(k); break; }
+    case 'tapSave': tapSave(); break;
+    case 'tapSing': tapEnd(); tube.seek(Math.max(0, (cur.L[0] ? cur.L[0].t : 0) + off() - 3)); tube.play(); break;
+  }
+});
+function full() { const d = document, el = d.documentElement; if (d.fullscreenElement) d.exitFullscreen(); else if (el.requestFullscreen) el.requestFullscreen().catch(() => toast('This browser won’t go full screen.')); }
+document.addEventListener('keydown', e => { if (/INPUT|TEXTAREA/.test(e.target.tagName) || !cur) return; const k = e.key;
+  if (cur.mode === 'tap') { if ((k === ' ' || k === 'Enter') && !cur.tap.over && !e.repeat) { e.preventDefault(); hit(); } else if (k === 'Backspace') { e.preventDefault(); tapRedo(); } return; }
+  if (k === ' ') { e.preventDefault(); tube.toggle(); } else if (k === 'ArrowLeft') jump(-1); else if (k === 'ArrowRight') jump(1); else if (k === 'f') full(); else if (k === 'Escape') hideSheet(); });
+document.addEventListener('input', e => { if (e.target.id === 'q') { q = e.target.value; shown = 48; if (CAT) renderSongs(); } });
+let resizeT = null; window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(() => { fillCrowd(); if (cur && cur.mode === 'sing' && cur.at > -2 && cur.at < cur.L.length) paint(cur.at); }, 150); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && tube && tube.playing()) awake(); });
+
+/* ---------- start ---------- */
+let wantPlay = false;
+function go() { const m = decodeURIComponent(location.hash).match(/^#song=([a-z0-9-]+)$/), play = wantPlay; wantPlay = false; route = m ? m[1] : null; if (route) openSong(route, play); else leave(); }
+window.addEventListener('hashchange', go);
+(async () => {
+  fillCrowd(); $('#fullBtn').hidden = !document.documentElement.requestFullscreen; // iPhones have no full screen for pages
+  const [t, c] = await Promise.all([fetch('../lib/words.txt?v=' + VERSION).then(r => (r.ok ? r.text() : null)).catch(() => null), J.catalog(x => { CAT = x; if (!cur) renderPick(); })]);
+  if (!t || !c) { $('#songs').innerHTML = '<p class="empty">Couldn’t load the songs. Check your connection.</p><button class="btn wide" onclick="location.reload()">Try again</button>'; return; }
+  B = W.bank(t); CAT = c; go(); requestAnimationFrame(tick);
+  const v = await J.newer(VERSION); if (v) { const u = $('#update'); u.dataset.v = v; u.textContent = 'New version · Reload'; u.hidden = false; }
+})();
+})();
+</script>
+</body>
+</html>

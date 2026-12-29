@@ -404,7 +404,7 @@ let showAll = false, armed = null, tapAlong = [], lrc = { q: '', busy: false, li
 let confirmDel = false, confirmVid = null, sent = null; // confirmVid: the upload (videos.id) whose Remove is asking
 let chk = null;                                 // Check tags: { list: [{ tag, members }], i, target, go }
 let timing = null;                              // timing untimed lyrics: { texts, done: [{ i, t, kind: 'line' | 'again' | 'skip' }] }
-const VERSION = 55; // shown next to the logo; `npm run bump` raises it here, in the player and in version.json before each push
+const VERSION = 56; // shown next to the logo; `npm run bump` raises it here, in the player and in version.json before each push
 /* What's folded, the song sort and the lyric view are remembered in this browser. Filters last until a reload. */
 const UI_KEY = 'jhapat.studio';
 const ui = (() => { const d = { fold: {}, sort: 'title', onlyLit: false, itemSort: 'sort' };
@@ -1800,6 +1800,7 @@ const SPEEDS = { '0-1s': 'Under 1 s', '1-2s': '1–2 s', '2-4s': '2–4 s', '4-8
 const LANGS = { ne: 'Nepali', en: 'English', hi: 'Hindi', ja: 'Japanese', ko: 'Korean', ar: 'Arabic', zh: 'Chinese', ms: 'Malay', fr: 'French', de: 'German', es: 'Spanish', pt: 'Portuguese', xx: 'Unknown' };
 const YTERR = { 2: 'bad request', 5: 'player error', 100: 'removed', 101: 'embedding off', 150: 'embedding off', 152: 'blocked on this page', 153: 'blocked on this page' };
 const errName = k => k === 'catalog' ? 'Songs didn’t load at all' : k === 'catalog-old' ? 'Songs didn’t update (it played saved ones)'
+  : k === 'tap' ? 'Needed one tap on the video to start (Safari, iPhone)'
   : /^yt-\d+$/.test(k) ? 'YouTube error ' + k.slice(3) + (YTERR[k.slice(3)] ? ' (' + YTERR[k.slice(3)] + ')' : '') : esc(k);
 const keySum = (rows, ev) => { const m = new Map(); rows.forEach(r => { if (r.ev === ev) m.set(r.k, (m.get(r.k) || 0) + Number(r.n)); }); return [...m].sort((a, b) => b[1] - a[1]); };
 const topList = (title, pairs, label, n) => '<div class="card"><h2>' + title + '</h2>' + (pairs.length ? '<ol class="toplist">' + pairs.slice(0, n || 10).map(([k, v]) =>

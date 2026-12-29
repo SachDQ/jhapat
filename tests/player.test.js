@@ -1311,6 +1311,60 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
         'the footer and the press kit say who made it, with both TikToks (v55)'); }
     pd.window.close(); }
 
+  // 43. v56: Safari on a Mac (and iPhones) give sound only to a video that was itself clicked once. A blocked start used to leave the
+  //     box black with nothing to tap (Sachin, 8 Dec); now the drop goes back in as a cover with YouTube's ▶ at its drop point, a ring
+  //     and the hint point to it, one click starts it, and the next drops play by themselves in the same player
+  { const C43 = { stamp: 'x', items: [{ id: 'paani', name: 'Paani', dev: 'पानी' }], playlists: [{ id: 'party-mix', name: 'Nepali Party Mix', songs: ['s1', 's2', 's3'] }],
+      songs: [{ id: 's1', title: 'Song One', artist: 'A', videos: [{ yt: 'S1xxxxxxxxx', offset: 0, synced: true }], tags: [['paani', 40]] },
+              { id: 's2', title: 'Song Two', artist: 'B', videos: [{ yt: 'S2xxxxxxxxx', offset: 0, synced: true }], tags: [['paani', 50]] },
+              { id: 's3', title: 'Song Three', artist: 'C', videos: [{ yt: 'S3xxxxxxxxx', offset: 0, synced: true }], tags: [['paani', 60]] }] };
+    const mk43 = (uaStr, tells) => { const posts = [];
+      const dm = new JSDOM(html, { runScripts: 'dangerously', url: 'https://jhapat.live/', pretendToBeVisual: true, beforeParse(win) { win.scrollTo = () => {};
+        Object.defineProperty(win.navigator, 'userAgent', { get: () => uaStr });
+        win.fetch = async (url, o) => { if (/rpc\/tally/.test(url)) { posts.push(JSON.parse(o.body).e); return { ok: true, json: async () => 1 }; } return { ok: true, json: async () => JSON.parse(JSON.stringify(C43)) }; };
+        win.__p = []; win.YT = { Player: function (id, opts) { const me = this; me.events = opts.events; me.cur = { vid: null, t: 0, st: -1 }; me.unlocked = false; me.loads = []; me.cues = []; win.__p.push(me);
+          const fire = st => setTimeout(() => me.events.onStateChange({ data: st, target: me }), 5);
+          const tryPlay = () => { if (me.unlocked) { me.cur.st = 1; fire(1); } else if (tells) setTimeout(() => me.events.onAutoplayBlocked({ target: me }), 5); }; // blocked: it stays unstarted
+          me.loadVideoById = a => { me.loads.push(a); me.cur = { vid: a.videoId, t: a.startSeconds, st: -1 }; tryPlay(); };
+          me.cueVideoById = a => { me.cues.push(a); me.cur = { vid: a.videoId, t: a.startSeconds, st: 5 }; fire(5); };
+          me.playVideo = () => tryPlay();
+          me.click = () => { me.unlocked = true; me.cur.st = 1; fire(1); }; // someone clicks YouTube's own ▶
+          me.isMuted = () => false; me.mute = () => {}; me.unMute = () => {}; me.getDuration = () => 0; me.getCurrentTime = () => me.cur.t;
+          me.getPlayerState = () => me.cur.st; me.getVideoData = () => ({ video_id: me.cur.vid }); me.pauseVideo = () => { me.cur.st = 2; }; me.stopVideo = () => {}; me.seekTo = t => { me.cur.t = t; };
+          setTimeout(() => opts.events.onReady({ target: me }), 0); } }; } });
+      return { dm, posts }; };
+    const run43 = async (uaStr, tells) => { const { dm, posts } = mk43(uaStr, tells); await sleep(60); dm.window.onYouTubeIframeAPIReady(); await sleep(20);
+      const wm = dm.window, dd = wm.document;
+      return { dm, posts, wm, dd, A: wm.__p[0], hint: dd.querySelector('#tapHint'), ring: dd.querySelector('#tapRing'), cl: sel => dd.querySelector(sel).dispatchEvent(new wm.MouseEvent('click', { bubbles: true })) }; };
+    { const { dm, posts, wm, dd, A, hint, ring, cl } = await run43('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15', true);
+      ok(wm.__p.length === 1 && ring.hidden, 'Safari on a Mac gets one player, and no ring before anything plays');
+      cl('[data-act="next"]'); await sleep(60);
+      ok(A.loads.length === 1 && A.cues.length === 1 && A.cues[0].videoId === A.loads[0].videoId && Math.abs(A.cues[0].startSeconds - A.loads[0].startSeconds) < 1e-6,
+        'Safari blocks the start, so the drop goes back in as a cover with YouTube’s ▶, same song and drop point: ' + JSON.stringify(A.cues[0]));
+      ok(!hint.hidden && /^Click ▶ on the video to start\. Safari needs one click/.test(hint.textContent) && !ring.hidden, 'the hint and a ring point to it straight away: ' + hint.textContent);
+      await sleep(300);
+      ok(/Play/.test(dd.querySelector('[data-pausebtn]').textContent), 'the big button says Play while it waits, not Pause');
+      cl('[data-act="blind"]'); await sleep(10);
+      ok(!ring.hidden && !hint.hidden, 'Hide keeps the ring and hint over its cover (clicks go through both to the video)'); cl('[data-act="blind"]'); await sleep(10);
+      A.click(); await sleep(500);
+      ok(hint.hidden && ring.hidden && A.cur.st === 1, 'one click on the video plays the drop, and the hint and ring go');
+      cl('[data-act="next"]'); await sleep(500);
+      ok(A.loads.length === 2 && A.cues.length === 1 && A.cur.st === 1 && hint.hidden && ring.hidden, 'the next drop plays by itself in the same player, no second click');
+      Object.defineProperty(dd, 'visibilityState', { configurable: true, get: () => 'hidden' }); dd.dispatchEvent(new wm.Event('visibilitychange')); await sleep(10);
+      const taps = posts.flat().filter(([e, k]) => e === 'err' && k === 'tap');
+      ok(taps.length === 1 && taps[0][2] === 1, 'Studio › Stats counts it once per page as a problem: ' + JSON.stringify(taps));
+      dm.window.close(); }
+    { const { dm, A, hint, ring, cl } = await run43('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15', false);
+      cl('[data-act="next"]'); await sleep(1500);
+      ok(A.cues.length === 0 && hint.hidden, 'when YouTube doesn’t say it was blocked, Safari gets a moment to start');
+      await sleep(1700);
+      ok(A.cues.length === 1 && A.cues[0].videoId === A.loads[0].videoId && !hint.hidden && !ring.hidden, 'still unstarted after 2.5s: the same cover, hint and ring');
+      dm.window.close(); }
+    { const { dm, A, hint, cl } = await run43('Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1', true);
+      cl('[data-act="next"]'); await sleep(60);
+      ok(A.cues.length === 1 && /^Tap ▶ on the video to start\. iPhones and iPads need one tap/.test(hint.textContent), 'an iPhone gets the same, in its own words: ' + hint.textContent);
+      dm.window.close(); } }
+
   console.log(fails ? `\n${fails} FAILED` : '\nall passed');
   process.exit(fails ? 1 : 0);
 })().catch(e => { console.log('CRASH', e); process.exit(1); });

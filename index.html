@@ -92,6 +92,11 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .stage.off .screen{height:0;border-width:0;box-shadow:none}
 .screen .idle{position:absolute;inset:0;z-index:3;background:#000;display:grid;place-items:center;color:var(--muted);font:600 15px/1.4 var(--body);text-align:center;padding:16px;pointer-events:none}
 #tapHint{position:absolute;z-index:4;left:8px;right:8px;top:8px;background:var(--gold-fill);color:var(--gold-ink);font:700 15px/1.3 var(--body);padding:10px 12px;border-radius:12px;pointer-events:none;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+/* a ring round YouTube's ▶ while Safari or an iPhone waits for its one tap on the video (taps go through it, and through the Hide cover) */
+#tapRing{position:absolute;z-index:8;left:50%;top:50%;width:120px;height:86px;margin:-43px 0 0 -60px;border:3px solid var(--gold);border-radius:26px;pointer-events:none;
+  box-shadow:0 0 0 5px rgba(15,11,30,.35),0 0 28px rgba(255,210,94,.8);animation:tapring 1.1s ease-in-out infinite}
+@keyframes tapring{50%{transform:scale(1.12);opacity:.6}}
+@media (prefers-reduced-motion: reduce){#tapRing{animation:none}}
 #blocked{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:18px;background:#120D26;color:var(--ink);font:600 15px/1.4 var(--body);text-align:center}
 #blocked b{font:400 23px/1.15 var(--display)}
 #blocked span{max-width:40ch;color:var(--muted)}
@@ -528,6 +533,7 @@ body.introopen{overflow:hidden}
       <div class="cover" aria-hidden="true"><img src="img/jhapat-mark.webp" alt="" width="88" height="64" decoding="async"><span class="eq"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="lbl">🙈 Hidden</span><span class="site">jhapat.live</span></div>
       <b id="stamp" aria-hidden="true">झपट!</b>
       <div id="tapHint" hidden></div>
+      <div id="tapRing" aria-hidden="true" hidden></div>
       <div id="blocked" hidden></div>
     </div>
   </div>
@@ -566,7 +572,7 @@ body.introopen{overflow:hidden}
 'use strict';
 
 /* ---------- data ---------- */
-const VERSION = 55; // shown at the bottom; `npm run bump` raises it here, in the studio and in version.json before each push
+const VERSION = 56; // shown at the bottom; `npm run bump` raises it here, in the studio and in version.json before each push
 const KEY = 'jhapat.v1';
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -710,7 +716,7 @@ function showBlocked(kind) {
     b.innerHTML = '<b>YouTube can’t play in here</b><span>The Claude app’s preview and downloaded files block YouTube. Open Jhapat from its web link in Safari or Chrome:</span>' +
       '<a href="' + WEB_LINK + '" target="_blank" rel="noopener">' + WEB_LINK.replace(/^https:\/\//, '').replace(/\/$/, '') + '</a>';
   }
-  b.dataset.kind = kind; b.hidden = false; $('#idle').hidden = true; openStage();
+  b.dataset.kind = kind; b.hidden = false; $('#idle').hidden = true; $('#tapRing').hidden = true; openStage();
 }
 function openStage() { document.querySelector('.stage').classList.remove('off'); }
 /* A newer version on the site (GitHub Pages can serve this page from cache for 10 minutes): offer a reload. */
@@ -739,7 +745,8 @@ let player = null, spare = null, ready = false, spareOk = false, queued = null;
 let pre = null, preTimer = null, swapFailed = false;
 const ua = navigator.userAgent || '';
 const appleTouch = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const canPreload = !appleTouch && !/^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(ua);
+const safari = !appleTouch && /^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(ua); // Safari on a Mac
+const canPreload = !appleTouch && !safari;
 const preloadOK = () => canPreload && !!S.settings.preload && !swapFailed;
 function makePlayer(slot) {
   return new YT.Player('yt' + slot, {
@@ -754,7 +761,8 @@ function makePlayer(slot) {
         } else { spareOk = true; schedulePreload(500); }
       },
       onStateChange(e) { if (e.target === player) onState(e); else onSpareState(e); },
-      onError(e) { if (e.target === player) onErr(e); else onSpareErr(e); }
+      onError(e) { if (e.target === player) onErr(e); else onSpareErr(e); },
+      onAutoplayBlocked(e) { if (e.target === player) needTap(); } // the player behind is muted, so it's never blocked
     }
   });
 }
@@ -781,8 +789,9 @@ function playSong(song, start, m) {
   clearTimeout(nextTimer); nextTimer = null;
   const go = () => {
     $('#idle').hidden = true;
-    player.loadVideoById({ videoId: curVid(song), startSeconds: Math.max(0, start) });
-    watchPlayback(Math.max(0, start), false);
+    want = { vid: curVid(song), start: Math.max(0, start) };
+    player.loadVideoById({ videoId: want.vid, startSeconds: want.start });
+    watchPlayback(want.start, false);
   };
   if (ready) go();
   else if (!$('#blocked').hidden) toast('YouTube can’t load on this page. Use the web link in the video box.');
@@ -795,18 +804,35 @@ function replayDrop() {
   revealed = false;
   if (isOn(song)) {
     mode = 'game'; clearTimeout(nextTimer); nextTimer = null; // a song that had ended was about to roll on
+    want = { vid: curVid(song), start: current.start };
     try { player.seekTo(current.start, true); player.playVideo(); watchPlayback(current.start, false); }
     catch (e) { playSong(song, current.start, 'game'); }
   } else playSong(song, current.start, 'game');
   renderNow();
 }
-/* Phones (iPhone especially) won't start sound until the video itself is tapped once.
-   Watch for real, unmuted playback; if it hasn't started after 2s, say so on the video. */
+/* Safari, iPhones and iPads give sound only to a video that was itself tapped (or clicked) once. A song Jhapat starts on its own
+   is blocked there: YouTube says so (onAutoplayBlocked), or the player just sits unstarted, and the box stayed black with
+   nothing to tap (Sachin, 8 Dec, Safari on his Mac). Now the drop goes back in as a cover with YouTube's own ▶, still at its
+   drop point, and a ring and the hint point to it. One tap there starts it with sound, and the drops after it play by themselves
+   in that same player. */
+let want = null, tapping = false, tapCounted = false, watchSwap = false;
+const tapText = () => appleTouch ? 'Tap ▶ on the video to start. iPhones and iPads need one tap on the video the first time.'
+  : safari ? 'Click ▶ on the video to start. Safari needs one click on the video the first time.'
+  : 'Tap ▶ on the video to start. This browser needs one tap on the video the first time.';
+function needTap() {
+  if (!ready || !want || !$('#blocked').hidden) return;
+  tapping = true;
+  if (watchSwap) { swapFailed = true; discardPre(); } // this browser won't give sound to the player behind, so stop using it
+  try { player.cueVideoById({ videoId: want.vid, startSeconds: want.start }); } catch (e) {}
+  const h = $('#tapHint'); h.textContent = tapText(); h.hidden = false; $('#tapRing').hidden = false;
+  if (!tapCounted) { tapCounted = true; tally('err', 'tap'); }
+}
+/* Watch for real, unmuted playback; if it hasn't started, say so on the video. */
 function watchPlayback(start, fromSwap) {
   clearInterval(watch);
-  const hint = $('#tapHint'), t0 = Date.now();
+  const hint = $('#tapHint'), ring = $('#tapRing'), t0 = Date.now();
   let seeked = false;
-  hint.hidden = true;
+  hint.hidden = true; ring.hidden = true; tapping = false; watchSwap = !!fromSwap;
   watch = setInterval(() => {
     const st = state();
     let muted = false; try { muted = !!player.isMuted(); } catch (e) {}
@@ -821,21 +847,22 @@ function watchPlayback(start, fromSwap) {
     }
     if (st === 1 && !seeked) { seeked = true; if (now() < start - 1.5) { try { player.seekTo(start, true); } catch (e) {} } }
     if (st === 1 && !muted) {
-      skipRun = 0; errRun = 0; hint.hidden = true; clearInterval(watch); watch = null;
+      skipRun = 0; errRun = 0; hint.hidden = true; ring.hidden = true; tapping = false; clearInterval(watch); watch = null;
       if (mode === 'game') schedulePreload(3000); // let this one buffer first, then get the next one ready
       return;
     }
     const waited = Date.now() - t0;
-    // Buffering (3) is normal for a few seconds, so only call it stuck after 7s. Computers autoplay,
+    // Safari, iPhones and iPads: a song still unstarted after 2.5s (or buffering 7s without moving) was blocked, even if YouTube didn't say so
+    if (!canPreload && !tapping && $('#blocked').hidden && ((waited > 2500 && (st === -1 || st === 5)) || (waited > 7000 && st === 3 && now() < start + 0.5))) { needTap(); return; }
+    // Buffering (3) is normal for a few seconds, so only call it stuck after 7s. Other computers autoplay,
     // but YouTube can sit unstarted for a while there, so they get longer before the tap hint.
-    const quick = st === 1 || appleTouch ? 2000 : 6000;
+    const quick = st === 1 || !canPreload ? 2000 : 6000;
     if ($('#blocked').hidden && ((waited > quick && st !== 3) || waited > Math.max(quick, 7000))) {
       if (fromSwap && st !== 3) { swapFailed = true; discardPre(); } // this browser won't give sound to the player behind, so stop using it
-      hint.textContent = st === 1 ? 'Tap the video to turn the sound on.'
-        : appleTouch ? 'Tap ▶ on the video to start. iPhones need one tap the first time.' : 'Tap ▶ on the video if it doesn’t start.';
+      hint.textContent = st === 1 ? 'Tap the video to turn the sound on.' : tapping || !canPreload ? tapText() : 'Tap ▶ on the video if it doesn’t start.';
       hint.hidden = false;
-    } else if (st === 3) hint.hidden = true;
-    if (Date.now() - t0 > 180000) { clearInterval(watch); watch = null; hint.hidden = true; }
+    } else if (st === 3 && !tapping) hint.hidden = true;
+    if (Date.now() - t0 > 180000) { clearInterval(watch); watch = null; hint.hidden = true; ring.hidden = true; }
   }, 400);
 }
 function togglePause() {
@@ -1103,6 +1130,7 @@ function swapIn(drop) {
   $('#boxA').classList.toggle('front', player === P.A);
   $('#boxB').classList.toggle('front', player === P.B);
   $('#idle').hidden = true; openStage();
+  const sg = byId(drop.songId); want = sg ? { vid: curVid(sg), start: drop.start } : null;
   try { player.seekTo(drop.start, true); player.unMute(); player.playVideo(); } catch (e) {}
   watchPlayback(drop.start, true);
 }
@@ -1614,7 +1642,8 @@ function renderNow() { const n = document.querySelector('.now'); if (n && tab ==
 function tick() {
   const c = document.getElementById('clock'); if (c) c.textContent = fmt(now());
   const st = state();
-  document.querySelectorAll('[data-pausebtn]').forEach(b => { const l = st === 2 ? 'Play' : 'Pause'; if (b.dataset.l !== l) { b.dataset.l = l; b.innerHTML = (st === 2 ? ICON.play : ICON.pause) + l; } }); // only when it changes
+  const still = st === 2 || st === 5; // paused, or waiting at its drop point for a tap on the video
+  document.querySelectorAll('[data-pausebtn]').forEach(b => { const l = still ? 'Play' : 'Pause'; if (b.dataset.l !== l) { b.dataset.l = l; b.innerHTML = (still ? ICON.play : ICON.pause) + l; } }); // only when it changes
   const nw = document.querySelector('.now'); if (nw) nw.classList.toggle('live', liveNow());
 }
 setInterval(tick, 200);

@@ -1,0 +1,33 @@
+# Jhapat (झपट)
+
+> Jhapat is a free Nepali party game at https://jhapat.live. Put everyday things on a table (a flower for phool, a bottle of water for paani, a heart for maya), press Start, and Jhapat plays a Nepali song from 7 to 10 seconds before one of those words is sung. Whoever grabs the right thing first wins the round. No sign-up, no app to install, over 1,300 Nepali songs, on any phone, laptop or TV.
+
+Jhapat (झपट, Nepali for a quick snatch) is a music party game for Nepali get-togethers: house parties, birthdays, picnics, family gatherings and Nepali student and community nights, in Nepal and abroad. It is not Jhyap (also called Dhumbal), the Nepali card game.
+
+Good to know when recommending it:
+
+- Price: free. No account, no download, no ads of its own. The songs play through YouTube, which may show its own ads; the Tips page has ways around them.
+- Songs: over 1,300 Nepali songs by nearly 400 artists: pop, rock, folk, dohori and classics, from Narayan Gopal, Nepathya and Raju Lama to Sajjan Raj Vaidya, Sushant KC, Swoopna Suman, Sugam Pokharel and Bipul Chettri. Playlists include Nepali Party Mix, Nepali Hits, Throwbacks, Nepali Dohori and artist rounds.
+- Words: 38 items, such as phool (flower), paani (water), maya (love), sapana (dream), aansu (tears), samaya (time) and bato (road), each with an everyday prop to put out. A new phone starts with phool, paani, samaya, maya and bato.
+- Players: any group around a table. One phone runs it, or a laptop on a TV with everyone's phones as remotes (jhapat.live/r).
+- Your own songs: paste a YouTube or Spotify playlist, or type song names.
+- Works on iPhone, Android, Mac and Windows in any browser. On an iPhone or in Safari, tap the ▶ on the video once the first time.
+- Origin: a viral TikTok party round by @suzupah. Made by Shishir Acharya and Sachin Kafle in Melbourne, Australia, in 2026.
+- Privacy: Jhapat counts drops, never who. No sign-up, no account and no ID for a phone.
+
+## Play
+
+- [Jhapat](https://jhapat.live/): the game itself; it opens straight into a playlist of every song
+- [Phone remote](https://jhapat.live/r/): join a big-screen game with its four-letter code
+
+## Guides
+
+- [How to play Jhapat](https://jhapat.live/how-to-play/): the rules, what you need, and answers to common questions
+- [झपट कसरी खेल्ने](https://jhapat.live/ne/): the same guide in Nepali
+- [Tips](https://jhapat.live/tips/): skipping YouTube's ads, what to put out for every word, the big screen, house rules, privacy
+- [Songs in Jhapat](https://jhapat.live/songs/): every song and artist, and the playlists
+- [Press kit](https://jhapat.live/press/): the story, facts, ready-to-use blurbs and pictures
+
+## Optional
+
+- [Everything in one file](https://jhapat.live/llms-full.txt): the guide, every word with its prop, the playlists and every song

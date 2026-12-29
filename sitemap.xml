@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jhapat.live/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jhapat.live/tips/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://jhapat.live/press/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jhapat.live/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://jhapat.live/how-to-play/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhapat.live/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://jhapat.live/ne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhapat.live/how-to-play/"/>
+  </url>
+  <url>
+    <loc>https://jhapat.live/ne/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jhapat.live/how-to-play/"/>
+    <xhtml:link rel="alternate" hreflang="ne" href="https://jhapat.live/ne/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jhapat.live/how-to-play/"/>
+  </url>
+  <url>
+    <loc>https://jhapat.live/songs/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://jhapat.live/tips/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://jhapat.live/press/</loc>
+    <lastmod>2026-12-29</lastmod>
+  </url>
 </urlset>

@@ -1365,6 +1365,47 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
       ok(A.cues.length === 1 && /^Tap ▶ on the video to start\. iPhones and iPads need one tap/.test(hint.textContent), 'an iPhone gets the same, in its own words: ' + hint.textContent);
       dm.window.close(); } }
 
+  // 44. v57: an AI assistant as a source (ChatGPT's ?utm_source=, Gemini as the referrer), #pl= opening one of Jhapat's playlists,
+  // and the footer's How to play as a real link (for search engines) that opens the intro here
+  { const C44 = { stamp: 'x', items: [{ id: 'paani', name: 'Paani', dev: 'पानी' }, { id: 'phool', name: 'Phool', dev: 'फूल' }],
+      playlists: [{ id: 'party-mix', name: 'Nepali Party Mix', songs: ['a1', 'a2'] }, { id: 'artist-x', name: 'Artist X', sort: 50, songs: ['a2'] }],
+      songs: [{ id: 'a1', title: 'A One', artist: 'A', videos: [{ yt: 'AAAAAAAAAAA', offset: 0, synced: true }], tags: [['paani', 30], ['phool', 60]] },
+        { id: 'a2', title: 'B Two', artist: 'X', videos: [{ yt: 'BBBBBBBBBBB', offset: 0, synced: true }], tags: [['paani', 40], ['phool', 80]] }] };
+    const open44 = async (url, referrer) => { const posts = [];
+      const dm = new JSDOM(html, { runScripts: 'dangerously', url, referrer, pretendToBeVisual: true, beforeParse(win) { win.scrollTo = () => {};
+        win.fetch = async (u, o) => { if (/rpc\/tally/.test(u)) { posts.push(JSON.parse(o.body).e); return { ok: true, json: async () => 1 }; } return { ok: true, json: async () => JSON.parse(JSON.stringify(C44)) }; }; } });
+      await sleep(90);
+      const wm = dm.window, dd = wm.document;
+      const flush = async () => { Object.defineProperty(dd, 'visibilityState', { configurable: true, get: () => 'hidden' }); dd.dispatchEvent(new wm.Event('visibilitychange')); await sleep(10);
+        const ev = {}; posts.flat().forEach(([e, k, n]) => { ev[e + ':' + k] = (ev[e + ':' + k] || 0) + (n || 0); }); return ev; };
+      return { dm, wm, dd, flush }; };
+    { const { dm, wm, dd, flush } = await open44('https://jhapat.live/?utm_source=chatgpt.com&utm_medium=x#pl=artist-x');
+      const save = JSON.parse(wm.localStorage.getItem('jhapat.v1') || '{}');
+      ok(save.playlist && save.playlist.id === 'artist-x' && save.chosen === true, '#pl=artist-x opens that playlist: ' + JSON.stringify(save.playlist && save.playlist.id));
+      ok(wm.location.search === '' && wm.location.hash === '', 'the utm_ tags and the #pl= come off the address: ' + wm.location.href);
+      const ev = await flush();
+      ok(ev['from:ai-chatgpt'] === 1 && ev['new:ai-chatgpt'] === 1 && ev['list:link-pl'] === 1, 'ChatGPT’s utm_source counts as where the phone came from, with the playlist link: ' + Object.keys(ev).filter(k => /^(from|new|list):/.test(k)).join(' '));
+      dm.window.close(); }
+    { const { dm, flush } = await open44('https://jhapat.live/', 'https://gemini.google.com/app');
+      const ev = await flush();
+      ok(ev['from:ai-gemini'] === 1 && !ev['from:google'], 'a visit from Gemini counts as Gemini, not Google: ' + Object.keys(ev).filter(k => /^from:/.test(k)).join(' '));
+      dm.window.close(); }
+    { const { dm, dd } = await open44('https://jhapat.live/#pl=gone-round');
+      ok(/isn’t in Jhapat any more/.test(dd.querySelector('#toast').textContent), 'a link to a playlist that’s gone says so: ' + dd.querySelector('#toast').textContent);
+      dm.window.close(); }
+    { const { dm, wm, dd } = await open44('https://jhapat.live/');
+      const go = dd.querySelector('[data-act="introgo"]'); if (go && !dd.querySelector('#intro').hidden) { go.dispatchEvent(new wm.MouseEvent('click', { bubbles: true })); await sleep(5); }
+      const a = dd.querySelector('.foot a[data-act="intro"]'), e = new wm.MouseEvent('click', { bubbles: true, cancelable: true });
+      a.dispatchEvent(e); await sleep(5);
+      ok(a.getAttribute('href') === 'how-to-play/' && e.defaultPrevented && !dd.querySelector('#intro').hidden, 'the footer’s How to play links to the guide, and opens the quick intro here instead');
+      const about = dd.querySelector('.foot details.about');
+      ok(about && !about.open && /free Nepali party game/.test(about.textContent) && ['how-to-play/', 'ne/', 'songs/'].every(h => about.querySelector('a[href="' + h + '"]')) &&
+        dd.querySelector('.foot a[href="songs/"]') && dd.querySelector('.foot a[href="ne/"]'), 'the footer says what Jhapat is (folded) and links the guide, the Nepali page and the song list');
+      const ld = JSON.parse(dd.querySelector('script[type="application/ld+json"]').textContent), app = ld['@graph'].find(x => x['@id'] === 'https://jhapat.live/#app');
+      ok(app && app.isAccessibleForFree === true && app.offers.price === '0' && !('aggregateRating' in app) && ld['@graph'].some(x => x['@type'] === 'Person' && x.name === 'Sachin Kafle'),
+        'the home page describes the game, free, made by its two people, with no made-up ratings');
+      dm.window.close(); } }
+
   console.log(fails ? `\n${fails} FAILED` : '\nall passed');
   process.exit(fails ? 1 : 0);
 })().catch(e => { console.log('CRASH', e); process.exit(1); });

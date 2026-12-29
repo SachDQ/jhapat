@@ -404,7 +404,7 @@ let showAll = false, armed = null, tapAlong = [], lrc = { q: '', busy: false, li
 let confirmDel = false, confirmVid = null, sent = null; // confirmVid: the upload (videos.id) whose Remove is asking
 let chk = null;                                 // Check tags: { list: [{ tag, members }], i, target, go }
 let timing = null;                              // timing untimed lyrics: { texts, done: [{ i, t, kind: 'line' | 'again' | 'skip' }] }
-const VERSION = 56; // shown next to the logo; `npm run bump` raises it here, in the player and in version.json before each push
+const VERSION = 57; // shown next to the logo; `npm run bump` raises it here, in the player and in version.json before each push
 /* What's folded, the song sort and the lyric view are remembered in this browser. Filters last until a reload. */
 const UI_KEY = 'jhapat.studio';
 const ui = (() => { const d = { fold: {}, sort: 'title', onlyLit: false, itemSort: 'sort' };
@@ -1782,12 +1782,12 @@ async function loadStats() {
 }
 const isoDay = ms => new Date(ms).toISOString().slice(0, 10);
 const dayLabel = iso => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
-const REFS = { '': 'Typed or tapped the address', qr: 'Scanned the QR code', share: 'A shared link', messenger: 'The Messenger link (Tips)' };
+const REFS = { '': 'Typed or tapped the address', qr: 'Scanned the QR code', share: 'A shared link', messenger: 'The Messenger link (Tips)', 'ai-chatgpt': 'ChatGPT', 'ai-perplexity': 'Perplexity', 'ai-claude': 'Claude', 'ai-gemini': 'Gemini', 'ai-copilot': 'Copilot', 'ai-meta': 'Meta AI', 'ai-grok': 'Grok', 'ai-deepseek': 'DeepSeek' };
 /* v50: more details (see db/schema.sql) and Live, the last hour minute by minute from stats_min (kept 8 days). Each open phone pings
    once a minute while Jhapat is on screen, so the pings in the last minute are the phones open now. Live refreshes every 20 s. */
 const FROM = { direct: 'Typed the address', tiktok: 'TikTok', instagram: 'Instagram', facebook: 'Facebook', messenger: 'Messenger', whatsapp: 'WhatsApp', viber: 'Viber',
   google: 'Google', search: 'Another search engine', youtube: 'YouTube', x: 'X (Twitter)', reddit: 'Reddit', snapchat: 'Snapchat', line: 'LINE', linkedin: 'LinkedIn',
-  ai: 'An AI chat', qr: 'Scanned the QR code', share: 'A shared link', other: 'Another site' };
+  ai: 'Another AI chat', 'ai-chatgpt': 'ChatGPT', 'ai-perplexity': 'Perplexity', 'ai-claude': 'Claude', 'ai-gemini': 'Gemini', 'ai-copilot': 'Copilot', 'ai-meta': 'Meta AI', 'ai-grok': 'Grok', 'ai-deepseek': 'DeepSeek', qr: 'Scanned the QR code', share: 'A shared link', other: 'Another site' };
 const OSES = { iphone: 'iPhone', ipad: 'iPad', android: 'Android', mac: 'Mac', windows: 'Windows', chromebook: 'Chromebook', linux: 'Linux', tv: 'TV', other: 'Other' };
 const BROWSERS = { safari: 'Safari', chrome: 'Chrome', firefox: 'Firefox', edge: 'Edge', samsung: 'Samsung Internet', opera: 'Opera', brave: 'Brave', ddg: 'DuckDuckGo',
   tiktok: 'inside TikTok', instagram: 'inside Instagram', facebook: 'inside Facebook', messenger: 'inside Messenger', snapchat: 'inside Snapchat', line: 'inside LINE', other: 'other browser' };

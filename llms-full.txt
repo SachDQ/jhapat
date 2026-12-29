@@ -1,0 +1,1813 @@
+# Jhapat (झपट): everything in one file
+
+> Jhapat is a free Nepali party game at https://jhapat.live. Put everyday things on a table (a flower for phool, a bottle of water for paani, a heart for maya), press Start, and Jhapat plays a Nepali song from 7 to 10 seconds before one of those words is sung. Whoever grabs the right thing first wins the round. No sign-up, no app to install, over 1,300 Nepali songs, on any phone, laptop or TV.
+
+Source: https://jhapat.live/ · updated 2026-12-29 · 1,304 songs by 382 artists · 38 words · 13 playlists
+
+## What Jhapat is
+
+Jhapat (झपट, Nepali for a quick snatch) is a free party game for Nepali songs. Put a few everyday things on a table, open jhapat.live on a phone and press Start. A Nepali song begins 7 to 10 seconds before one of those things is sung, and whoever grabs it first wins the round. No sign-up, no app and no scores to keep: the room referees.
+
+Jhapat is not Jhyap (also called Dhumbal), the Nepali card game.
+
+## How to play
+
+1. Put a few things on the table: a flower, a bottle of water, a watch, a heart drawn on paper and a shoe. Those are phool, paani, samaya, maya and bato, the words Jhapat starts with.
+2. Open jhapat.live on a phone and tap the same items. Add more if you like: there are 38 words to choose from.
+3. Press Start. A Nepali song begins 7 to 10 seconds before one of your words is sung.
+4. Hear the word? Jhapat! The first hand on the right thing wins. Press Next for the next song.
+
+🙈 Holding the phone? Tap Hide so you can't see the song, and play too. Show tells you which word it was.
+
+## Questions and answers
+
+### What is Jhapat?
+
+Jhapat (झपट) is a free party game for Nepali songs, played at jhapat.live. Everyday things sit on a table, each standing for a word, such as a flower for phool or a bottle of water for paani. Jhapat plays a Nepali song from a few seconds before one of those words is sung, and the first person to grab the right thing wins the round.
+
+### Is Jhapat free?
+
+Yes. Jhapat is free, needs no sign-up and has nothing to install. It has no ads of its own; the songs play through YouTube, which sometimes shows an ad before a song.
+
+### How many people can play?
+
+As many as fit around a table. One phone plays the songs and everyone else listens and grabs. Two people can play, and it gets louder the more hands there are.
+
+### What songs are in Jhapat?
+
+Over 1,300 Nepali songs: pop, rock, folk, dohori and classics, from Narayan Gopal, Nepathya and Raju Lama to Sajjan Raj Vaidya, Sushant KC, Swoopna Suman and Sugam Pokharel. Play all of them, a playlist such as Nepali Party Mix, Nepali Hits or Throwbacks, or one artist's round. See every song.
+
+### Can I play with my own playlist?
+
+Yes. Under Switch › Yours, paste a YouTube or Spotify playlist link, or type song names, one per line. Songs Jhapat already has play straight away; it asks for the rest, and they join your playlist by themselves once they're added.
+
+### What can go on the table?
+
+38 words that come up in Nepali songs again and again, each with something from home to put out: phool (a flower), paani (a bottle of water), samaya (a watch), maya (a heart), bato (a shoe), sapana (a pillow), aansu (a tissue), aankha (sunglasses), ghar (a key) and more. The full list is in Tips.
+
+### Can we play on a TV?
+
+Yes. Open Jhapat on a laptop connected to the TV and press 📺 TV. Everyone scans the QR code, or opens jhapat.live/r and types the four-letter code, and their phones become remotes: Start, Next, Show the word and the items on the table.
+
+### Does Jhapat work on iPhone?
+
+Yes, in Safari or any other browser. The first time, tap the ▶ on the video once: iPhones and Safari only play sound from a video that was tapped. After that the songs play by themselves.
+
+### How do we skip YouTube's ads?
+
+Open jhapat.live from a Messenger chat (Messenger's own browser doesn't show YouTube's ads), or use a browser that blocks ads, such as DuckDuckGo or Brave. More ways are in Tips.
+
+### Who keeps score?
+
+Nobody has to. Jhapat plays the songs and the room decides who grabbed first. Keep score on paper if you like, or try one of the house rules.
+
+### Can kids play?
+
+Yes. All it takes is ears and a quick hand, and children growing up outside Nepal start to recognise Nepali words as they play.
+
+### When is a good time to play?
+
+Any get-together with Nepali songs: house parties, birthdays, picnics, family gatherings, hostel nights, and Nepali student and community events, in Nepal or abroad.
+
+### What does jhapat mean?
+
+Jhapat (झपट) is Nepali for a quick snatch or pounce: the grab you make the moment your word is sung.
+
+### Is Jhapat the same as Jhyap or Dhumbal?
+
+No. Jhyap, also called Dhumbal, is a Nepali card game. Jhapat is a music party game: no cards, just songs, things on a table and quick hands.
+
+### Who made Jhapat?
+
+Shishir Acharya and Sachin Kafle, in Melbourne, Australia, in 2026, after a party round by @suzupah went round TikTok: a song plays, things sit on the table, and whoever grabs the right one first wins. Jhapat turns that into a page anyone can open.
+
+## नेपालीमा (in Nepali)
+
+झपट नेपाली गीतको निःशुल्क पार्टी गेम हो: १,३०४ नेपाली गीत, ३८ शब्द। पूरा पेज: https://jhapat.live/ne/
+
+### झपट के हो?
+
+झपट (Jhapat) jhapat.live मा खेलिने नेपाली गीतको निःशुल्क पार्टी गेम हो। टेबलमा राखिएका घरायसी सामानले एक-एक शब्द जनाउँछन्, जस्तै फूलले "फूल" र पानीको बोतलले "पानी"। ती शब्दमध्ये कुनै एक गाइनुभन्दा केही सेकेन्डअघिबाट झपटले नेपाली गीत बजाउँछ, र सही सामान पहिले समात्नेले राउन्ड जित्छ।
+
+### झपट निःशुल्क हो?
+
+हो। झपट निःशुल्क छ, साइन-अप चाहिँदैन र केही इन्स्टल गर्नु पर्दैन। यसको आफ्नै विज्ञापन छैन; गीत YouTube बाट बज्ने भएकाले कहिलेकाहीँ गीतअघि YouTube को विज्ञापन आउन सक्छ।
+
+### कति जना खेल्न सकिन्छ?
+
+टेबल वरिपरि जति जना अटाउँछन्, सबै। एउटा फोनले गीत बजाउँछ, अरूले सुनेर झपट्ने मात्र हो। दुई जनाले पनि खेल्न सकिन्छ, तर जति धेरै हात, उति धेरै रमाइलो।
+
+### झपटमा कुन-कुन गीत छन्?
+
+१,३०० भन्दा बढी नेपाली गीत: पप, रक, लोक, दोहोरी र सदाबहार गीत, नारायण गोपाल, नेपथ्य र राजु लामादेखि सज्जन राज वैद्य, सुशान्त के.सी., स्वप्न सुमन र सुगम पोखरेलसम्म। सबै गीत, Nepali Party Mix, Nepali Hits वा Throwbacks जस्ता प्लेलिस्ट, वा एउटै कलाकारको राउन्ड खेल्न सकिन्छ। सबै गीत हेर्नुहोस्।
+
+### आफ्नै प्लेलिस्टबाट खेल्न मिल्छ?
+
+मिल्छ। Switch › Yours मा YouTube वा Spotify प्लेलिस्टको लिंक टाँस्नुहोस्, वा एक लाइनमा एउटा गरी गीतको नाम लेख्नुहोस्। झपटमा भएका गीत तुरुन्तै बज्छन्; बाँकी गीत झपटमा थपिएपछि तपाईंको प्लेलिस्टमा आफैँ आउँछन्।
+
+### टेबलमा के-के राख्न सकिन्छ?
+
+नेपाली गीतमा बारम्बार आउने ३८ वटा शब्द, हरेकका लागि घरमै पाइने एउटा सामान: फूल (फूल), पानी (पानीको बोतल), समय (घडी), माया (❤️), बाटो (जुत्ता), सपना (सिरानी), आँसु (टिस्यु), आँखा (चस्मा), घर (साँचो) र अरू। पूरा सूची Tips मा छ (अंग्रेजीमा)।
+
+### टिभीमा खेल्न मिल्छ?
+
+मिल्छ। टिभीमा जोडिएको ल्यापटपमा झपट खोलेर 📺 TV थिच्नुहोस्। सबैले QR कोड स्क्यान गर्छन्, वा jhapat.live/r खोलेर चार अक्षरको कोड लेख्छन्, अनि उनीहरूको फोन रिमोट बन्छ: Start, Next, Show र टेबलका सामान।
+
+### आइफोनमा चल्छ?
+
+चल्छ, Safari वा अरू जुनसुकै ब्राउजरमा। पहिलो पटक भिडियोमाथिको ▶ एक पटक थिच्नुहोस्: आइफोन र Safari ले थिचिएको भिडियोको मात्र आवाज बजाउँछन्। त्यसपछि गीत आफैँ बज्छन्।
+
+### YouTube को विज्ञापन कसरी हटाउने?
+
+Messenger च्याटबाट jhapat.live खोल्नुहोस् (Messenger को आफ्नै ब्राउजरमा YouTube को विज्ञापन आउँदैन), वा DuckDuckGo वा Brave जस्ता विज्ञापन रोक्ने ब्राउजर चलाउनुहोस्। थप उपाय Tips मा (अंग्रेजीमा)।
+
+### स्कोर कसले राख्छ?
+
+कसैले राख्नु पर्दैन। झपटले गीत बजाउँछ, कसले पहिले समात्यो भन्ने सबै मिलेर निर्णय गर्छन्। चाहे कागजमा स्कोर राख्नुहोस्, वा Tips का घरका नियम खेल्नुहोस्।
+
+### केटाकेटीले खेल्न सक्छन्?
+
+सक्छन्। सुन्ने कान र छिटो हात भए पुग्छ, र विदेशमा हुर्किरहेका बालबालिकाले खेल्दाखेल्दै नेपाली शब्द चिन्न थाल्छन्।
+
+### कहिले खेल्ने?
+
+नेपाली गीत बज्ने जुनसुकै भेलामा: घरको पार्टी, जन्मदिन, पिकनिक, पारिवारिक जमघट, होस्टलको साँझ, र नेपाली विद्यार्थी तथा समुदायका कार्यक्रम, नेपालमा होस् वा विदेशमा।
+
+### "झपट" को अर्थ के हो?
+
+झपट भनेको फ्याट्ट झम्टेर समात्ने काम हो: आफ्नो शब्द गाइनेबित्तिकै सामानतिर हात हान्ने।
+
+### झपट र झ्याप (ढुम्बल) एउटै हो?
+
+होइन। झ्याप, जसलाई ढुम्बल पनि भनिन्छ, तासको खेल हो। झपट भने गीतको पार्टी गेम हो: तास होइन, गीत, टेबलमा सामान र छिटो हात।
+
+### झपट कसले बनाएको हो?
+
+मेलबर्न, अस्ट्रेलियामा शिशिर आचार्य र सचिन काफ्लेले २०२६ मा बनाएका हुन्, टिकटकमा @suzupah को एउटा पार्टी राउन्ड भाइरल भएपछि: गीत बज्छ, टेबलमा सामान हुन्छन्, सही सामान पहिले समात्नेले जित्छ। झपटले त्यही खेललाई जसले पनि खोल्न सक्ने पेज बनाइदियो।
+
+## The words
+
+Each word has an everyday prop to put on the table. A new phone starts with the ones marked "starts on". Shown as: name (Devanagari): what to put out.
+
+- Phool (फूल) 🌸: a flower, real or plastic [starts on]
+- Paani (पानी) 💧: a bottle of water, cap on [starts on]
+- Samaya (समय) ⌚: a watch [starts on]
+- Maya (माया) ❤️: a heart: a card, a sticker or one drawn on paper [starts on]
+- Bato (बाटो) 👟: a shoe or a chappal [starts on]
+- Sapana (सपना) 💤: a pillow
+- Aansu (आँसु) 🤧: a tissue
+- Aankha (आँखा) 🕶️: sunglasses or glasses
+- Ghar (घर) 🔑: a key
+- Khushi (खुशी) 😊: a sweet or a chocolate
+- Raat (रात) 🔦: a torch
+- Mutu (मुटु) 💗: a red apple
+- Sansar (संसार) 🌍: a ball
+- Jun (जून) 🌙: a round biscuit
+- Geet (गीत) 🎤: earphones or headphones
+- Haat (हात) 🧤: a glove
+- Ohth (ओठ) 💄: a lipstick or lip balm
+- Kesh (केश) 🪮: a comb
+- Hawa (हावा) 🪭: a hand fan
+- Paisa (पैसा) 💰: a coin or a note
+- Ghaam (घाम) ☀️: a lemon, or anything yellow
+- Jhari (झरी) ☔: an umbrella, folded
+- Aago (आगो) 🔥: a matchbox
+- Aakash (आकाश) 🎈: a balloon or a kite
+- Chithi (चिठी) ✉️: an envelope
+- Photo (फोटो) 🖼️: a printed photo
+- Naam (नाम) 🏷️: a name written on a card
+- Badal (बादल) ☁️: cotton wool
+- Rumal (रुमाल) 🧣: a handkerchief
+- Tara (तारा) ⭐: a star sticker or a paper star
+- Phone (फोन) 📱: an old phone or the TV remote
+- Chari (चरी) 🐦: a shuttlecock or a feather
+- Chiya (चिया) ☕: an empty tea cup
+- Batti (बत्ती) 🕯️: a candle, unlit
+- Chura (चुरा) ⭕: a bangle
+- Topi (टोपी) 🧢: a topi or any cap
+- Rakshi (रक्सी) 🍶: an empty can
+- Aunthi (औँठी) 💍: a ring
+
+## Playlists
+
+Open one straight away with its link. All songs (1,304) is the default.
+
+- Nepali Party Mix (278 songs): The starter list from Sachin's Nepali playlist, all items. https://jhapat.live/#pl=party-mix
+- Nepali Hits (685 songs): The most played Nepali songs on YouTube and Spotify. https://jhapat.live/#pl=nepali-hits
+- Throwbacks (337 songs): Nepali songs from the 80s, 90s and 2000s that everyone still knows. https://jhapat.live/#pl=throwbacks
+- Sajjan Raj Vaidya (38 songs): Sajjan Raj Vaidya’s songs, most played first. https://jhapat.live/#pl=artist-sajjan-raj-vaidya
+- Sushant KC (37 songs): Sushant KC’s songs, most played first. https://jhapat.live/#pl=artist-sushant-kc
+- Swoopna Suman (32 songs): Swoopna Suman’s songs, most played first. https://jhapat.live/#pl=artist-swoopna-suman
+- Sugam Pokharel (39 songs): Sugam Pokharel’s songs, most played first. https://jhapat.live/#pl=artist-sugam-pokharel
+- Bipul Chettri (28 songs): Bipul Chettri’s songs, most played first. https://jhapat.live/#pl=artist-bipul-chettri
+- Narayan Gopal (21 songs): Narayan Gopal’s songs, most played first. https://jhapat.live/#pl=artist-narayan-gopal
+- Nepathya (32 songs): Nepathya’s songs, most played first. https://jhapat.live/#pl=artist-nepathya
+- Raju Lama (31 songs): Raju Lama’s songs, most played first. https://jhapat.live/#pl=artist-raju-lama
+- Nepali Dohori (74 songs): Dohori and lok duets https://jhapat.live/#pl=dohori
+- Suju's OG Round (10 songs): The round from Suju's TikTok (@suzupah) that started Jhapat https://jhapat.live/#pl=tiktok-og
+
+## Artists
+
+382 artists sing in Jhapat. By number of songs (each song counted for its first-named artist):
+
+- Sugam Pokharel: 38
+- Sushant KC: 36
+- Sajjan Raj Vaidya: 35
+- Swoopna Suman: 32
+- Raju Lama: 30
+- Bipul Chettri: 28
+- Nepathya: 27
+- Nabin K Bhattarai: 26
+- Udit Narayan: 26
+- 1974 AD: 19
+- Bartika Eam Rai: 19
+- Narayan Gopal: 19
+- Neetesh Jung Kunwar: 19
+- Apurva Tamang: 17
+- Kali Prasad Baskota: 16
+- The Edge Band: 16
+- The Elements: 16
+- Brijesh Shrestha: 15
+- Sabin Rai: 15
+- Yabesh Thapa: 15
+- Ekdev Limbu: 14
+- Oasis Thapa: 14
+- Pramod Kharel: 14
+- Bikki Gurung: 12
+- Lov: 12
+- The Axe: 12
+- Trishna Gurung: 12
+- Cobweb: 11
+- Karma Band: 11
+- Melina Rai: 11
+- Albatross: 10
+- Kta Haru: 10
+- Kuma Sagar: 10
+- Monkey Temple Nepal: 10
+- Purna Rai: 10
+- Ram Krishna Dhakal: 10
+- Shiva Pariyar: 10
+- Sujan Chapagain: 10
+- Tribal Rain: 10
+- Chhewang Lama: 9
+- Samir Shrestha: 9
+- Adrian Pradhan: 8
+- John Rai: 8
+- Kandara: 8
+- Kunti Moktan: 8
+- Prakash Saput: 8
+- Rohit John Chettri: 8
+- Sunil Giri: 8
+- The Dreamcatchers: 8
+- Akash Khadka: 7
+- Almoda Rana Uprety: 7
+- Anmol Gurung: 7
+- Chirag Khadka: 7
+- Deepak Limbu: 7
+- Diwas Gurung: 7
+- Kamal Khatri: 7
+- Khem Century: 7
+- Pahenlo Batti Muni: 7
+- Shashwot Khadka: 7
+- Yash Kumar: 7
+- Astha Tamang-Maskey: 6
+- Nima Rumba: 6
+- Prabesh Kumar Shrestha: 6
+- Prajina: 6
+- Rajesh Payal Rai: 6
+- The Shadows 'Nepal': 6
+- Urgen Dong: 6
+- Wangden Sherpa: 6
+- Amrit Gurung-nepathya: 5
+- Ani Choying Drolma: 5
+- Anju Panta: 5
+- Ankita Pun: 5
+- AXIX: 5
+- GXSOUL: 5
+- Karan Bhatta: 5
+- Mahesh Kafle: 5
+- Naren Limbu: 5
+- Prakash Dutraj: 5
+- Prasant Tamang: 5
+- Prashant ezekiel rai: 5
+- Prem Dhoj Pradhan: 5
+- Pushpan Pradhan: 5
+- Rajina Rimal: 5
+- Ram Chandra Kafle: 5
+- Rockheads: 5
+- satish: 5
+- ShreeGo: 5
+- Tunna Bell Thapa: 5
+- Anil Singh: 4
+- Aruna Lama: 4
+- Asmita Adhikari: 4
+- Chumbak: 4
+- Deepak Bajracharya: 4
+- Dibya Subba: 4
+- Eleena Chauhan: 4
+- Gopal Yonjan: 4
+- Narayan Rayamajhi: 4
+- Sadhana Sargam: 4
+- Sudip Giri: 4
+- Sushant Ghimire: 4
+- Taradevi: 4
+- Vek: 4
+- Ankit Shrestha: 3
+- Ashutosh KC: 3
+- Basanta Thapa: 3
+- Bhakta Raj Acharya: 3
+- Deep Shrestha: 3
+- DJ Bishow: 3
+- Krishna KC: 3
+- Nishan Bhattarai: 3
+- Oshin Karki: 3
+- Prakash Shrestha: 3
+- Rachana Rimal: 3
+- Rajanraj Siwakoti: 3
+- Ramji khand: 3
+- Samikshya Adhikari: 3
+- Sanjeev Singh: 3
+- Sanjib Parajuli: 3
+- SD Yogi: 3
+- Tanka Budathoki: 3
+- The Uglyz: 3
+- Uday Sotang: 3
+- Artmandu: 2
+- Ayush Gauchan: 2
+- Baasuri Films: 2
+- Babu Krishna Pariyar: 2
+- Bibash Jk: 2
+- Bidhan Shrestha: 2
+- Bishwo Dong: 2
+- Bluesss: 2
+- Cd Vijaya Adhikari: 2
+- Danny Denzongpa: 2
+- Deepa Jha: 2
+- Deepak Kharel: 2
+- Devika Bandana: 2
+- Dharmendra Sewan: 2
+- Dinesh Dhakal: 2
+- Gulam Ali: 2
+- Hemant Sharma: 2
+- Hemanta Rana: 2
+- Hercules Basnet: 2
+- Karna Das: 2
+- Kavi G: 2
+- Kehar Sing Limbu: 2
+- Krishna Kafle: 2
+- Milan Newar: 2
+- Mingma Sherpa: 2
+- Mt.8848: 2
+- Mukti And Revival: 2
+- Nabin Bhattarai: 2
+- Narendra Pyasi: 2
+- Nepsydaz: 2
+- Om Bikram Bista: 2
+- Prashant Tamang: 2
+- Rabin Shrestha: 2
+- Rikesh Gurung Keys: 2
+- Sarin Tamang: 2
+- Saroj Pokharel: 2
+- Shallum Lama: 2
+- Shambhu Rai: 2
+- Shanti Shree Pariyar: 2
+- Shreya Sotang: 2
+- Sindhu Malla: 2
+- Subani Moktan: 2
+- Swar: 2
+- Swaroop Raj Acharya: 2
+- Tanka Timilsina: 2
+- Yankee Yolmo: 2
+- Aagantuk Kharel: 1
+- Aananda Karki: 1
+- Aashish Sachin: 1
+- Aastha Raut: 1
+- Abhaya: 1
+- Alish Nepking: 1
+- Amit Baral: 1
+- Amrit Sapkota: 1
+- Ananda Karki: 1
+- Arjun Sapkota: 1
+- Asha Bhosle: 1
+- Ashish Aviral: 1
+- Astha Raut: 1
+- B-8eight: 1
+- Babin Pradhan: 1
+- Bachchu Kailash: 1
+- Bakemono Gurung: 1
+- Basanta Sapkota: 1
+- Benisha Paudel: 1
+- Bharati Ghimire: 1
+- Bimal Adhikari: 1
+- Bimal Raj Chhetri: 1
+- Bimata Gharti Magar: 1
+- Bishnu Majhi: 1
+- Bro.-Sis. Band: 1
+- Buddha N. Shrestha: 1
+- Chintu Rimal: 1
+- Damber Nepali: 1
+- Deepa Narayan Jha: 1
+- Deepu Gurung: 1
+- Deeya Gurung: 1
+- Depak Limbu: 1
+- Devendra Bablu: 1
+- Dhiraj Rai: 1
+- Dilmaya Khati: 1
+- Dixita Karki: 1
+- Fuba Tamang: 1
+- Fuzzy Films: 1
+- Gyanu Rana: 1
+- Hari Giri Bimarshi: 1
+- Hari Lamsal: 1
+- Haribansa Acharya: 1
+- Hrittal: 1
+- Indira: 1
+- Indrajeet Mijar: 1
+- Indrakala Rai: 1
+- Iraj: 1
+- Jagadish Samal: 1
+- Jamesy: 1
+- Jhuma Limbu: 1
+- Karan Raj Karki: 1
+- Kehar Singh Limbu: 1
+- Khemraj Gurung: 1
+- Krinti Ale: 1
+- Kumar Basnet: 1
+- Kushal Belbase: 1
+- Kushal Grumpy: 1
+- Laxmi Malla: 1
+- Laxmi Thapa: 1
+- Lisson Khadka: 1
+- Lokesh Gurung: 1
+- Mallika Karki: 1
+- Mantra Band: 1
+- Mohan Khadka: 1
+- Mr. D: 1
+- Nickofficial: 1
+- Nima Raya: 1
+- Nischal Dawadi: 1
+- Pabitra Subba: 1
+- Pakku Panda: 1
+- Phiroj Shyangden: 1
+- Prabin Bedwal: 1
+- Prabisha Adhikari: 1
+- Pralhad Subedi: 1
+- Pramod Nirwan: 1
+- Prashna Shakya: 1
+- Pratap Das: 1
+- Prem Lama: 1
+- Raj Sigdel: 1
+- Ramesh Raj Bhattarai: 1
+- Rekha Shah: 1
+- Rohit Shakya: 1
+- Rupak Dotel: 1
+- Sabin Rai And The Pharaoh: 1
+- Salin Magar: 1
+- Sambhujeet Baskota: 1
+- Sameer Kharel: 1
+- Samir Acharya: 1
+- Samjhana Bhandari: 1
+- Samjhana Lamichhane Magar: 1
+- Santosh Sunar: 1
+- Shambhu Kunwar: 1
+- Shirish Khadka: 1
+- Shyam Karki: 1
+- Simpal Kharel: 1
+- Subash Khattri: 1
+- Sunita Subba: 1
+- Sunita Thegim: 1
+- Swapnil Sharma: 1
+- Tejash Regmi: 1
+- Thaneshwor Gautam: 1
+- The Hulaki: 1
+- Tika Prasain: 1
+- Trishala Gurung: 1
+- Umesh Pandey: 1
+- Utsav: 1
+- Various Artist: 1
+- Visual Arts studio: 1
+- VTEN: 1
+- Yam Baral: 1
+- Yogesh Baidhya: 1
+- Zanak Tamrakar: 1
+
+## Every song
+
+Title · artist. Titles and artists only; the songs play from YouTube.
+
+- 5:55 · Chirag Khadka
+- 5:55 : Maya · Chirag Khadka
+- 60 · Mt.8848
+- 9841 · Sajjan Raj Vaidya
+- A Hora Maya · Bimal Adhikari, Himal Sagar, Annu Chaudhary
+- A love letter to Darjeeling · Purna Rai
+- A Mai Re · Kuma Sagar
+- Aa Budi · Chirag Khadka
+- Aa Hai · Ekdev Limbu
+- Aadha · Astha Tamang-Maskey
+- Aadha Rogi · Raju Lama
+- Aadhi Bato Hindepachhi · Uday Sotang, Manila Sotang
+- Aafnai Jindagi · Pramod Kharel, Shiva Pariyar
+- Aago Bina Bidi Jaldaina · Shanti Shree Pariyar, Prabin Bedwal
+- Aago Ko Jhilko · Chirag Khadka
+- Aago Salkincha · Nabin K Bhattarai
+- Aaija Nidari · Nepathya
+- Aaina ra Daag · Pahenlo Batti Muni
+- Aaja Feri · Swoopna Suman
+- Aaja Hamro Bhet Bhako Dina · Melina Rai, Biraj Gautam, Sila Bahadur Moktan
+- Aaja Hamro Bhetbhako · Udit Narayan Jha, Asha Bhosle
+- Aaja Man Udera Bhagchha · Udit Narayan, Mahesh Khadka
+- Aaja Matra · Sajjan Raj Vaidya
+- Aajako Bihaani · Ani Choying Drolma
+- Aakash Bata · Dibya Subba
+- Aakhale · Yabesh Thapa
+- Aakhanma · Nabin K Bhattarai
+- Aako Chhu · Chumbak
+- Aama · Chhewang Lama
+- Aama · Laxmi Thapa
+- Aama · Pakku Panda
+- Aama · Sushant KC
+- Aama · The Shadows 'Nepal'
+- Aandheri Jastai · Anju Panta
+- Aanganai Bhari · Rabin Shrestha
+- Aankha Aankha Bichma · Ekdev Limbu
+- Aankha Chhopi Narou · Narayan Gopal
+- Aankha Ma Aaune Sapani (Female Version) · Sunita Thegim
+- Aankha Ma Timilai · Nabin K Bhattarai
+- Aankha Maa Aaune Sapani · Ekdev Limbu
+- Aankha Timro · Nabin K Bhattarai
+- Aankhaima Kasaiko · Narayan Gopal, Meera Rana
+- Aansu Ko Artha · Shiva Pariyar
+- Aare Kya Naam · Prasant Tamang
+- Aasare Mahinama · Prasant Tamang
+- Aasha · Sushant KC
+- Aasha · Swoopna Suman
+- Aashaa (II) · Bartika Eam Rai
+- Aashish · Bipul Chettri
+- Aashwasan · Swoopna Suman
+- Aath din · The Shadows 'Nepal'
+- Aatma · Naren Limbu
+- Aatma Ma · Kamal Khatri
+- Aattinchey · DJ Bishow
+- Aau Aau · Sugam Pokharel
+- Aau Aauna · Nima Rumba
+- Aau Na · Lov X, Bishesh Shrestha
+- Aau Timi · Prabesh Kumar Shrestha
+- Aaudai Jaadai (Timro Nyano) · The Uglyz
+- Aauna Sangai Nachau · Nima Rumba, Anna Dewan
+- Aaundai Jaandai · Sajjan Raj Vaidya, Manish Gandharva, Sarun Tamrakar
+- Aaune Baharaima · Bikki Gurung
+- Aayeko Ma · Diwas Gurung
+- Aayo Timro Yaad Aayo · Depak Limbu, Anju Pant
+- Abhimaan · Albatross
+- Abhinaya · ShreeGo
+- Acoustic #11 (Socheko) · Monkey Temple Nepal
+- Adha Raat Ma · Chintu Rimal
+- Adhuro · Prabesh Kumar Shrestha
+- Adhuro Prem · AXIX
+- Afnai Sansar Ma Kina · Albatross
+- Afnalenai Ghat · Prasant Tamang
+- Aghumai Salai Ta · Trishna Gurung
+- Ahile Bhana · Chumbak
+- Ajambari Maya · Sushant Ghimire
+- Ajambary Laula Pirati · Kali Prasad Baskota, Melina Rai
+- Ajhai · The Uglyz
+- Akasaima · Monkey Temple Nepal
+- Akorinchhu · Sabin Rai
+- Alapatra · Yabesh Thapa
+- Ali Ali · Shreya Sotang
+- Allarey · The Elements
+- Allarey Jovan · Bipul Chettri
+- Anaadi · Oasis Thapa
+- Anaginti Aatma · Ankit Shrestha
+- Andhakar Ko Ujyalo · Samir Shrestha
+- Angalney Chhu · Naren Limbu
+- Angalney Chu · Oshin Karki
+- Angalo · Bibash Jk
+- Anountho Mutu · Sajjan Raj Vaidya
+- Anoutho Byatha · Karna Das
+- Antarikchya · Prajina
+- Anumati · Bartika Eam Rai
+- Anumati · Monkey Temple Nepal
+- Anurodha · Bikki Gurung
+- Aparibhasit · Swar, Swapnil Sharma, Rohit Shakya
+- Aparichit Bhawana · Oasis Thapa
+- Arka Ki Timi · Anil Singh
+- Arthahin Duniya · Chirag Khadka
+- Aru Juni · Apurva Tamang
+- Asaar · Bipul Chettri
+- Asarai Mainama · Diwas Gurung
+- Astitwa · cobweb
+- Atteri · Sushant KC
+- Autai Pirati · Anmol Gurung
+- Awaz · Albatross
+- Awaz Deu · Om Bikram Bista
+- Baacha Bhayo · Swoopna Suman
+- Baadal · Purna Rai
+- Baaf · Artmandu, Sujan Chapagain, Bidhya Tiwari
+- Baaki · Bartika Eam Rai
+- Baan Ma Fulyo Phool · Aagantuk Kharel
+- Babari Rang · Anmol Gurung, Asmita Adhikari
+- Bacha · Karan Bhatta, Anup Kunwar
+- Bachau · Albatross
+- Bachunjelilai · Ramkrishna Dhakal, Lata Mangeshkar
+- Badal · Rohit John Chettri
+- Badal Barsa Bijuli · Prashna Shakya, Ananda Karki
+- Badal Haru · Deep Shrestha
+- Badal Pariko Deshbata · Raju Lama
+- Badala Barilai · Prakash Saput, Devi Gharti
+- Badhyatale · Narayan Rayamajhi, Prashant Tamang
+- Badulki · Sugam Pokharel
+- Bagaicha · Kta Haru
+- Bagaichama Najau Timi · Udit Narayan
+- Bagirakha · Kavi G
+- Bahana · Ekdev Limbu
+- Bahun Baje Kina Kaseko · Khem Century, Deepika Bayambu Magar
+- Baiguni Chau Bhanu Bhane · Prakash Shrestha
+- Baimaani · Sabin Rai, The Pharaoh
+- Baimani · Sushant KC
+- Baini Jhyalaima · Prakash Dutraj
+- Baje ko Bajang · Kuma Sagar
+- Bajeko Bajhang · Kuma Sagar
+- Balapanko Umera · Samikshya Adhikari
+- Banda Kotha · ShreeGo
+- Bandha Mayale · Udit Narayan
+- Banideu · Akash Khadka
+- Banki Chari · Rupak Dotel, Anju Panta, Subash Bhusal
+- Bardali · Sushant KC
+- Barko Berera · Rachana Rimal
+- Baru Ma Haschu · The Elements
+- Basa Sundari.... · Deepu Gurung
+- Basant · Bipul Chettri
+- Batas chalyo · Ani Choying Drolma
+- Batash · Shashwot Khadka
+- Behos · Sushant KC
+- Behoshimaa · Pramod Kharel
+- Behuli · Iraj
+- Behuli · Sajjan Raj Vaidya
+- Beniko Bajara · Ram Chandra Kafle, Samikshya Adhikari
+- Bhaagera · Sushant KC, LIL Rock Look
+- Bhaans Ghari · Bipul Chettri
+- Bhagyamai Nabhayeko Manchhe · Eleena Chauhan
+- Bhaigo · Raju Lama
+- Bhaigo Aba_MUP · Kamal Khatri
+- Bhanai · Tribal Rain
+- Bhanchhan Kohi Jindagani · Kunti Moktan
+- Bhanchhu Aaja · SugamPokharel, Anju Panta
+- Bhanera Hune Bhaye · Raju Lama
+- Bhari Bhari · Diwas Gurung
+- Bharosha · Ekdev Limbu
+- Bhat Bhatey · Akash Khadka
+- Bhatbhate · Nepathya
+- Bhawana · Apurva Tamang
+- Bhawana · Rockheads
+- Bhawanama · Raju Lama
+- Bhedako Oon Jasto · Nepathya
+- Bhedhi Gothaima · Kandara
+- Bhikhaari · Oasis Thapa
+- Bhok Lagyo · Gopal Yonjan, Meera Rana
+- Bholi · Bikki Gurung
+- Bhool · Albatross
+- Bhram · Apurva Tamang
+- Bhulideu · Prajina
+- Bhulney Chaina · Akash Khadka
+- Bhun Bhun · Anju Panta
+- Bhunti · Nishan Bhattarai
+- Bichhodko Pida · Dilmaya Khati, Narayan Gopal
+- Bidaai · Rohit John Chettri
+- Bidai Bhana Saila 2 · Ramesh Raj Bhattarai, Rachana Rimal
+- Bigreko Manche Ma · Damber Nepali
+- Bihana Utthne Bittikai · Ram Krishna Dhakal
+- Bihani Kiran · Nabin K Bhattarai
+- Bihani Pahilo · Ananda Karki
+- Bimbaakash · Bartika Eam Rai
+- Binjuri · SD Yogi
+- BIRAM · Purna Rai
+- Birami Sahar · Dibya Subba
+- Birata Ko Chino · Narayan Gopal
+- Birseko Chaina · Swoopna Suman
+- Birseko Chainau Bhanne · Rohit John Chettri
+- Birside Vanchhou Mayalu · Samikshya Adhikari
+- Birsiney Hau Ki · The Elements
+- Birsu Bhanchu · The Edge Band
+- Biruwa · Kta Haru
+- Bishwos Todera · Sanjeev Singh
+- Bistarai · Bikki Gurung
+- Bistarai · Rohit John Chettri
+- Biteka Ti Pal Haru · Nabin K Bhattarai
+- Bloom / Basanta · Prajina
+- Bola Maya · Prakash Saput
+- Buddha · The Shadows 'Nepal'
+- Bujhau Malai · Sushant Ghimire
+- Bujhideu · Samir Shrestha
+- Bujhne Lai · Tunna Bell Thapa
+- Cha Maya Chapakai · Deepak Limbu, Mandavi Tripathi
+- Chaar Dewar · Samir Shrestha
+- Chadera · Lov X, Bishesh Shrestha
+- Chahana · Nabin K Bhattarai
+- Chahana Hoina · Nabin K Bhattarai
+- Chahanaley · Bluesss
+- Chahanchhu · Saroj Pokharel, Rachana Rimal
+- Chahanchhu 2 · Saroj Pokharel, Pratap Das
+- Chahare Sari · Kuma Sagar
+- Chainejo Jindaganima · Sujan Chapagain, ArtMandu, Salina Bk
+- Chalchitra · Apurva Tamang
+- Chalechha Batas Sustari · Shambhu Rai
+- Chameli Phoola · Kuma Sagar
+- Chanchale Aankha Mero · Sindhu Malla
+- Chanchale Kanchhi · Kandara Band
+- Chandra Kot Ki Nani · Kandara
+- Chapali Height · Sabin Rai
+- Char Tolako Bala · Khem Century, Annu Chaudhary
+- Chari Basyo · Kali Prasad Baskota
+- Chari Chatta Pari · Rajan Raj Siwakoti
+- Charile Ta Chhadera · Ram Krishna Dhakal
+- Chatta Maya · Rachana Rimal & Nabin Rawal
+- Chatta Rumal · Dharmendra Sewan, Melina Rai, Shambhujeet Baskota
+- Chaubandima Patuki · Aastha Raut
+- Chauka Dau · Babu Krishna Pariyar, Shanti Shree Pariyar
+- Chhaina Malai Pir · Sanjib Parajuli
+- Chhamak Chhamak · Santosh Sunar
+- Chhapamar Aakhale · Eleena Chauhan
+- Chhekyo Chhekyo · Rabin Shrestha
+- Chhoto Chha · Raju Lama
+- Chhudaina Timro Mayale · 1974 Ad
+- Chhutiyera Timi Sanga · Rajina Rimal
+- Chhutnalai Po Raichha kyare · Thaneshwor Gautam, Shanti Shree Pariyar
+- Chhuttiyera Timi Sanga (Kamana) · Pramod Kharel
+- Chihan Ki Pari · Shirish Khadka
+- China Company · Bro.-Sis. Band
+- China Japan · Mahesh Kafle
+- Chinta · Tribal Rain
+- Chiso Chiso Hawa Ma · Danny Denzongpa
+- Chitikkai Bha Chu Re · Sindhu Malla
+- Chitthi · Phiroj Shyangden
+- Chitthi Bhitra · Sajjan Raj Vaidya
+- Chitthi Timilai Lekhu · Shambhu Rai
+- Chiya Barima · The Axe Band
+- Chiya Barima Ho · Deepa Jha
+- Chodera Najau · Astha Tamang-Maskey
+- Choli Mailai Bho · Prakash Dutraj, Bhumika Giri
+- Choli Ramro · Kunti Moktan
+- choliko tuna · Krishna Kafle, Samikshya Adhikari
+- Chudaina · Nepsydaz
+- Chulbul Chulbul · Sujan Chapagain, Sunita Thegim
+- Chundaina · 1974AD
+- Chyangba & The Bloody Revolution · 1974 Ad
+- Chyanti Mayalu · Ekdev Limbu
+- Crush · Sarin Tamang
+- Daar · Shallum Lama
+- Daara Lagcha · Tunna Bell Thapa
+- Daiba · Pushpan Pradhan
+- Daiba Tero MN · Ram Krishna Dhakal
+- Damai Maharaj · Prakash Saput
+- Danda Pari (Mero Sano Gaun Chha) · Almoda Rana Uprety
+- Dandaghare Saili · Krishna KC, Swaroop Raj Acharya
+- Darauchha Mann · Prabesh Kumar Shrestha
+- Dashain Aayo · Sugam Pokharel
+- Dashain Aayo · Udit Narayan, Deepa Narayan Jha, Juna Prasai, Narayan Lama
+- Dashain Tihar · Sugam Pokharel
+- Daya Baya · Sabin Rai
+- Dejavu · Lov X
+- Dekhe Timilai Hijo · The Axe
+- Deorali Darah · Bipul Chettri
+- Deshle Ragat Mage · Gopal Yonjan
+- Deurali · Naren Limbu
+- Deurali Bhanjyang · 1974AD
+- Deuralima · Prakash Dutraj, Bhumika Giri
+- Dhadkan Bhitra · Udit Narayan Jha, Sadhana Sargam
+- Dhairya · Sajjan Raj Vaidya
+- Dhaka Topi · The Elements
+- Dhalkyo Dhalkyo · Deepak Limbu, Mandavi Tripathi
+- Dhangadiko Busma · Amrit Sapkota, Samikshya Adhikari, Kamala Ghimire
+- Dhani Bau Ko Chhori · Hrittal
+- Dhanko Bala Jhule · Udit Narayan Jha, Deepa Jha, Bk Shahi
+- Dhanyabad · Sushant KC, Foeseal
+- Dhanyavaad · Sabin Rai & The Pharaoh
+- Dharan · Kta Haru
+- Dhaukhauna Ruwauna · Sudip Giri
+- Dherai Dherai · The Axe
+- Dherai Maya Garchhu · Bishnu Majhi, Ramji Khand
+- Dhokebaaj · Eleena Chauhan
+- Dhun · Rockheads
+- Dhurwa Tara · Purna Rai
+- Didi Bahini · Neetesh Jung Kunwar
+- Din Matra Haina · The Axe
+- Din Ra Hapta · Brijesh Shrestha
+- Diula Maya Timilai · Sunil Giri
+- Doko Bunne · Kehar Singh Limbu
+- Don't Worry · Sushant KC
+- Doori Majboori · Cd Vijaya Adhikari, Prabisha Adhikari
+- Drishya · Apurva Tamang
+- Driver Ma Mailo · Ram Chandra Kafle
+- Dubayo Papi Mayale · Pramod Kharel
+- Dubo Phulyo · Hemanta Rana, Hritika Shrestha, S.D. Yogi
+- Dui Diney Jindagi · Yabesh Thapa
+- Dui Diney Pahuna · Neetesh Jung Kunwar
+- Duita Phool Deuralima · Narayan Gopal
+- Eauta Manchhe · Sugam Pokharel
+- Eh Saathi · Bipul Chettri
+- Ek Bhanda Dui · Swoopna Suman
+- Ek Choti · AXIX
+- Ek Dui Teen · Oasis Thapa
+- Ek Kaan Dui Kaan Maidaan · Melina Rai, Aashish Sachin
+- Ek Muskaan (Ankit Dhakal) · GXSOUL
+- Ek Sarvanaam · Sajjan Raj Vaidya
+- Ek Tarfi · Karan Bhatta
+- Ekadeshma · Sajjan Raj Vaidya
+- Ekkasi · Yabesh Thapa
+- Eklai Bhayeni (Mero Adhuro Prem) · Sujan Chapagain, Artmandu
+- Eklai Jiuna Sikey · Vek
+- Eklo Chu · 1974AD
+- Eklo Jeevan · Cobweb
+- Euta Chhithi · The Axe
+- Euta Sapana Chha (Male Version) · Pushpan Pradhan
+- Eutai Gham · Sugam Pokharel
+- Fakaula Timilai · Oasis Thapa
+- Fakauna Ma · Sushant KC, LIL Rock Look, Sheeesh Hardik
+- Falling Apart · Sushant KC
+- Farkanna Hola · John Rai
+- Farkena Timro Maan · Nabin K Bhattarai
+- Farki Herda · Swoopna Suman
+- Feri Bhet Nahola · Rikesh Gurung Keys
+- Feri Jaalma · Kali Prasad Baskota, Somiya Baraili, Rikesh Gurung
+- Fewa Talma Saili · Shiva Pariyar
+- Fewataal · Yabesh Thapa
+- Fijeko Kesh · Ekdev Limbu
+- Fika Fika Chhu · Nabin K Bhattarai
+- Fikka Fikka · Kamal Khatri, Melina Mainali
+- Fikka Fikka · Swoopna Suman, Nepsek
+- First Date (Pahilo Bhet) · Neetesh Jung Kunwar
+- Flirty Maya · Neetesh Jung Kunwar
+- Fula Le Dhakaula Timilai · Lov X
+- Fulbari · Yabesh Thapa
+- Fulkumari · Basanta Thapa
+- Fulthunge Rani · Sujan Chapagain
+- Fun Funy · Kali Prasad Baskota, Melina Rai, Shankar Thapa
+- Funtastic (Pani Paryo) · Almoda Rana Uprety
+- Furfuri · Kuma Sagar
+- Gahiraima · Sunil Giri
+- Gahiro · Monkey Temple Nepal
+- Gahiro Gahiro · Bipul Chettri
+- Gainey Dajai · Trishna Gurung
+- Gajal Tiki · Ekdev Limbu, Santosh Sunar
+- Gajale Sunchari · Sujan Chapagain, Artmandu
+- Gajalu · Sushant KC
+- Gajalu Ti Thula Thula · Gulam Ali
+- Gajalu Tika · Raju Lama
+- Gala Pukka · Sujan Chapagain
+- Galti Mero Chaina · Karan Raj Karki
+- Gandakiko Tiraima · Amrit Gurung-nepathya
+- Gari Khana Deu · Albatross
+- Gaun Gaun Bata Utha · Nepathya
+- Gaun Ki Kanchi · Raju Lama
+- Gauthali · Pahenlo Batti Muni
+- Gayo Ta Gayo · Sushant KC
+- Ghaam Chaya · Tunna Bell Thapa
+- Gham Ko Saano Tukra · Astha Tamang-Maskey
+- Ghampani · Bikki Gurung
+- Ghar (Yaadharu) · Bartika Eam Rai
+- Ghar Kaha Paryo · Swoopna Suman
+- Ghar Kata Ho Bainiko · Prakash Dutraj, Shanti Shree Pariyar
+- Gharma Chhe Chitikka · Umesh Pandey
+- Gharma Paral · Samjhana Lamichhane Magar, Kalpana Shreepal, Milan Lama
+- Gharwali · Sunil Giri
+- Ghasa Katau Kholi Dobana · Samjhana Bhandari
+- Ghumi Ghumi · Sujan Chapagain, Shanti Shree Pariyar
+- Ghumi Phiri · Sajjan Raj Vaidya
+- Ghumna Jau Engine Gadima · S.D Yogi
+- Ghumti Ma Na Aau Hai · Premdhoj Pradhan
+- Gojima Daam Chhaina · Rajanraj Siwakoti, Melina Rai, Grishma Siwakoti
+- Goreto · satish
+- Gorkha Paltan · Prashant Tamang, Anju Panta
+- Gorkhe Khukuri · Nischal Dawadi
+- Gothalo Janda · Kunti Moktan
+- Gulabi · Sushant KC
+- Gunaaso · Oasis Thapa
+- Gurasa Fulda Banai Ghamailo · Sadhana Sargam
+- Gurasai Phulyo · Trishna Gurung
+- Haami Aayou · Diwas Gurung
+- Hajar Sapana · Swoopna Suman
+- Hajar Sapanaharu · Bhakta Raj Acharya
+- Hajaraw Rahara · Anmol Gurung
+- Halla Chalecha · Raju Lama
+- Hallantey · Neetesh Jung Kunwar
+- Hami · Prajina
+- Hamri Aama · Haribansa Acharya
+- Hamro Kahani · Neetesh Jung Kunwar
+- Hamro Maya · Udit Narayan
+- Hamro Nepalma · Neetesh Jung Kunwar
+- Hangama Bho · Pramod Kharel
+- Happy Birthday · Nima Rumba
+- Har Saanjh · The Edge Band
+- Har Yug Hos · Pratap Das, Prabisha Adhikari, Alish Karki
+- Harauna Chahanchu · Monkey Temple Nepal
+- Harauna Deu · Swoopna Suman, Sushant KC, Foeseal
+- Harayeko Maya · ShreeGo
+- Hardina · Tunna Bell Thapa
+- Harpal · Naren Limbu
+- Hasi Hasi lajaune (Manaima Sanumaya) · Visual Arts studio, S.D. Yogi, Bigyani Parajuli
+- Hasi Hasi Lajaune Manima Sanumaya · Samikshya Adhikari, SD Yogi
+- Hasirakhana · Brijesh Shrestha
+- Hataarindai, Bataasindai · Sajjan Raj Vaidya
+- Hataika Paujale · Kushal Belbase, Shanti Shree Pariyar
+- Hawa Jastai · John Rai
+- Hawa Le · Sushant KC
+- Hawaaijahaaj · Bartika Eam Rai
+- Hawaijahaj · Sajjan Raj Vaidya
+- Hazaar Sapana · 1974ad
+- Hearty Maya · Neetesh Jung Kunwar
+- Hera Na · Samir Shrestha
+- Herda Herdai · Raju Lama
+- Herda Herdai · Sushant KC
+- Herda Ramro · Dharmendra Sewan
+- Here Timlai · Mohan Khadka & Sunita Budha Chhetri
+- Heri Rahana Deu · Kali Prasad Baskota
+- Herideuna · Mr. D
+- Hey Maya Meri Maya · Prabisha Adhikari, Badal Thapa
+- Hid'da Hid'dai · Adrian Pradhan
+- Hidda Hiddai · Bikki Gurung
+- Hijo Aja · Wangden Sherpa
+- Hijo Arkai Sanga · Yash Kumar
+- Hijo Samma · Prashant Tamang
+- Himala ko Choro (14 Peaks: Soundtrack) · Swapnil Sharma, Rohit Shakya
+- Hira Katne Hirai · Ramkrishna Dhakal
+- Hitaiko Maya · Neetesh Jung Kunwar
+- Hiu Bhanda Chiso · Prasant Tamang
+- Ho Ra Ho · Tejash Regmi, Prakash Parajuli, Rina KC
+- Holaa · Bartika Eam Rai
+- Holi · Sugam Pokharel
+- Hongkong Pokhara · Kandara Band
+- Hunude Je Hunuchha · Tribal Rain
+- Huri Batas · Chumbak
+- Huri Chalyo · Prashant ezekiel rai
+- Hyatteri · Sajjan Raj Vaidya
+- I Like You (Anischaya) · Sushant KC
+- I Love You · Anil Singh
+- I Need You · Prasant Tamang
+- Indreni · Nickofficial
+- Insta Ko Photo · Kali Prasad Baskota
+- Ishara · Chhewang Lama
+- Ityaadi · Bartika Eam Rai
+- J J Bhanchau · Sugam Pokharel
+- Jaalma · Kali Prasad Baskota, Someya Baraili
+- Jaandai Chu Taadha · The Edge Band
+- Jaat · Chhewang Lama
+- Jaba Din · Sugam Pokharel
+- Jaba Tara Ganera · Pramod Nirwan
+- Jaba Timi Aayo · Sabin Rai
+- Jaha Bhaye Ni · Apurva Tamang
+- Jail pani sahula · Melina Rai, Bal Bahadur Rajbanshi
+- Jala Udera Mero Jale Rumala · Hemant Sharma
+- Jale Rumal Fatyo (Kura Bujhna Parcha 2) · Prakash Saput, Samikshya Adhikari
+- Jali Rumal mai · Trishna Gurung
+- Jam Bho Maili · Prakash Dutraj, Shanti Shree Pariyar
+- Jam Saili · Bimata Gharti Magar, Khem Century
+- Jamna Ekanta Ma · Karan Bhatta, Akash Khadka
+- Janam Janam Jiula Sangai · Aananda Karki
+- Jani Jani · Yash Kumar
+- Jani Na Jani · Oasis Thapa
+- Jati Birsyo Timro Yad · Shiva Pariyar
+- Jati Marimete Pani · Kunti Moktan
+- Jati Maya · 1974AD
+- Jaula Relaima (Female Version) · Kamal Khatri
+- Jaya Hos Timro · Ani Choying Drolma
+- Je Chhau Timi · Swoopna Suman
+- Jeevan · Sajjan Raj Vaidya, Dixita Karki
+- Jeevan Ho Gham Chhaya-Yo Jindagani · Amrit Gurung-nepathya
+- Jeewan Fulne Mero Lahara · Sunil Giri
+- Jewnalai Garo Bho · The Edge Band
+- Jham Jham · Kta Haru
+- Jhandai · Sushant KC
+- Jhar · Kta Haru
+- Jhari · Nabin K Bhattarai
+- Jhari · Swoopna Suman
+- Jhari · Yabesh Thapa
+- Jhari Parchha · Nabin Bhattarai
+- Jhari Pareko Din · Babin Pradhan
+- Jhhari ko Raat · Albatross
+- Jhim Jhim · Ekdev Limbu, Neha Kakkar, Rajat Nagpal, Rana Sotal
+- Jhim Jhimaune Aankha · Ekdev Limbu
+- Jhimkaideu Pareli · Ram Chandra Kafle
+- Jhirma Uninu · Deep Shrestha
+- JHUT · Lov X, Gokul ghimire
+- Jhutho Hoina Yo Kura Sacho Chha · Udit Narayan, Deepa Jha
+- Jhuto Maya · The Edge Band
+- Jhuto Maya · Yankee Yolmo
+- Jhuto Satya · Astha Tamang-Maskey
+- Jhyal Bata · Sushant KC
+- Jhyalma Parda Chha · Khem Century, Suman Thapa Magar
+- Jiban Jatra Ho · Kali Prasad Baskota
+- Jindagi Ko Gaadi · The Elements
+- Jindagi Ko Sahara · Udit Narayan
+- Jindagi Sarara · Sushant Ghimire
+- Jiskidai Jiskaudai · Shashwot Khadka
+- Jiudai chu · The Dreamcatchers Official
+- Jiunu Nai Hola · Tribal Rain
+- Jiwan Maya · Purna Rai
+- Jobana · Basanta Thapa, Samikshya Adhikari
+- Jod Ghatau · Simpal Kharel, Manzil Shrestha, Smita Dahal
+- Jodi Malewa · Ramji Khand, Samjhana Bhandari
+- Jogale Huncha Bhet · Nepathya
+- Joon Jhai Muhar · Raju Lama
+- Jooni Jooni · Rohit John Chettri
+- Jumla · Sunil Giri
+- Jun Haina Ful Haina Jun Tipi Diun ki · Asmita Adhikari, Mahesh Kafle
+- Jun Maya Lai · Pramod Kharel
+- Jun Na Heri · Wangden Sherpa, Sushant Ghimire
+- Juna Jhain · Nepathya
+- Juneli Chari · Pramod Kharel
+- Juneli Raatma · Swoopna Suman
+- Juni · Sajjan Raj Vaidya
+- Juni Vari Lai · Oasis Thapa
+- Junkeri · Bipul Chettri
+- Junko Jyoti · Deepak Limbu, Mahesh Khadka
+- Jyanle Timlai · Almoda Rana Uprety
+- K Garna Sakchau · GXSOUL
+- K Garu? · Apurva Tamang
+- K Huncha Bhanera · DJ Bishow
+- K Hunthyo Hola Hami Sangai Bhayeko Bhaye? · Bartika Eam Rai
+- K Maya Lagcha Ra? · Nishan Bhattarai, ArtMandu, Ankit Babu Adhikari, Eleena Chauhan
+- K pais Nepali · The Shadows 'Nepal'
+- K Saro Ramri Bhako · Swoopna Suman
+- K Sochey Thiye K Vaidiyo · Oshin Karki
+- K Tero K Mero · Cobweb
+- K Yehi Prem Ho · Sugam Pokharel
+- K Yo Maya Ho · B-8eight
+- K Yo Maya Ho · Hercules Basnet
+- Ka Kha Ga · Sajjan Raj Vaidya
+- Kaalpanik / Maayajastai · Bartika Eam Rai
+- Kafal Kamla · Zanak Tamrakar
+- Kafle · Jhuma Limbu
+- Kaha Hola Ghar · Karma Band
+- Kaha Jau · Sushant KC
+- Kaha Ma Jaau · Swoopna Suman, Yodda, Rohit Shakya
+- Kahi Katai · Apurva Tamang
+- Kahile Kahi · Karma Band
+- Kahile Kahile · 1974 Ad
+- Kahile Timro Pachhurima · Udit Narayan Jha
+- Kahiley Kahi · Bipul Chettri
+- Kaile Vetne Khai · Almoda Rana Uprety
+- Kaile Vetne Khai 2 (Nyasro) · Almoda Rana Uprety
+- Kaile Vetne Khai 3 (Thopa Thopa) · Almoda Rana Uprety
+- Kale Ketale · Ashish Aviral, Asmita Adhikari
+- Kali · Pushpan Pradhan
+- Kalipare Dai Kati Ramro · Taradevi
+- Kalo · Tribal Rain
+- Kalo Keshma Reli Mai · Dinesh Dhakal
+- Kalo/Seto · Purna Rai
+- Kalpana · Oasis Thapa
+- Kammar Mathi · Melina Rai
+- Kanchha-Kanchhi · Tanka Timilsina, Prabisha Adhikari
+- Kanchhi Ko Allare Jovan · Bidhan Shrestha
+- Kanchi Hey Kanchi · Brijesh Shrestha, Nikita Thapa
+- Kanda Rakhi Mannbhari · Udit Narayan Jha
+- Kantipur Nagari · Neetesh Jung Kunwar
+- Karke Najar · Sanjib Parajuli, Tika Prasain
+- Karma (Ghar Aangan) · Karma Band
+- Karnali · Sugam Pokharel
+- Kasaiko Maya · Cobweb
+- Kasailai Nasodhi Timi Man Paraye · Udit Narayan, Deepa Jha
+- Kasari · The Dreamcatchers Official, Angu Bhutia
+- Kasari · Yabesh Thapa
+- Kasari 1 MD · Mingma Sherpa
+- Kasari Bhanu · Swoopna Suman
+- Kasari Kasari 2 · Tanka Budathoki, Melina Rai
+- Kasari Ma Bhule · Narayan Gopal
+- Kasari Samjhau · Sugam Pokharel
+- Kasham Ho Kasham · SugamPokharel
+- Kasle Choryo Mero Maan · Udit Narayan Jha, Sadhana Sargam
+- Kasmire Pachhyauri · Babu Krishna Pariyar & Deepika Bayambu Magar
+- Kasto Ho Yo · Rajina Rimal, Sugam Pokharel
+- Kasto Yo Din · The Edge Band
+- Katai Uslai · Bipul Chettri
+- Katha · Ankit Shrestha
+- Katha: Episode III · Sajjan Raj Vaidya
+- Kathmandu Cowboy · Wangden Sherpa
+- Kati Din Bite · Sugam Pokharel
+- Kati Ramro · Raju Lama, Yogita Moktan
+- Ke Bhanne Hamro Samay · Indrajeet Mijar, Prakash Shrestha
+- Ke Bhannu Ra Khai · Pushpan Pradhan, Rachana Rimal
+- Ke Bhayo Lau Na Ni · Udit Narayan, Deepa Jha
+- Ke Birayan · Anju Pant
+- Kehi Jyada · Ekdev Limbu
+- Kehi Mitho Baat Gara · Narayan Gopal
+- KESHARI (Kabbadi 4- The Final Match) · Baasuri Films
+- Kewal · Bikki Gurung
+- Khai · Bartika Eam Rai
+- Khali · Bikki Gurung
+- Khali Yo Mero Man Maa · Nabin K Bhattarai
+- Khandai Nakhako · Nabin Bhattarai
+- Khani Ho Yahmu · Trishna Gurung
+- Khaseka Tara · Albatross
+- Khate II · The Uglyz
+- Khel Chakraai · Oasis Thapa
+- Kheladi · Sushant KC, Utsav
+- Khelauna · Sajjan Raj Vaidya, Karma Lala
+- Khelauna · Swoopna Suman
+- Kherai Jane Maya · Kehar Sing Limbu
+- Khoj · ShreeGo
+- Khoj · The Elements
+- Khola Kharey · Purna Rai
+- Kholai Khola · Neetesh Jung Kunwar
+- Khushi · Oasis Thapa
+- Khushi (Timro Laagi) · Bartika Eam Rai
+- Khusi · The Dreamcatchers Official
+- Khusi Umanga · Nabin K Bhattarai
+- Khutta Tandai Gara · Kunti Moktan
+- Kina Bhanenau · Prajina
+- Kina Boldainau · Ekdev Limbu
+- Kina Kina Timro Tasbir · Gulam Ali
+- Kinideu Na Saila Dai · Sadhana Sargam
+- Ko Hau Timi · Karma Band
+- Ko Haw Timi · Prashant ezekiel rai
+- Ko Hola Tyo · Sunil Giri
+- Ko Hola Tyo (Female Version) · Asmita Adhikari
+- Koshi Ko Pani · Nepathya
+- Kramasha · Swoopna Suman
+- Kripaya · Pahenlo Batti Muni
+- Kshitiz Paari · satish
+- Kun Shristi Ki Pari Hau Timi · Deepak Limbu, Rajina Rimal, Mahesh Khadka
+- Kunai Din (The Coffee Song) · Swoopna Suman
+- Kunai Mod · Prashant ezekiel rai
+- Kura · The Dreamcatchers Official, Angu Bhutia
+- Kura Bujhna Parcha · Prakash Saput, Shanti Shree Pariyar, Samikshya Adhikari
+- Kura Kani · Brijesh Shrestha
+- Kuraakaani · Sajjan Raj Vaidya
+- Kurauni · Kali Prasad Baskota
+- Kurirahe Ma · Ashutosh KC
+- Laakhau Hajarau · Yabesh Thapa
+- Lagchha Malai · Sugam Pokharel
+- Lahare Bara Ghumaune Chaut · Aruna Lama
+- Lahure · Chhewang Lama
+- Lahure 2 · Chhewang Lama
+- Lahure Dai · The Axe
+- Lai Bari Lai · Kumar Basnet
+- Lai Bari Lai · Vek
+- Laideu Maya · Devika Bandana, Shambhujeet Baskota
+- Laijanay Ho Ki · Yankee Yolmo
+- Laijau · Diwas Gurung
+- Laijau Hai Timro Ghar · Yabesh Thapa
+- Laijau Malai · Abhaya, The Steam Engines
+- Laijau Na · Prabesh Kumar Shrestha
+- Laijaw Malai · Tribal Rain
+- Lajaune Baani · Chhewang Lama
+- LAJAYERA · Sujan Chapagain
+- Lajjawati Jhar · Mahesh Kafle
+- Lako Maya Laina · Sunita Subba, Raju Lama
+- Lali Joban · Narayan Rayamajhi, Premraja Mahat, Komal oli
+- Lali Joban Jancha Ki Hajura · Indira
+- Lathi Charge Nagara Mero Mayama · Ram Chandra Kafle, Sindhu Malla
+- Lau Suna Ma Bhanchhu · Narayan Gopal
+- Laz Ko Lali · Udit Narayan Jha, Mallika Karki
+- Lekaki He Maya · Kandara Band
+- Life Jacket · Chirag Khadka
+- Lolita · Nima Rumba
+- Lopchu ko Orali · Bipul Chettri
+- Lori · Pahenlo Batti Muni
+- Love Paryo · Kta Haru
+- Lukaamaari · Sajjan Raj Vaidya
+- Lukai Narakha · Shashwot Khadka
+- Lukichhipi Lukichhipi · Devika Bandana, Shambhujeet Baskota
+- Lukna Deu · The Axe
+- Lumle Kadema · Krishna KC, Samikshya Adhikari, Eleena Chauhan
+- Ma (Cycle) · Kuma Sagar
+- Ma Aankha Ma Rakhine · Aruna Lama
+- Ma Aaudai Chhu · The Axe
+- Ma Bachekai · Pramod Kharel
+- Ma Bato HIdejhai · Pahenlo Batti Muni
+- Ma Kaile Haseko Thye · Yash Kumar
+- Ma Ke Bhanu · Hercules Basnet, Somiya Baraili
+- Ma Mare Pani · Swar, Swapnil Sharma, Rohit Shakya
+- Ma Mauntama · Om Bikram Bista
+- Ma Maya Laudina · Raju Lama
+- Ma Ta Dur Dekhi · Deep Shrestha
+- Ma Timrai · Salin Magar
+- Ma Timrai Hoon · Amit Baral
+- Ma Timrai Hu · Rikesh Gurung Keys
+- Ma Timro · Swoopna Suman
+- Ma Tira Farki Herana · Karan Bhatta, Anup Kunwar
+- Maachi Kadaile · Diwas Gurung
+- Maaf Garideu · Raju Lama
+- MAAT LAGYO · Anmol Gurung
+- Machi Marna Jau · Bidhan Shrestha
+- Magera Paune Bhaye Ma · Deepak Limbu, Chetan Sapkota
+- Mai Runchu · diwas gurung
+- Maile Mayale Diyeko Chino · Rajesh Payal Rai
+- Maile Timilai · Anju Pant
+- Maili · Ankita Pun
+- Makhamali · Sujan Chapagain, ArtMandu, Sunita Thegim
+- Makhamali · The Hulaki
+- Makhamali Maya · Sadhana Sargam
+- Malaai Chaana Na · Sajjan Raj Vaidya
+- Malai · Kavi G
+- Malai Angali Deu · Sabin Rai
+- Malai Bhanna Deu · Shashwot Khadka
+- Malai Jindagi Yo Lagchha · Narayan Gopal
+- Malai Pani Angrejima · Deepa Jha, Rajesh Payal Rai
+- Malai Phool Mann Parchha · Rajesh Payal Rai, Anju Panta
+- Malai Yo Jindagile · Ram Krishna Dhakal
+- Man Magan · Deepak Bajracharya
+- Man Pareko Manchhe · Khem Century, Bina Budha Magar
+- Mana Ka Kura · Shashwot Khadka
+- Mana Ki Rani · Kuma Sagar
+- Mana Ko Ekanta · Lov X
+- Mana Ko Rakshyak · Shashwot Khadka
+- Mana Mailay · Kta Haru
+- Manaka kura · Purna Rai
+- Manma Chha Nepal · Raju Lama
+- Mann · Bipul Chettri
+- Mann Chari · Sushant Ghimire
+- Mann Ka Bhawana · Apurva Tamang
+- Mann Ko Dailo · Sugam Pokharel
+- Mannmannai · Karna Das
+- Mantramugdha · satish
+- Maridinchu · GXSOUL
+- Marijau · Bikki Gurung
+- Marijau2 · Bikki Gurung
+- Maryau Maryau Malai · Deepak Limbu, Sadhana Sargam
+- Maryo Ni Maryo · Cobweb
+- Maryo Pirati Le · Nepathya
+- Maski Maski · Mt.8848
+- Master Saheb Sikaideu Pirati · Sambhujeet Baskota, Devika Bandana
+- Mata Laliguras Bhaye · Narayan Gopal
+- Mathi Mathi Sailungema · Kunti Moktan
+- Mauntama · Karma Band
+- Mausam · Sushant KC, Yodda, LIL Rock Look
+- Maya · Ashutosh KC
+- Maya · Ayush Gauchan
+- Maya Antai Sara · Swaroop Raj Acharya
+- Maya Bhanchan · The Elements
+- Maya Bhannu Yestai Raichha · Raju Lama
+- Maya Birani · Mahesh Kafle, Melina Rai
+- Maya Bisaune Chautari · 1974AD
+- Maya Garne Bani · Amrit Gurung-nepathya
+- Maya Garneko · Ram Krishna Dhakal
+- Maya Haseko · Pralhad Subedi, Basanta Thapa, Shanti Shree Pariyar
+- Maya ho ki maya jastai · Subani Moktan
+- Maya Jadau · Melina Rai, Ram Krishna Dhakal, Dipak Sharma
+- Maya Ko Aago · Rockheads
+- Maya Ko Bato · Sugam Pokharel
+- Maya ko Chino · Neetesh Jung Kunwar
+- Maya Ko Sairana · Lov X
+- Maya ko sansar · Deeya Gurung
+- Maya Le · John Rai
+- Maya Le Boleko · SugamPokharel, Nikhita Thapa
+- Maya Luki Luki · Tika Prasain
+- Maya Ma · Sushant KC
+- Maya Ma Yestai · Fuba Tamang
+- Maya Maan Bhari · Trishna Gurung
+- Maya Maya Ho · Almoda Rana Uprety
+- Maya Meri Sanjha · Bhakta Raj Acharya
+- Maya Naujale · Dinesh Dhakal
+- Maya Nepali · Shiva Pariyar
+- Maya Pirati · Kali Prasad Baskota
+- Maya Pirati · Trishna Gurung
+- Maya Raicha Ra · Kali Prasad Baskota, Sadeekshya Kattel
+- Maya Sanga Mohaniko · Udit Narayan
+- Maya Sasto · Neetesh Jung Kunwar
+- Maya Ta Maya-Timro Maan Ma · Narayan Gopal, Asha Bhosle
+- Maya Ta Yestai Ho · Ankita Pun
+- Maya Tito Mitho · Urgen Dong
+- Maya Yo · Sugam Pokharel
+- Mayakai Jhajhalko Barambar · Shambhu Kunwar, Khem Century, Shanti Shree Pariyar
+- Mayale Badhyo Lau Resham · Udit Narayan Jha
+- Mayale Bolayo · Udit Narayan
+- Mayali Panche Baja · Basanta Thapa
+- Mayaloo · Sajjan Raj Vaidya
+- Mayalu · Devendra Bablu, Sajja Chaulagain
+- Mayalu · Swoopna Suman
+- Mayalu · Vek, Yabesh Thapa
+- Mayalu Aajailai · Khem Century, Shanti Shree Pariyar
+- Mayalu Timi Dekhi Ma · Raju Lama
+- Mayalule Mayalule · 1974 Ad
+- Mellow · Rohit Shakya, Sajjan Raj Vaidya
+- Mera Sabai Raat · Narayan Gopal
+- Merai Tira · Utsav, Prabesh Kumar Shrestha
+- Mercedes Benz · Cobweb
+- Meri Ama · Neetesh Jung Kunwar
+- Meri Champa · Tanka Timilsina
+- Meri Manu · Ram Krishna Dhakal
+- Mero Aanshu · The Edge Band
+- Mero Behosi Aaja · Narayan Gopal
+- Mero Bhannu Ko Chha Ra · Ekdev Limbu
+- Mero Bhok Harayo · Udit Narayan
+- Mero Desh · Nepathya
+- Mero Hajur · Nepathya
+- Mero Jiwan · Sugam Pokharel
+- Mero Lagi · Cobweb
+- Mero Mana Ma · Samir Shrestha
+- Mero Mana Ma (2025 Remastered) · Samir Shrestha
+- Mero Mann · Sugam Pokharel
+- Mero Maya · Bipul Chettri
+- Mero Maya · Karma Band
+- Mero Maya K Ho · Asmita Adhikari, Nishan Bhattarai, Kalyan Singh
+- Mero Pani Kasailai · Nabin K Bhattarai
+- Mero Prem (Paused) · AXIX
+- Mero Priye · Yabesh Thapa
+- Mero Raja · Melina Rai, Aashish Thapa
+- Mero Sadhana · Bhakta Raj Acharya
+- Mero Sansar · Sugam Pokharel
+- Mero Topi · Gopal Yonjan
+- Mirmire Sanjh · Asha Bhosle, Udit Narayan Zha
+- Mitho Sapana · Gxsoul
+- Mohani Lagla Hai · Narayan Gopal, Asha Bhosle
+- Mohini · Khem Century, Shanti Shree Pariyar
+- Mooskaan · Sajjan Raj Vaidya
+- Mounbrata · The Shadows 'Nepal'
+- Mountain High · Bipul Chettri
+- Muglan · Sanjeev Singh
+- Mul Hau Bhane · Hemant Sharma
+- Muskan · AXIX
+- Muskuraye · Yabesh Thapa
+- Muskurayera · Sushant KC
+- Mustange Nani · Bishwo Dong
+- Mutu Bhari · 1974 Ad
+- Mutu Bhitra Malai · Sudip Giri
+- Mutu Dekhin (Raw) · John Rai
+- Mutu Katakkai · Prakash Saput, Kushal Belbase, Pratap Das
+- Mutu Mai Basecha · Brijesh Shrestha, Fuzzy Films
+- Na Aau Feri · Akash Khadka
+- Na Boleni Hasirakhana · Deepak Limbu
+- Na jau tara · The Dreamcatchers Official, Angu Bhutia
+- Na Tada na · Anmol Gurung
+- Naam K Ho · Trishna Gurung
+- Naaso · Subani Moktan
+- Nabhana · Adrian Pradhan
+- Nabheti Nabheti · Shiva Pariyar
+- Naboli Naboli · Prabin Bedwal
+- Naboli Timi Bujhideu · Swoopna Suman
+- Nacha Firiri · Mahesh Kafle, Trishala Gurung
+- Nachana · Jamesy
+- Nachana Kanchi Timi · Alish Nepking
+- Nachanna · Brijesh Shrestha
+- Nachodnu Yo Saath · The Edge Band
+- Nachutos · Urgen Dong, Benisha Poudel
+- Naganya Maya · Sajjan Raj Vaidya
+- Nahera Malai · Mukti And Revival
+- Nahunu Thiyo · Yash Kumar
+- Nai Malai Thaha Chhaina · Sanjib Parajuli, Tika Prasain
+- Nai Nabhannu La Female · Rajina Rimal
+- Naina Taala · Nepathya
+- Najeek · Bartika Eam Rai
+- Najeekidai · Swoopna Suman
+- Nakaima Fuli · Astha Raut
+- Namana Laaja · Prem Dhoj Pradhan
+- Namari Baachey · Adrian Pradhan, Phiroj Shyangden
+- Namaste · Cobweb
+- Namuna Banai Deu · Mingma Sherpa
+- Nani · Lov X
+- Nare Nisha · Kta Haru
+- Naresauna maya · Lisson Khadka
+- Narisawna · Tribal Rain
+- Naruwana · Brijesh Shrestha
+- Nasai Chyaba · Nepathya
+- Nasamjha · Adrian Pradhan
+- Nasodha Pir Ke Ko · Arjun Sapkota, Shanti Shree Pariyar
+- Nau Lakhey Tara · Bipul Chettri
+- Naugedi · Ashutosh KC
+- Naya Din · Bipul Chettri
+- Naya Nepal · The Shadows 'Nepal'
+- Neela Akash · Bipul Chettri
+- Nepali Angreji · Sajjan Raj Vaidya
+- Nepali Ho · 1974 AD
+- Nidari (Ko Nimti) · Bartika Eam Rai
+- Nihita · John Rai
+- Nila Nila Aakashma · Bluesss
+- Nira Jaile Risaune · Kali Prasad Baskota
+- Nirmaya Thuli · Laxmi Malla, Swaroop Raj Acharya
+- Nisthuri Mayalu · Kunti Moktan
+- Nothing In My Head Besides Timi · Sajjan Raj Vaidya
+- Numbara · Fuzzy Films, Brijesh Shrestha
+- Oh Maicha · Brijesh Shrestha, Barsha Karmacharya
+- Oiliyeko Phool · The Elements
+- Orali Lageko · Ram Krishna Dhakal
+- Oye Jhuma Jhumkawali · Pramod Kharel
+- Paanko Patta · Ramji khand, Bishnu Majhi
+- Pachaasai Barshama · Nepathya
+- Pagal Ma Banna Sakchhu · Swaroop Raj Acharya
+- Pagal Ma Banna Sakchhu Female · Rajina Rimal
+- Pagal Premi · Nima Rumba
+- Pahaar · Sajjan Raj Vaidya
+- Pahile Hamro · Shiva Pariyar
+- Pahilo Junima · 1974 Ad
+- Pahilo Maya · Kamal Khatri
+- Pahuna · Sushant KC
+- Paisa · Sabin Rai & The Pharaoh
+- Paisaa · Kushal Grumpy
+- Pakera Khako Fal · Shiva Pariyar
+- Pal Pal Roye Jindagima (Male Vocals) · Shiva Pariyar
+- Palla Ghar Ka · Nepathya
+- Pallo Dandama · The Axe
+- Pani Paryo · Rohit John Chettri
+- Paranai Dinchu · Hari Lamsal, Melina Rai
+- Pardeshi Manchhe · The Axe
+- Parelima · 1974 Ad
+- Pari · Karma Band
+- Pari · Neetesh Jung Kunwar
+- Paribhasa · Purna Rai
+- Paristhiti · Apurva Tamang
+- Pariwartan · Dibya Subba
+- Parkha Na · Sushant KC
+- Parkha Parkha Mayalu · Krishna Kafle, Bindu Pariyar
+- Parkhaai · Sajjan Raj Vaidya
+- Parkhaima · Raju Lama
+- Parkhana Maya · Brijesh Shrestha, Ujan Shakya
+- Parkhi Base · Narayan Gopal
+- Parkhidina · Chumbak
+- Paschim Kohi Purba Ghar · Gopal Yonjan
+- Patra · Sajjan Raj Vaidya
+- Patra Patra · Prabesh Kumar Shrestha
+- Phailiyo Maya · Kunti Moktan
+- Pheri Tyo Din · Sugam Pokharel
+- Phone Ko No · Sushant KC
+- Phone Ko Number? (Remix) · Sushant KC, Foeseal
+- Phool Oonko Sweater · Sujan Chapagain, ArtMandu
+- Phoolko Aankhama · Ani Choying Drolma
+- Phoollai Sodhe · Aruna Lama
+- Phul Butte Sari Female · Milan Newar
+- Phutki Jaaney Jovan · Sajjan Raj Vaidya
+- Pidit · Neetesh Jung Kunwar
+- Pinjada · satish
+- Pinjadako Suga · Adrian Pradhan
+- Pipal Pate Maya · Rachana Rimal, Prabin Bedwal
+- Pir · Prakash Saput, Samjhana Bhandari
+- Pirati Misaudai ( Hami Teen Bhai ) · Udit Narayan Jha, Deepa Jha
+- Piratiko Barko · Kali Prasad Baskota
+- Piratiko Mitho Tirsana · Melina Rai, Tara Prakash Limbu, Ranjeet Gajmer
+- Piratiko Mitho Trisana · Bharati Ghimire, Indrajeet Mijar
+- Pirim Nalaune · Aashish Sachin, Melina Rai
+- Pitch Road · Samir Acharya
+- Poe Paryo Kale · Ram Chandra Kafle, Anju Panta
+- Pohar Saal Khushi Fatda · Aruna Lama
+- Pokhareli Jhapali · Basanta Sapkota, Rachana Rimal
+- Pokhiyera Ghamko · Narayan Gopal
+- Praapti · Apurva Tamang
+- Prakriti · Bipul Chettri
+- Prakriti · satish
+- Prashna Haru · Ayush Gauchan
+- Prastaab · The Edge Band
+- Pratikchya · Vek, Rohit Shakya
+- Pratikshya · Shashwot Khadka, Oasis Thapa, Nemey Youngin
+- Praya · The Axe
+- Prayas · The Edge Band
+- Preet Ko Nasha · Cob-web
+- PREETI BASYO · NIMA RUMBA
+- Prem Katha · Nabin K Bhattarai
+- Prithvi · Pramod Kharel
+- Priya · Deepak Bajracharya
+- Psycho · Neetesh Jung Kunwar
+- Purano Baasna · Ankita Pun
+- Purbai Tira · Monkey Temple Nepal
+- Purnimako Chandra · Lokesh Gurung
+- Purva Jaaney Panchi · Sajjan Raj Vaidya
+- Putali · The Elements
+- Raat Bityo · Nabin K Bhattarai
+- Raat Ko Maya · Swoopna Suman, Tunna Bell Thapa
+- Raat Vari · GXSOUL
+- Radha · Swoopna Suman, Abhigya Ghimire
+- Radha Rukmini · Lov X, Prakriti Bashyal, Gokul ghimire
+- Raftaar · Sabin Rai & The Pharaoh
+- Rahar · Oshin Karki
+- RAI MAILA (Gaun Aayeko Bato) · Baasuri Films
+- Rail Garee · Bipul Chettri
+- RAIL LAI MA · Trishna Gurung
+- Rajinama Pass · Ramji khand, Eleena Chauhan
+- Rako Ramita · Pahenlo Batti Muni
+- Ram Sailee · Bipul Chettri
+- Rama Rama · Nepathya
+- Rang · Brijesh Shrestha, Nikhita Thapa
+- Ranga · Rockheads
+- Rangin · Sushant KC
+- Rangin Chara · Nepathya
+- Rangin Yaad · ShreeGo
+- Rara Talaima · Kuma Sagar, Sagar T, Sagar T Production
+- Rato Ra Chandra Surya · Nepathya
+- Rato Tika Nidhar Ma · Melina Rai, Pramod Kharel, Shambhujeet Baskota
+- Ratri Bus · Sugam Pokharel
+- Ravan · Kta Haru
+- Relli Mai · Tanka Budathoki
+- Resham · Amrit Gurung-nepathya
+- Risaune Bhaye · Sushant KC
+- Ritu · Deepak Bajracharya
+- Ritu Haru Ma Timi (Remix) · Buddha N. Shrestha
+- Rock N Roll · Raju Lama
+- Roka Yo Samay · Tribal Rain
+- Rukum Maikot · Shanti Shree Pariyar
+- Runna Bhanthe · Sugam Pokharel
+- Rupai Mohani · Tanka Budathoki, Melina Rai
+- Sa Karnali · Nepathya
+- Sa Re Ga Ma Pa · Astha Tamang-Maskey
+- Saat Samundra · Yabesh Thapa
+- Saath · Tunna Bell Thapa
+- Saathi · Sugam Pokharel
+- Saathi (Friends Forever) · Swoopna Suman
+- Sabai Thikai Huncha · Astha Tamang-Maskey
+- Sadhai Timi Mero (Remake) · Sabin Rai, The Pharaoh
+- Sadhai Vari · Brijesh Shrestha
+- Sadhana · John Rai
+- Safal Timro Tyo · Prakash Shrestha
+- Sagar · Albatross
+- Sagarsari Chokho Maya · Rajesh Payal Rai, Anju Panta
+- Sahara · Tribal Rain
+- Saili · Hemanta Rana, Kali Prasad Baskota
+- Sailo Ma Charghare · Bishwo Dong
+- Sainli Morilai · Nepathya
+- Saino · Bakemono Gurung
+- Sajha Ko Bela · Trishna Gurung
+- Sajhako Joon Sangai · Mukti And Revival
+- Sakambari · Prakash Saput, Barta Gandharbha
+- Sakchhou Bhane (Bida) · Anil Singh
+- Sakdina · Adrian Pradhan
+- Sakdina Bhulna · Lov X, Saurav Dhakal
+- Sakhi · Ankita Pun
+- Salala · Bipul Chettri
+- Sali Mann Paryo · Kali Prasad Baskota, Asmita Adhikari
+- Salla Garera · CD Vijaya Adhikari, Ramesh Kadel, Rachana Rimal, Manisha Rai
+- Samadhi · Chirag Khadka
+- Samarpan · Akash Khadka
+- Samarpan · Sabin Rai & The Pharaoh
+- Samaya · Bipul Chettri
+- Samaya Ley · John Rai
+- Sambodhan · 1974AD
+- Samhalera · Wangden Sherpa
+- Samjhana · Adrian Pradhan
+- Samjhana · Bikki Gurung
+- Samjhana Birsana · Udit Narayan Jha, Deepa Jha, Shambhujeet Baskota
+- Samjhana Cha Baki · Bibash Jk
+- Samjhana Ma · Sugam Pokharel
+- Samjhana Timro · Chhewang Lama
+- Samjhana Timro · Nabin K Bhattarai
+- Samjhanchu · Sabin Rai, The Pharaoh
+- Samjheyra · The Edge Band
+- Samjhi Baschhu · 1974 Ad
+- Samjhi Rakha · Nepathya
+- Samsajaima · Nepathya
+- Samsara · Bipul Chettri
+- Sancheko Maya · Sugam Pokharel
+- Sangai Jiune Bacha · Shiva Pariyar
+- Sanjha Dhaldaichha · Nabin K Bhattarai
+- Sanjha Pakha · Nabin K Bhattarai
+- Sanjha Parey Pachi · Anmol Gurung, Snehshree Thapa
+- Sannani · Hari Giri Bimarshi, Bandana Pandey
+- Sannanilai Bhetna Aauda · Yam Baral, Melina Rai, Basanta Sapkota
+- Sannanile · Narayan Rayamajhi, Devi Gharti
+- Sano · Apurva Tamang
+- Sano Chhada · Raju Lama
+- Sano Chot · Urgen Dong, Asmita Adhikari
+- Sanu Ma · Prem Lama
+- Sapana Bhulai Sara · Yogesh Baidhya
+- Sapana Hajar · Deepa Narayan Jha, Shankar Bc
+- Sapana Ko Mayalu · The Elements
+- Sara Sansar · Mantra Band
+- Sarangi · Sushant KC
+- Sarara · Brijesh Shrestha, Barsha Karmacharya
+- Sararara · Chhewang Lama
+- Sarkari Jagir · Krinti Ale
+- Sasto Mutu · Sajjan Raj Vaidya
+- Satarangi · Lov X
+- Satayera · Sushant KC
+- Sath Deuna · Kuma Sagar
+- Sath Juni · The Dreamcatchers Official, Angu Bhutia
+- Sathi · Sushant KC
+- Saunko Jhari Bani · Narayan Gopal
+- Sawari · The Elements
+- Saya Janma · Sugam Pokharel
+- Sayad Timi Nai · Nabin K Bhattarai
+- Sayad Timro Batoma · Raju Lama
+- Sayau Juni · Jagadish Samal, Rajina Rimal
+- Seti Khola · Udit Narayan Jha, Anju Panta
+- Shabda Haru · Prajina
+- Sherpini Aji · Raju Lama
+- Shirshak · Karan Bhatta, Anup Kunwar
+- Shital · Yabesh Thapa
+- Shizenro · Ankita Pun
+- Shuddatah · Apurva Tamang
+- Shunidinchau · The Edge Band
+- Shunya · Bartika Eam Rai
+- Si Ma Na · Bartika Eam Rai
+- Sidha Kura · Rockheads
+- Sikka Notaima · Sameer Kharel, Melina Rai
+- Silsila · Rajesh Payal Rai, Anju Panta
+- Sim Sime Panima · Rekha Shah
+- Simanama · Nepathya
+- Simsime Paani · VTEN
+- Sindhuli Gadhi · Neetesh Jung Kunwar
+- Sindoor Banera · Yash Kumar
+- Siraima Sirbandi · Melina Rai, Basanta Sapkota
+- Siran Ma Photo Cha · Nepathya
+- Sirfula Siraima · Nepathya
+- Siri Ma Siri Ni Kanchha · Gyanu Rana, Narayan Gopal
+- Siriri · Bipul Chettri
+- Sirma Ribbon · Nepathya
+- Sirma Sirbandi · Subash Khattri, samikshya adhikari, Sujit Khattri
+- Solteeni Kanchi · Raju Lama
+- Solti Jeu · Trishna Gurung
+- Soltini Bhani Bolako · Sunil Giri
+- Soon Ko Chura (Deurali Bhanjyang 2) · Sunil Giri
+- Sparsha Sangeet · Purna Rai
+- Subash Timro · Sanjeev Singh
+- Sumnima · Raju Lama
+- Suna · Naren Limbu
+- Suna Bhanana · Udit Narayan Jha, Deepa Jha
+- Suna Kaanchi · Sajjan Raj Vaidya
+- Suna Kancha · Trishna Gurung
+- Suna Katha Eauta Geet · Danny Denzongpa
+- Suna Meri Juna · Akash Khadka
+- Suna Suna Sundari · SD Yogi, Anju Panta
+- Sunana · Raju Lama
+- Sundar Shanta Nepal · Nepathya
+- Sundarta · Sabin Rai And The Pharaoh
+- Sunideu · Apurva Tamang
+- Sunkai Chura Nasakeni · Udit Narayan, Deepa Jha
+- Sunyata · Tribal Rain
+- Supari Chamro · Bimal Raj Chhetri, Bishnu Majhi
+- Surke Thaili · Rajanraj Siwakoti, Anju Panta, Raju Bishowkarma
+- Surti Maddai · Khem Century, Samikshya Adhikari
+- Suseli Gagan · Oasis Thapa
+- Sustari · Sugam Pokharel
+- Sutukka · Sabin Rai & The Pharaoh
+- Swatantra · Monkey Temple Nepal
+- Syndicate · Bipul Chettri
+- Taado · Prashant ezekiel rai
+- Taal Ko Pani · Nepathya
+- Taanin Unaile · Pramod Kharel
+- Taato Goli · Mahesh Kafle, Melina Rai
+- Tadha · Sugam Pokharel
+- Tadha Vaye Pani · Urgen Dong
+- Tadha Vaye Pani (Female Version) · Asmita Adhikari
+- Tadha Vaye Pani 2 · Urgen Dong, Asmita Adhikari
+- Tadhiera · Wangden Sherpa
+- Tagaroma Rumal Rakhi · KANDARA, Bivek Shrestha
+- Tai Mori Ko Maya Chha · Pramod Kharel
+- Tal Tal Talkine · Rajesh Payal Rai, Anila Rai, Tara Prakash Limbu
+- Tamamaya pathko · Ani Choying Drolma
+- Taral · Bartika Eam Rai
+- Tasbir · Kamal Khatri
+- Tatepate Bhitta · Pahenlo Batti Muni
+- Teenpatey (Dekhera Timi Lai) · Artmandu, Sujan Chapagain
+- Teesta · Bipul Chettri
+- Tesaile Hidey Ma · The Elements
+- Thado Jane Ukalo · The Axe
+- Thaha Chaina · The Edge Band
+- Thak Khola · Kali Prasad Baskota
+- Thamana Haat · Samir Shrestha, Foeseal, Garage Music
+- Thamel Bazar · Kali Prasad Baskota, Meena Niraula, Bhanubhakta Dhakal
+- Thula Thula Sahar · The Elements
+- Tibra Chahana · Oasis Thapa
+- Tilili · Brijesh Shrestha, Nikhita Thapa
+- Timi · Neetesh Jung Kunwar
+- Timi Aaja Bholi · Sudip Giri
+- Timi Bhane · Albatross
+- Timi Bhayea Kafi · Samir Shrestha, Budha Subba Music
+- Timi Bhayera · Akash Khadka, Samir Shrestha
+- Timi Bina · Uday Sotang, Manila Sotang
+- Timi Bina Ko Jeevan · Narendra Pyasi
+- Timi Chhoto Geet · Karma Band
+- Timi Hau · Nabin K Bhattarai
+- Timi Kaha · Sarin Tamang
+- Timi Kata · Prashant ezekiel rai
+- Timi Kun · Sugam Pokharel
+- Timi Mero · Nepsydaz
+- Timi Nabhaye · Sugam Pokharel
+- Timi Nacha Na · Wangden Sherpa
+- Timi Nai · Brijesh Shrestha
+- Timi nai Hau · Monkey Temple Nepal
+- Timi Nai Hau · Sabin Rai, The Pharaoh
+- Timi Pari · KANDARA, Bivek Shrestha
+- Timi Pheri Aauna · AXIX
+- Timi Ra Ma · Dixita Karki
+- Timi Ra Ma · Oasis Thapa
+- Timi Ra, Ma · Bartika Eam Rai
+- Timi Royeko Pal · SugamPokharel, Anju Panta
+- Timi Sangai · Apurva Tamang
+- Timi Tare Bhir · Pabitra Subba
+- Timi Uta Ma Yeta · Milan Newar, Rajan Raj Shiwakoti
+- Timilai Achel Kaha · Premdhoj Pradhan
+- Timilai Dekhera · Raju Lama
+- Timilai Hasera Bida · Tara Devi
+- Timilai Herne Baani Paryo · Pushpan Pradhan
+- Timilai Mann Paraunchhu · Nabin K Bhattarai
+- Timilai Piratile · 1974 Ad
+- Timilai Samjhera · Kehar Sing Limbu
+- Timilai Samjhera · Lov X, Bigyani Parajuli
+- Timilai Samjhi · Rohit John Chettri
+- Timile · Sushant KC
+- Timile chumeka haat · Urgen Dong, Melina Rai
+- Timile Nasamjhida · Mallika Karki
+- Timile Ta Hoina Timra · Bachchu Kailash
+- Timiley · Samir Shrestha
+- Timisangai Dungama · Prakash Shrestha
+- Timle Bato Fereu Are · Melina Rai
+- Timle Dine Maya · Narendra Pyasi, Anjana Gurung
+- Timra Dui Aankhama · Rohit John Chettri
+- Timra Nayan · Dhiraj Rai
+- Timra Pauharuma · Tara Devi
+- Timrai lagi · The Dreamcatchers Official
+- Timrai Tira · Apurva Tamang
+- Timro Aagamanle Feri · Ram Krishna Dhakal
+- Timro Aakhama (Female Version) · Anju Panta
+- Timro Aankha · Swoopna Suman
+- Timro Akhaima Gajal · Benisha Paudel, Nima Raya
+- Timro Bolima · Swoopna Suman
+- Timro Har Prasnako Jawaph · Deepak Kharel
+- Timro Jeet · The Edge Band
+- Timro Lagi · Monkey Temple Nepal
+- Timro Lagi Ma · Sabin Rai
+- Timro Maan Ma · Melina Rai, Subha Tamang
+- Timro Mann · Dibya Subba
+- Timro Mann Ma · Chhewang Lama
+- Timro Mann Ma A Kanchhi · Nima Raya
+- Timro Maya · Cobweb
+- Timro Maya · Sushant KC
+- Timro Maya (live) · Various Artist
+- Timro Mayale Baadhera Raakha · Shyam Karki
+- Timro Mayale Badhera Rakha · Eleena Chauhan
+- Timro Muskan Ley · Anmol Gurung
+- Timro Mutu Ma · Ekdev Limbu
+- Timro Nau · Cobweb
+- Timro Pratiksa · Shallum Lama
+- Timro Ra Mero Kura · Swoopna Suman
+- Timro Sath · Kta Haru
+- Timro Sathma Hasna Paye (Duet) · Rajina Rimal, Pramod Kharel
+- Timro Tyo Hasilo · Deepak Kharel
+- Timro Yaad · Sugam Pokharel
+- Timro Yaad · The Edge Band
+- Trishuli Bagera · Udit Narayan, Deepa Jha, Shambhujeet Baskota
+- Tungna Ko Dhunaima · Raju Lama
+- Tutnu Thiyo Tutyo Mutu · Sudip Giri
+- Tyaag · The Elements
+- U Jitera Gai · Raj Sigdel
+- Ubho Ubho Khasa · Raju Lama
+- Udaayo Mann · Indrakala Rai, Jayan J Waiba
+- Udayo Relaile-Chari Maryo · Amrit Gurung-nepathya
+- Udi Jau · Apurva Tamang
+- Ujeli · Sajjan Raj Vaidya
+- Ukali Chadaula · Uday Sotang, Manila Sotang
+- Ukali Jada · Rajesh Payal Rai, Indira Joshi
+- Ukali Oraliharuma · Taradevi
+- Ultaa Paailaa · Sajjan Raj Vaidya
+- Umer · Bartika Eam Rai
+- Unko Priti Paile Ho Ki · Narayan Rayamajhi, Rachana Rimal, Prabin Bedwal
+- Upahaar · Swoopna Suman
+- Upahar · The Elements
+- Urja · The Elements
+- Urvashi · Adrian Pradhan
+- Vanana Matra · John Rai
+- Visit Visa Ma · Nishan Bhattarai, Anju Panta
+- Vitamin U · Krishna KC, Kulendra Bishwakarma, Bishnu Majhi
+- Wa Chhu Galli · Prem Dhoj Pradhan
+- Wari Jamuna Pari Jamuna · Khemraj Gurung
+- Wildfire (Dadhelo) · Bipul Chettri
+- Will You Marry Me? · Anil Singh
+- Wora Para · Deepak Bajracharya
+- Yaad · Prabesh Kumar Shrestha
+- Yaad · Sushant KC, Brijesh Shrestha
+- Yaad · The Dreamcatchers
+- Yaad Aauncha Timro · Nabin K Bhattarai
+- Yaad Garna Pani · Pramod Kharel
+- Yaad Le Timro · Nabin K Bhattarai
+- Yaad Ma Rakhnechhu · Swoopna Suman
+- Yaadharu · Ankit Shrestha
+- Yadi · Karma Band
+- Yahi Ho Ta Maya · Nabin K Bhattarai, Pranil L Timilsina
+- Yamdi Hai Khola · Kandara
+- Yani Maya · Karma Band
+- Yati Chokho Yati · Narayan Gopal
+- Ye Jhari · Nabin K Bhattarai
+- Ye Kanchha Malai · Yash Kumar, Sunita Thegim
+- Yeha Pirmaa Chha Manchhe · Shiva Pariyar
+- Yehi Nai Ho K Maya · Bikki Gurung
+- Yestai · Karma Band
+- Yesto Kahile · Monkey Temple Nepal
+- Yeti Dherai · Raju Lama
+- Yeti Dherai Maya Diee · Narayan Gopal
+- Yo Chori Ko Rupai Ramro · Shreya Sotang
+- Yo Dil Mero · The Edge Band
+- Yo Geet Timilai · DJ Bishow
+- Yo Jindagi · 1974AD
+- Yo Junima · Raju Lama
+- Yo K Vayo · Brijesh Shrestha, Sarin Tamang
+- Yo Kura Gopya · Pramod Kharel
+- Yo Maan · Trishala Gurung
+- Yo Mann Le · Yash Kumar
+- Yo Mann Ta Mero Nepali Ho · 1974 Ad
+- Yo Maya Ko Artha · Kamal Khatri
+- Yo Mutu Mero · Yabesh Thapa
+- Yo Naniko Shiraimaa · Prem Dhoj Pradhan
+- Yo Pal · Sugam Pokharel
+- Yo Samjhine Mann Cha · Narayan Gopal
+- Yo Sanjh · Sugam Pokharel
+- Yo Timrai Ho Maya · Sadhana Sargam
+
+## Links
+
+- Play: https://jhapat.live/
+- How to play: https://jhapat.live/how-to-play/
+- नेपाली: https://jhapat.live/ne/
+- Tips (ads, props, TV, house rules, privacy): https://jhapat.live/tips/
+- Songs: https://jhapat.live/songs/
+- Press kit: https://jhapat.live/press/
+- Phone remote for big-screen mode: https://jhapat.live/r/
+- Made by Shishir Acharya (https://www.tiktok.com/@shishiracharya6) and Sachin Kafle (https://www.tiktok.com/@el_sachin0)
+- The TikTok round that started it: https://www.tiktok.com/@suzupah/video/7706561958320868638

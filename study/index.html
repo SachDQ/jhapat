@@ -12,16 +12,16 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=62">
+<link rel="stylesheet" href="../lib/look.css?v=63">
 <style>
-/* Sachin's own study page: one Nepali song a day, every word, every line, the whole song, then from memory. Calmer than the party
-   player: the same colours, and nothing moves but the line being sung. */
+/* Sachin's own study page: one Nepali song a day, every word, every line, the whole song. Calmer than the party player: the same colours, and
+   nothing moves but the line being sung. */
 .top{display:flex;align-items:center;gap:10px;padding:10px 0 8px}
 .brand{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;min-width:0}
 .brand img{width:58px;height:42px;margin:-4px 0 -4px -6px}
 .brand .word{font:400 24px/1.1 var(--display)}
 .streak{margin-left:auto;font:800 15px/1 var(--body);color:var(--gold);background:var(--raise);border-radius:999px;padding:9px 12px;white-space:nowrap}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--raise);border-radius:16px;padding:4px;margin-top:10px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--raise);border-radius:16px;padding:4px;margin-top:10px}
 .tabs button{border:0;background:none;color:var(--muted);font:700 15px/1 var(--body);min-height:44px;border-radius:13px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 
@@ -56,7 +56,7 @@
 .side{position:sticky;top:0;z-index:6;background:linear-gradient(var(--bg) 92%,transparent);padding-bottom:10px}
 .ctl{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
 .ctl .btn{padding:8px 4px;font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:6px 0 2px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:6px 0 2px}
 .steps button{border:1px solid var(--line-2);background:var(--raise);border-radius:13px;padding:7px 2px 6px;cursor:pointer;font:700 12.5px/1.15 var(--body);display:grid;justify-items:center;gap:2px;color:var(--muted);position:relative}
 .steps button span{font-size:19px;line-height:1.1}
 .steps button[aria-selected="true"]{background:var(--gold-fill);border-color:var(--gold-fill);color:var(--gold-ink)}
@@ -75,12 +75,9 @@
 .ln .e{display:block;font-size:15.5px;line-height:1.35;color:var(--gold);margin-top:2px}
 .ln .lp{position:absolute;right:2px;top:4px;width:44px;height:40px;border:0;background:none;font-size:16px;opacity:.6;cursor:pointer}
 .ln .rp{position:absolute;right:2px;top:42px;width:44px;text-align:center;font:700 12px/1 var(--body);color:var(--muted)}
-.w.col{display:inline-grid;justify-items:center;vertical-align:top;margin-bottom:5px} .w.col small{font:600 13px/1.2 var(--body);color:var(--muted)} .w.gap.col small{color:inherit}
 .w{border:0;background:none;padding:2px 3px;margin:0 1px;border-radius:7px;cursor:pointer;font:inherit;line-height:1.35;color:inherit;border-bottom:2px solid transparent}
 .w.learn{border-bottom-color:var(--gold-fill)} .w.miss{border-bottom:2px dashed var(--line-2)}
 .w.now{background:var(--gold-fill);color:var(--gold-ink)}
-.w.gap{background:var(--raise);color:transparent;border-bottom-color:var(--line-2);min-width:2.2em}
-.w.gap.hint{color:var(--gold)} .w.shown{color:var(--gold)}
 .pause{color:var(--line-2);font-size:14px;padding:4px 10px}
 
 /* words */
@@ -103,7 +100,9 @@
 .gl{position:relative;border:1px solid var(--line);background:var(--raise);border-radius:14px;padding:6px 11px 7px;cursor:pointer;display:grid;justify-items:center;align-content:center;gap:1px;max-width:100%}
 .gl .em{position:absolute;top:-13px;right:-7px;font-size:21px;line-height:1.2} .gl b{font-size:22px;line-height:1.35} .gl .rm{font-size:13.5px;color:var(--muted)} .gl .me{font-size:14.5px;color:var(--gold);max-width:15ch;line-height:1.25;text-align:center}
 .gl.now{border-color:var(--gold-fill);box-shadow:0 0 0 2px var(--gold-fill)}
-.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.nav{display:grid;grid-template-columns:56px 62px minmax(0,1fr) 56px;gap:8px} .nav.bare{grid-template-columns:1fr 1fr} .nav .btn{padding-inline:8px;white-space:nowrap}
+#speedBox{display:grid} :is(.nav,.ctl) .speed{padding:0;font:700 16px/1 var(--body)} .speed select{appearance:none;-webkit-appearance:none;border:0;background:none;color:inherit;font:inherit;width:100%;height:100%;min-height:42px;padding:0 6px;text-align:center;text-align-last:center;cursor:pointer;border-radius:inherit}
+.speed option{background:var(--surface);color:var(--ink)} .speed.on{border-color:var(--gold-fill);color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold-fill)}
 details{background:var(--raise);border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin-top:10px}
 summary{cursor:pointer;font-weight:700}
 details p{margin-top:8px}
@@ -113,8 +112,19 @@ details p{margin-top:8px}
 .gl .q{font-size:13px;line-height:1.2;color:var(--red)}
 .gloss.tapping{background:rgba(255,164,27,.09);box-shadow:0 0 0 10px rgba(255,164,27,.09);border-radius:8px;cursor:pointer}
 #songview:is([data-step="lines"],[data-step="words"]) .ctl{display:none}
-.lead{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;margin-top:10px}
-.lead small{display:block;color:var(--muted);font-size:14px;line-height:1.3} .lead .btn{min-height:46px} .lead #hearBtn{min-width:118px}
+/* getting about: every line's number in a row that slides, green once it's timed; the whole list opens from "2 of 20", or stays under the video on a wide screen */
+.lead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px;align-items:center;margin-top:6px}
+.lead .which{display:none} .lead .btn{padding:10px 11px;white-space:nowrap} .lead .btn span{color:var(--muted);font-size:12px}
+.strip{display:flex;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;padding:4px 14px 4px 8px;position:relative;-webkit-mask:linear-gradient(90deg,transparent,#000 10px,#000 calc(100% - 20px),transparent);mask:linear-gradient(90deg,transparent,#000 10px,#000 calc(100% - 20px),transparent)}
+.strip::-webkit-scrollbar{display:none} .strip.wrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));overflow:visible;padding:10px 0 0;-webkit-mask:none;mask:none}
+.strip button{flex:none;min-width:44px;height:44px;padding:0 6px;border-radius:13px;border:1px solid var(--line-2);background:var(--raise);color:var(--ink);font:700 15px/1 var(--body);cursor:pointer;position:relative}
+.strip button.ok{border-color:rgba(126,226,168,.55);background:rgba(126,226,168,.13);color:var(--ok)} .strip button.wait{border-style:dashed;border-color:var(--gold);color:var(--gold)}
+.strip button.ok::after{content:"✓";position:absolute;right:4px;top:3px;font-size:10px;font-weight:800}
+.strip button[aria-current]{background:var(--gold-fill);border-color:var(--gold-fill);border-style:solid;color:var(--gold-ink)}
+.lrow{width:100%;display:grid;grid-template-columns:26px minmax(0,1fr) auto 16px;gap:9px;align-items:center;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:6px 8px;min-height:46px;cursor:pointer}
+.lrow .n{color:var(--muted);font-weight:700;text-align:right} .lrow b,.lrow small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap} .lrow b{font-size:17px;font-weight:600;line-height:1.4} .lrow small{color:var(--muted);font-size:13px;line-height:1.25}
+.lrow .tk{color:var(--ok);font-weight:800} .lrow[aria-current]{background:var(--raise);box-shadow:inset 3px 0 0 var(--gold-fill);border-radius:10px} .lrow[aria-current] .n{color:var(--gold)}
+.all{display:none} .sheet .head2{position:sticky;top:0;z-index:1;margin:-14px -18px 4px;padding:15px 58px 11px 18px;background:var(--surface);justify-content:flex-start} .sheet .head2 .x{top:4px}
 .taphelp{text-align:center;color:var(--muted);font-size:15px;margin-top:4px}
 .taphelp b{color:var(--gold)}
 .occ{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin-top:8px}
@@ -126,24 +136,28 @@ details p{margin-top:8px}
 .fam{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .fam>*{background:var(--raise);border:1px solid var(--line);border-radius:11px;padding:5px 10px;font-size:14px;line-height:1.3;color:var(--muted)} .fam b{color:var(--ink);font-size:17px;font-weight:700} .fam button{cursor:pointer;min-height:44px} .fam .on{border-color:var(--gold-fill)}
 .lab{font-weight:700;margin-top:12px}
-.hrow{display:flex;gap:8px} .hrow .btn{flex:1;padding-inline:8px} .hrow .btn[aria-label]{flex:0 0 58px}
+.brow{width:100%;display:flex;gap:10px;align-items:center;justify-content:space-between;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:8px 0;min-height:44px;cursor:pointer} .brow:first-of-type{border-top:0}
+.brow b{display:block;line-height:1.3} .brow>span:first-child{min-width:0} .brow>span:last-child{white-space:nowrap;color:var(--muted);font-size:14px} .brow.ok>span:last-child{color:var(--ok);font-weight:700}
+.got{color:var(--ok);font-weight:700;margin-top:10px;line-height:1.35} .sizes .btn{padding:8px 11px;font-size:14px;min-height:40px}
+.keys{display:none}
 .sheet{max-height:82vh;max-height:82dvh;overflow:auto}
-.lv{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}
-.lv .btn{font-size:13.5px;padding:8px 3px}
 .head2{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .empty{padding:22px 6px;text-align:center;color:var(--muted)}
 @media (min-width:1000px){
   .wrap.wide{max-width:1240px}
   .wide .cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:start}
-  .wide .side{padding-top:6px}
+  .wide .side{padding-top:6px;display:flex;flex-direction:column;max-height:calc(100dvh - 108px)} .side .screen{flex:none}
+  .all:not([hidden]){display:block;position:relative;min-height:130px;overflow:auto;margin-top:12px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:10px 10px 6px} .all .head2{padding:0 6px 6px}
+  .lead{grid-template-columns:1fr;margin-top:12px} .lead .strip,.lead .btn{display:none} .lead .which{display:block;font-weight:700} .lead .which small{color:var(--muted);font-weight:400;font-size:15px;margin-left:6px}
 }
+@media (min-width:1000px) and (hover:hover){.keys{display:block;text-align:center;margin-top:12px}}
 @media (max-width:999px) and (max-height:760px){ /* a phone with the browser's bars showing: a little tighter, so the words sit above the buttons */
   .songhead{padding:0 0 7px} .ico{width:44px;height:44px} .songhead b{font-size:19px}
   .steps button{padding:5px 2px 4px} .steps button span{font-size:17px}
   .deck{padding:10px 14px} .deck .em{font-size:42px} .deck .nw{font-size:34px} .deck .mean{font-size:20px;margin-top:3px}
   .foot.stick{padding:14px 0 calc(8px + env(safe-area-inset-bottom,0px))}
 }
-@media (max-width:400px){.steps button{font-size:11.5px}.ctl .btn{font-size:13px}}
+@media (max-width:400px){.ctl .btn{font-size:13px}.tabs button{font-size:14.5px}}
 </style>
 </head>
 <body>
@@ -160,6 +174,7 @@ details p{margin-top:8px}
       <button role="tab" data-act="tab" data-arg="today">Today</button>
       <button role="tab" data-act="tab" data-arg="songs">Songs</button>
       <button role="tab" data-act="tab" data-arg="words">Words</button>
+      <button role="tab" data-act="tab" data-arg="meanings">Meanings</button>
     </nav>
     <main id="view"><p class="empty">Getting your songs…</p></main>
   </div>
@@ -173,9 +188,10 @@ details p{margin-top:8px}
           <button class="btn" data-act="prev" aria-label="Line before">⏮</button>
           <button class="btn primary" data-act="play" id="playBtn">▶ Play</button>
           <button class="btn" data-act="next" aria-label="Next line">⏭</button>
-          <button class="btn" data-act="slow" id="slowBtn" aria-pressed="false">🐢 Slow</button>
+          <span id="speedBox"></span>
           <button class="btn" data-act="loop" id="loopBtn" aria-pressed="false">🔁 Loop</button>
         </div>
+        <div class="all" id="all" role="group" aria-label="All lines" hidden></div>
       </div>
       <div class="main">
         <div class="steps" role="tablist" aria-label="Steps" id="steps"></div>
@@ -186,20 +202,20 @@ details p{margin-top:8px}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=62"></script>
-<script src="../lib/songs.js?v=62"></script>
-<script src="../lib/meaning.js?v=62"></script>
+<script src="../lib/words.js?v=63"></script>
+<script src="../lib/songs.js?v=63"></script>
+<script src="../lib/meaning.js?v=63"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 62; // `npm run bump` raises it with the other pages
+const VERSION = 63; // `npm run bump` raises it with the other pages
 const W = window.JWords, J = window.JSongs, M = window.JMeaning, esc = J.esc, $ = s => document.querySelector(s);
 const LIST = 'dohori', KEY = 'jhapat.study';   // LIST: the playlist the daily song comes from (Nepali Dohori, from Sachin's Spotify list)
-const STEPS = [['listen', '🎧', 'Listen'], ['words', '🔤', 'Words'], ['lines', '📜', 'Lines'], ['story', '📖', 'Story'], ['heart', '🎤', 'By heart']];
+const STEPS = [['listen', '🎧', 'Listen'], ['words', '🔤', 'Words'], ['lines', '📜', 'Lines'], ['story', '📖', 'Story']];
 const BOX = [1, 1, 3, 7, 16, 35, 90];          // days until a word comes back, by how many times in a row it was known
-const AGAIN = [3, 7, 21, 60, 120];             // days until a finished song comes back to be sung from memory
+const AGAIN = [3, 7, 21, 60, 120];             // days until a finished song comes back to be heard again
 const SMALL = new Set(['small joining words', 'to be', 'calls and fillers', 'I, you, we', 'this, that, who, where']);
-const LEVELS = ['All words', 'Some gaps', 'First letters', 'No words'], FIRST = 2; // By heart opens on First letters
+const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2];
 const LAG = 0.12;                              // seconds between a word being sung and the tap landing, when you're tapping along
 
 /* ---------- days ---------- */
@@ -210,14 +226,16 @@ const plus = (day, n) => { const [y, m, d] = day.split('-').map(Number); return 
 const nice = day => { const [y, m, d] = day.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }); };
 
 /* ---------- what's kept on this phone ----------
-   songs: { id: { steps: { listen: day, … }, lines: { lineKey: text }, say, lvl, done, due, n } }, words: { base: { b, due } or { k: 1 }, w: the form that was sung, mine }, days: { day: 1 }, pick: { id, day }
-   roman, eng: roman letters and English under the lines; rep: show repeated lines too. Word timing, words put right and line meanings: lib/songs.js */
-const S = (() => { const d = { v: 2, songs: {}, words: {}, days: {}, pick: null, roman: true, eng: true, rep: false };
-  try { const o = JSON.parse(localStorage.getItem(KEY) || '{}'); if (o.songs && !(o.v > 1)) { for (const id in o.songs) { const x = o.songs[id]; if (!x.lvl && !(x.steps && x.steps.heart)) delete x.lvl; } o.v = 2; } return Object.assign(d, o); } catch (e) { return d; } })();
+   songs: { id: { steps: { listen: day, … }, lines: { lineKey: text }, say, done, due, n } }, words: { base: { b, due } or { k: 1 }, w: the form that was sung, mine }, days: { day: 1 }, pick: { id, day }
+   roman, eng: roman letters and English under the lines; rep: show repeated lines too; batch: how many songs go in one prompt; sent: { songId: 1 }, asked
+   about and not answered yet. Word timing, words put right and line meanings: lib/songs.js */
+function settle(songs) { // By heart was a fifth step until v63: a song that only waited for it is finished
+  for (const id in songs) { const x = songs[id], days = STEPS.map(k => (x.steps || {})[k[0]]); if (!x.done && days.every(Boolean)) { x.done = days.sort().pop(); x.n = 0; x.due = plus(x.done, AGAIN[0]); } } }
+const S = (() => { const d = { v: 3, songs: {}, words: {}, days: {}, pick: null, roman: true, eng: true, rep: false, batch: 3, sent: {} };
+  try { const o = JSON.parse(localStorage.getItem(KEY) || '{}'); if (o.songs) settle(o.songs); return Object.assign(d, o, { v: 3 }); } catch (e) { return d; } })();
 let warned = false;
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { if (!warned) { warned = true; toast('This browser won’t keep your progress. Turn off private browsing.'); } } }
 const song = id => S.songs[id] || (S.songs[id] = { steps: {}, lines: {}, say: '' });
-const lvlOf = st => (st.lvl == null ? FIRST : st.lvl);
 const seen = id => S.songs[id] || null;
 const didToday = () => { if (!S.days[today()]) { S.days[today()] = 1; } save(); streak(); };
 
@@ -230,6 +248,7 @@ let B = null, CAT = null, NOTES = {}, tab = 'today', route = { view: 'today' };
 const ofBase = new Map(); // base → what the bank says, for lists that only know the base
 const bankOf = k => { if (!ofBase.has(k)) ofBase.set(k, B.look(k)); return ofBase.get(k); };
 const mineOf = k => (S.words[k] && S.words[k].mine) || '';
+const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's'), names = L => (L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]);
 /* a word kept from a song: the way it was sung there, what that form means, and the dictionary word it comes from */
 const face = k => { const o = S.words[k] || {}, b = bankOf(k), r = (o.w && B.look(o.w)) || b, m = mineOf(k); return { k, w: o.w || (b ? b.base : k), roman: r ? r.roman : W.roman(o.w || k), mean: m || (r ? r.mean : ''), from: o.w && r ? r.from : null, emoji: b ? b.emoji : '', known: !!o.k, learn: !!o.due }; };
 const fromHTML = f => (f.from ? '<p class="from small">from <b>' + esc(f.from.w) + '</b> ' + esc(f.from.roman) + (f.from.mean === f.mean ? '' : ' · ' + esc(f.from.mean)) + '</p>' : '');
@@ -241,15 +260,20 @@ function answer(k, got) { // a word in the quiz: known again waits longer, forgo
   const o = S.words[k] || {}, b = got ? (o.b || 0) + 1 : 0, x = carry(o, '', '', k);
   S.words[k] = b >= BOX.length ? Object.assign(x, { k: 1 }) : Object.assign(x, { b, due: plus(today(), BOX[b]) }); save();
 }
-/* A song made ready: every line timed, the lines to study (each different one once), and its words by dictionary form with every form that's sung.
-   A word's place is "line:word"; lyrics without times have no lines, so there the first number is -1 for the first line to study, -2 for the next. */
-function prep(s) {
-  if (s.P) return s.P;
-  const fix = J.fixesOf(s), lines = W.timeline(s.lines, J.timesOf(s), fix), uniq = W.unique(lines), words = new Map();
+/* A song's lines, all timed, and the ones to study: each different one once. Lyrics without times have no lines, only ones to study. */
+function cut(s) {
+  const fix = J.fixesOf(s), lines = W.timeline(s.lines, J.timesOf(s), fix), uniq = W.unique(lines);
   lines.forEach(l => { l.dev = W.isDev(l.x); l.abc = W.abc(l.x); }); uniq.forEach(u => { u.dev = lines[u.i].dev; u.words = lines[u.i].words; });
   if (!uniq.length) String(s.plain || '').split(/\r?\n/).map(x => x.trim()).filter(Boolean).forEach(x => {
     const key = W.lineKey(x), again = uniq.find(u => u.key === key), f = fix[key] || {}, n = uniq.length; if (again) { again.times++; return; }
     const ws = W.tokens(x).map((w, j) => Object.assign({ w: f[j] || w, to: [n, j] }, f[j] ? { was: w } : {})); uniq.push({ i: -1, u: n, key, x: ws.map(o => o.w).join(' '), times: 1, idx: [], dev: W.isDev(x), abc: W.abc(x), words: ws }); });
+  return { lines, uniq, order: lines.filter(l => l.x && l.u > -1).map(l => l.u) };
+}
+/* A song made ready to study: its lines, and its words by dictionary form with every form that's sung.
+   A word's place is "line:word"; lyrics without times have no lines, so there the first number is -1 for the first line to study, -2 for the next. */
+function prep(s) {
+  if (s.P) return s.P;
+  const { lines, uniq, order } = cut(s), words = new Map();
   (uniq.length && uniq[0].i < 0 ? uniq : lines).forEach(l => { if (!l.x) return; l.words.forEach((o, j) => {
     const b = W.bare(o.w); if (!/[\p{L}]/u.test(b)) return; const r = o.r = B.inLine(o, l.abc);
     if (!r && !W.isDev(b) && (l.abc || W.isEng(b))) { o.eng = true; return; }                          // an English word
@@ -257,7 +281,7 @@ function prep(s) {
     if (!x) words.set(o.k, x = { k: o.k, n: 0, forms: new Map(), small: !!(r && SMALL.has(r.it && r.it.group)), miss: !r });
     x.n++; const f = W.norm(b), y = x.forms.get(f); if (y) y.n++; else x.forms.set(f, { w: b, r, n: 1, arg: (l.i < 0 ? -l.u - 1 : l.i) + ':' + j });
   }); });
-  return (s.P = { lines, uniq, words: [...words.values()] });
+  return (s.P = { lines, uniq, order, words: [...words.values()] });
 }
 const lead = x => [...x.forms.values()].sort((a, b) => b.n - a.n)[0];                                    // the form of a word this song sings most
 const toJudge = P => P.words.filter(x => !x.small && !(S.words[x.k] && (S.words[x.k].k || S.words[x.k].due)));
@@ -273,28 +297,29 @@ function daily() { // today's song: the one picked, until it's finished; then th
 }
 const nextUp = not => listSongs().find(s => s.id !== not && !(seen(s.id) && seen(s.id).done)) || null;
 const doneSteps = id => { const st = seen(id); return st ? STEPS.filter(x => st.steps[x[0]]).length : 0; };
-function tagOf(id) { const st = seen(id); if (st && st.done) return st.due <= today() ? '<span class="tag on">Sing again</span>' : '<span class="tag ok">By heart</span>'; const n = doneSteps(id); return n ? '<span class="tag on">' + n + ' of 5</span>' : ''; }
+const back = st => !!(st && st.done && st.due <= today()); // finished before, and due to be heard again
+function tagOf(id) { const st = seen(id); if (st && st.done) return back(st) ? '<span class="tag on">Hear again</span>' : '<span class="tag ok">Done</span>'; const n = doneSteps(id); return n ? '<span class="tag on">' + n + ' of ' + STEPS.length + '</span>' : ''; }
 const rowHTML = s => { const c = J.cover(s); return '<button class="songrow" data-act="open" data-arg="' + esc(s.id) + '">' + (c ? '<img src="' + c + '" alt="" loading="lazy" width="84" height="47">' : '<span class="no"></span>') + '<span style="min-width:0"><b>' + esc(s.title) + '</b><span class="a">' + esc(s.artist || '') + '</span></span>' + tagOf(s.id) + '</button>'; };
 
-/* ---------- the three home tabs ---------- */
+/* ---------- the home tabs ---------- */
 let q = '', scope = 'list', wq = '', shown = 40, missing = null, quiz = null;
 function render() {
   if (!B || !CAT) return;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.arg === tab)));
-  streak(); $('#view').innerHTML = quiz ? quizHTML() : tab === 'songs' ? songsHTML() : tab === 'words' ? wordsHTML() : todayHTML();
+  streak(); $('#view').innerHTML = quiz ? quizHTML() : tab === 'songs' ? songsHTML() : tab === 'words' ? wordsHTML() : tab === 'meanings' ? meaningsHTML() : todayHTML(); if (tab === 'meanings') getLyrics();
 }
 function todayHTML() {
   const s = daily(), L = listSongs(), d = due(), again = songsDue().map(byId).filter(Boolean); let h = '';
   const fin = s && seen(s.id) && seen(s.id).done === today();
   if (s && !fin) { const n = doneSteps(s.id), pos = L.indexOf(s) + 1, c = J.cover(s);
     h += '<section class="card today"><div class="pic"' + (c ? ' style="background-image:url(' + c.replace('mqdefault', 'hqdefault') + ')"' : '') + '></div><div class="in"><p class="kicker">Today’s song' + (pos ? ' · ' + pos + ' of ' + L.length : '') + '</p><h1>' + esc(s.title) + '</h1><p class="muted">' + esc(s.artist || '') + '</p>' +
-      '<div class="dots" role="img" aria-label="' + n + ' of 5 steps done">' + STEPS.map(x => '<i' + (seen(s.id) && seen(s.id).steps[x[0]] ? ' class="on"' : '') + '></i>').join('') + '</div>' +
+      '<div class="dots" role="img" aria-label="' + n + ' of ' + STEPS.length + ' steps done">' + STEPS.map(x => '<i' + (seen(s.id) && seen(s.id).steps[x[0]] ? ' class="on"' : '') + '></i>').join('') + '</div>' +
       '<div class="row"><button class="btn primary big" style="flex:1" data-act="open" data-arg="' + esc(s.id) + '">' + (n ? 'Keep going' : 'Start') + '</button><button class="btn" data-act="tab" data-arg="songs">Swap</button></div></div></section>';
   } else if (s) { const nx = nextUp(s.id);
-    h += '<section class="card"><p class="kicker">Done for today 🎉</p><h1>' + esc(s.title) + '</h1><p class="muted" style="margin-top:6px">It comes back on ' + nice(seen(s.id).due) + ' to sing from memory.</p>' + (nx ? '<button class="btn wide" style="margin-top:12px" data-act="open" data-arg="' + esc(nx.id) + '">Tomorrow: ' + esc(nx.title) + '</button>' : '') + '</section>';
+    h += '<section class="card"><p class="kicker">Done for today 🎉</p><h1>' + esc(s.title) + '</h1><p class="muted" style="margin-top:6px">It comes back on ' + nice(seen(s.id).due) + ', to hear how much has stuck.</p>' + (nx ? '<button class="btn wide" style="margin-top:12px" data-act="open" data-arg="' + esc(nx.id) + '">Tomorrow: ' + esc(nx.title) + '</button>' : '') + '</section>';
   } else h += '<section class="card"><h1>Every song on the list is done</h1><p class="muted" style="margin-top:6px">Pick any other Jhapat song under Songs.</p></section>';
   h += '<section class="card line2"><div><b>' + (d.length ? d.length + (d.length === 1 ? ' word' : ' words') + ' to go over' : 'No words to go over today') + '</b><p class="muted small">' + (d.length ? 'A minute or two. Words you know come back less and less.' : 'Words you mark Learn turn up here the next day.') + '</p></div>' + (d.length ? '<button class="btn primary" data-act="quiz">Quiz me</button>' : '') + '</section>';
-  if (again.length) h += '<section class="card"><h2>Sing again</h2><p class="muted small" style="margin:4px 0 6px">Songs you’ve finished, back to check they’ve stuck.</p>' + again.map(rowHTML).join('') + '</section>';
+  if (again.length) h += '<section class="card"><h2>Hear again</h2><p class="muted small" style="margin:4px 0 6px">Songs you’ve finished, back to see if you still follow them.</p>' + again.map(rowHTML).join('') + '</section>';
   h += '<details><summary>Move my progress to another phone or laptop</summary><p class="muted small">Everything is kept in this browser' + (J.signedIn() ? '; word timing and line meanings save to Jhapat too, since you’re signed in at the studio' : ' only') + '. Copy it here, then paste it into the box on the other one.</p><div class="row" style="margin-top:10px"><button class="btn" data-act="copyAll">Copy my progress</button></div>' +
     '<label class="sr" for="paste">Progress copied from another device</label><textarea class="field" id="paste" rows="2" style="margin-top:10px" placeholder="Paste progress here"></textarea><button class="btn" style="margin-top:8px" data-act="putAll">Put it in</button></details>';
   return h;
@@ -327,7 +352,7 @@ function quizHTML() {
 }
 
 /* ---------- a song ---------- */
-let cur = null, tube = null; // cur: { s, P, st, step, at, line, occ, loop, vi, deck, peeks, last, pass, redo, missed, asked }
+let cur = null, tube = null; // cur: { s, P, st, step, at, line, occ, loop, stopAt, heard, ended, vi, deck, pass, redo, asked }
 const vid = () => cur && cur.s.videos[cur.vi], off = () => (vid() ? vid().offset : 0), lyricNow = () => tube.time() - off();
 function needTube() {
   if (tube) return;
@@ -344,38 +369,39 @@ async function openSong(id, step) {
   cur = null; needTube(); const s = await J.song(id);
   if (route.id !== id) return;
   if (!s) { $('#step').innerHTML = '<p class="empty">Couldn’t reach Jhapat’s database.</p><button class="btn wide" data-act="retry">Try again</button>'; return; }
-  const st = song(id); cur = { s, P: prep(s), st, step: 'listen', at: null, line: 0, occ: -1, loop: false, vi: 0, deck: null, peeks: new Set(), last: '', pass: null, redo: false, missed: false, asked: false };
+  const st = song(id); cur = { s, P: prep(s), st, step: 'listen', at: null, line: 0, occ: -1, loop: false, stopAt: null, heard: false, ended: 0, vi: 0, deck: null, pass: null, redo: false, asked: false };
   $('#sTitle').textContent = s.title; $('#sArtist').textContent = s.artist;
   let older = false; cur.P.words.forEach(x => { const o = S.words[x.k], f = lead(x); if (o && !o.w && W.norm(f.w) !== W.norm(x.k)) { o.w = f.w; older = true; } }); if (older) save(); // words sorted before v59 were kept by their dictionary form only
   if (!S.pick || !(byId(S.pick.id)) || (seen(S.pick.id) || {}).done || !doneSteps(S.pick.id)) { if (!st.done) { S.pick = { id, day: today() }; save(); } }
   if (vid()) tube.load(vid().yt, Math.max(0, (cur.P.lines[0] ? cur.P.lines[0].t : 0) + off() - 4), false);
-  setStep(step || (st.done ? 'heart' : (STEPS.find(x => !st.steps[x[0]]) || STEPS[0])[0]));
+  setStep(step || (st.done ? 'listen' : (STEPS.find(x => !st.steps[x[0]]) || STEPS[0])[0]));
   J.loadNotes(s).then(newer => { if (newer && cur && cur.s === s) renderStep(); }); // signed in: meanings put in on another device
 }
 function closeSong() { if (tube) tube.pause(); cur = null; $('#songview').hidden = true; $('#home').hidden = false; $('#wrap').classList.remove('wide'); hideSheet(); }
 function setStep(step) {
-  if (!cur) return; if (cur.loop !== false) tube.pause(); cur.step = STEPS.some(x => x[0] === step) ? step : 'listen'; cur.at = null; hideSheet(); // a line going round and round stops here
-  setLoop(false); if (cur.step === 'words') cur.deck = null; if (cur.step === 'heart' && cur.st.done) cur.st.lvl = Math.max(lvlOf(cur.st), FIRST); cur.peeks = new Set(); cur.last = ''; onLine(cur.line);
+  if (!cur) return; if (cur.loop !== false || cur.stopAt) tube.pause(); cur.step = STEPS.some(x => x[0] === step) ? step : 'listen'; cur.at = null; hideSheet(); // a line playing on its own stops here
+  setLoop(false); if (cur.step === 'words') cur.deck = null; onLine(cur.line);
   const h = '#song=' + cur.s.id + '/' + cur.step; if (location.hash !== h) history.replaceState(null, '', h); route = { view: 'song', id: cur.s.id, step: cur.step };
   renderStep(); window.scrollTo(0, 0); makeRoom();
 }
-function finish(step) { // a step done: on to the next one; all five done: the song comes back in three days
+function finish(step) { // a step done: on to the next one; all of them done: the song comes back in three days
   const st = cur.st; if (!st.steps[step]) st.steps[step] = today(); didToday();
-  if (STEPS.every(x => st.steps[x[0]]) && !st.done) { st.done = today(); st.n = 0; st.due = plus(today(), AGAIN[0]); save(); J.burst(['🎉', '🎶', '🐯', '✨'], null, 22, 1.4); toast('You know this one by heart. It comes back on ' + nice(st.due) + '.'); location.hash = '#today'; return; }
-  const next = STEPS.find(x => !st.steps[x[0]]); setStep(next ? next[0] : step);
+  if (STEPS.every(x => st.steps[x[0]]) && !st.done) { st.done = today(); st.n = 0; st.due = plus(today(), AGAIN[0]); save(); J.burst(['🎉', '🎶', '🐯', '✨'], null, 22, 1.4); toast('That’s the whole song. It comes back on ' + nice(st.due) + '.'); location.hash = '#today'; return; }
+  const next = STEPS.find(x => !st.steps[x[0]]) || STEPS[STEPS.findIndex(x => x[0] === step) + 1]; if (next) setStep(next[0]); else location.hash = '#today';
+}
+function still(yes) { // a song that came back: still known, so it waits longer, or over it again
+  const st = cur.st; if (yes) st.n = (st.n || 0) + 1; st.due = plus(today(), yes ? AGAIN[Math.min(st.n, AGAIN.length - 1)] : 1); didToday();
+  if (yes) { J.burst(['🎉', '🎶', '✨'], null, 16, 1.2); toast('Still there. Next check on ' + nice(st.due) + '.'); location.hash = '#today'; } else { toast('It comes back tomorrow. Go over the lines that slipped.'); setStep('lines'); }
 }
 function renderStep() {
   if (!cur) return; const { st, P } = cur;
   $('#steps').innerHTML = STEPS.map(x => '<button role="tab" data-act="step" data-arg="' + x[0] + '" aria-selected="' + (cur.step === x[0]) + '"' + (st.steps[x[0]] ? ' class="done"' : '') + '><span>' + x[1] + '</span>' + x[2] + '</button>').join('');
-  $('#step').innerHTML = !P.uniq.length ? '<p class="empty">Jhapat has no lyrics for this song yet.</p>' : { listen: listenHTML, words: songWordsHTML, lines: linesHTML, story: storyHTML, heart: heartHTML }[cur.step]();
-  $('#songview').dataset.step = cur.step; if (cur.step === 'heart') heartFoot(); if (cur.step === 'lines') tapUI(); cur.at = null;
+  $('#step').innerHTML = !P.uniq.length ? '<p class="empty">Jhapat has no lyrics for this song yet.</p>' : { listen: listenHTML, words: songWordsHTML, lines: linesHTML, story: storyHTML }[cur.step]();
+  $('#songview').dataset.step = cur.step; $('#speedBox').innerHTML = speedHTML(); cur.at = null; if (cur.step === 'lines' && P.uniq.length) { lineMap(); tapUI(); } else $('#all').hidden = true;
 }
 /* after a word was put right or a line was timed: work the song out again and show it */
 function refresh() { cur.s.P = null; cur.P = prep(cur.s); renderStep(); }
-let shareT = {};
-function shareSoon(what) { const s = cur.s; clearTimeout(shareT[what]); shareT[what] = setTimeout(() => J.share(s, what), 1500); } // to the database too, when an editor is signed in; it's safe in this browser either way
-
-/* what Claude said about a line, and about a word in it (lib/meaning.js) */
+/* what ChatGPT said about a line, and about a word in it (lib/meaning.js) */
 const notes = () => (cur && J.notesOf(cur.s)) || null;
 const noteOf = u => { const N = notes(); return (u && N && N.lines && N.lines[u.key]) || null; };
 const ctxOf = o => { if (!cur || !o || !o.to || o.was) return ''; const n = noteOf(cur.P.uniq[o.to[0]]); return (n && n.w && n.w[o.to[1]]) || ''; };
@@ -384,8 +410,7 @@ const hintOf = o => { if (!cur || !o || !o.to || o.was) return ''; const n = not
 const wordAt = arg => { const [i, j] = arg.split(':').map(Number), l = i < 0 ? cur.P.uniq[-i - 1] : cur.P.lines[i]; return { i, j, l, o: l && l.words[j] }; }; // below 0: a line without a time
 const sayIt = o => (o.r && o.r.roman) || W.roman(W.bare(o.w) || o.w);
 
-/* The lyrics. Each different line once (×3: sung three times), or every line in the order it's sung with Repeats on.
-   mode 'heart' hides words by level until they've been tapped or sung. */
+/* The lyrics. Each different line once (×3: sung three times), or every line in the order it's sung with Repeats on. */
 const TOGS = { roman: 'Roman letters', eng: 'English', rep: 'Repeats' };
 function togs() { const P = cur.P, has = { roman: P.uniq.some(u => u.dev), eng: P.uniq.some(enOf), rep: P.lines.length > 0 && P.uniq.some(u => u.times > 1) };
   return '<div class="row togs">' + Object.keys(TOGS).filter(k => has[k]).map(k => '<button class="btn" data-act="tog" data-arg="' + k + '" aria-pressed="' + !!S[k] + '">' + TOGS[k] + '</button>').join('') + (has.eng ? '' : '<button class="btn" data-act="askOpen" aria-expanded="' + !!cur.askOpen + '">＋ English</button>') + '</div>' + (!has.eng && cur.askOpen ? askHTML() : ''); }
@@ -393,24 +418,18 @@ const every = () => S.rep && cur.P.lines.length > 0;
 const rowOf = id => { const P = cur.P; return every() ? { id, l: P.lines[id], u: P.uniq[P.lines[id].u] } : { id, l: P.uniq[id], u: P.uniq[id] }; };
 const rowEl = id => document.querySelector('#lyr .ln[data-r="' + id + '"]');
 function wordCls(o) { const w = o.k && S.words[o.k]; return (w && w.due ? ' learn' : '') + (o.k && !o.r && !mineOf(o.k) && !ctxOf(o) ? ' miss' : ''); }
-const firstBit = w => { const b = W.bare(w), m = b.match(/^[\u0904-\u0939](?:\u094d[\u0915-\u0939])*[\u093a-\u094c\u0900-\u0903]*/); return (m ? m[0] : b.slice(0, 1)) + '…'; };
-const firstSound = w => (w.match(/^(chh|[kgcjtdpbs]h|ng|.)/i) || ['', ''])[1] + '…';
-function gapped(o, i, j, lvl) { if (!lvl || (!o.k && !o.eng)) return false; if (lvl === 1) { const small = o.r && o.r.it && SMALL.has(o.r.it.group); return !small && (i * 7 + j * 3) % 5 < 2; } return true; }
-function wordIn(o, lvl, col, hide) { // what a word's button says: the word, its first letter, or nothing; col: with roman letters under it
-  const blank = '\u00a0'.repeat(Math.max(3, Math.round(W.bare(o.w).length * 0.8))), top = !hide ? o.w : lvl === 2 ? firstBit(o.w) : blank;
-  return esc(top) + (col ? '<small>' + esc(!hide ? sayIt(o) : lvl === 2 ? firstSound(sayIt(o)) : '\u00a0') + '</small>' : '');
-}
-function lineHTML(r, mode) {
-  const { l, u, id } = r; if (!l.x) return '<div class="pause" aria-hidden="true">♪</div>';
-  const lvl = mode === 'heart' ? lvlOf(cur.st) : 0, dev = !!(u && u.dev), col = !!lvl && S.roman && dev, en = S.eng ? enOf(u) : '', i = l.i < 0 ? -l.u - 1 : l.i;
-  return '<div class="ln" data-r="' + id + '">' + l.words.map((o, j) => { const hide = gapped(o, l.u, j, lvl) && !cur.peeks.has(id + ':' + j), seen1 = !hide && cur.peeks.has(id + ':' + j);
-    return '<button class="w' + (col ? ' col' : '') + (hide ? ' gap' + (lvl === 2 ? ' hint' : '') : wordCls(o) + (seen1 ? ' shown' : '')) + '" data-act="' + (hide ? 'peek' : 'say') + '" data-arg="' + i + ':' + j + '"' + (hide ? ' aria-label="Hidden word"' : '') + '>' + wordIn(o, lvl, col, hide) + '</button>'; }).join(' ') +
-    (S.roman && dev && !lvl ? '<span class="r">' + esc(l.words.map(sayIt).join(' ')) + '</span>' : '') + (en ? '<span class="e">' + esc(en) + '</span>' : '') +
+function lineHTML({ id, l, u }) {
+  if (!l.x) return '<div class="pause" aria-hidden="true">♪</div>';
+  const dev = !!(u && u.dev), en = S.eng ? enOf(u) : '', i = l.i < 0 ? -l.u - 1 : l.i;
+  return '<div class="ln" data-r="' + id + '">' + l.words.map((o, j) => '<button class="w' + wordCls(o) + '" data-act="say" data-arg="' + i + ':' + j + '">' + esc(o.w) + '</button>').join(' ') +
+    (S.roman && dev ? '<span class="r">' + esc(l.words.map(sayIt).join(' ')) + '</span>' : '') + (en ? '<span class="e">' + esc(en) + '</span>' : '') +
     (l.i > -1 && vid() ? '<button class="lp" data-act="hear" data-arg="' + l.i + '" aria-label="Hear this line">▶</button>' : '') + (!every() && l.times > 1 ? '<span class="rp" title="Sung ' + l.times + ' times">×' + l.times + '</span>' : '') + '</div>';
 }
-const lyricsHTML = mode => '<div class="lyr" id="lyr">' + (every() ? cur.P.lines : cur.P.uniq).map((l, id) => lineHTML(rowOf(id), mode)).join('') + '</div>';
+const lyricsHTML = () => '<div class="lyr" id="lyr">' + (every() ? cur.P.lines : cur.P.uniq).map((l, id) => lineHTML(rowOf(id))).join('') + '</div>';
 function listenHTML() {
-  return '<p class="say">Play it all the way through once. Tap any word for its meaning.</p>' + togs() + lyricsHTML('listen') + '<div class="foot stick"><button class="btn primary big wide" data-act="done" data-arg="listen">Heard it. Next: words</button></div>';
+  const again = back(cur.st);
+  return '<p class="say">' + (again ? 'Play it through. Do you still follow every line?' : 'Play it all the way through once. Tap any word for its meaning.') + '</p>' + togs() + lyricsHTML() + '<div class="foot stick">' +
+    (again ? '<div class="two" style="margin:0"><button class="btn big" data-act="still" data-arg="0">Not quite</button><button class="btn primary big" data-act="still" data-arg="1">Still know it</button></div>' : '<button class="btn primary big wide" data-act="done" data-arg="listen">Heard it. Next: words</button>') + '</div>';
 }
 
 /* ---------- words: each one the way it's sung here ---------- */
@@ -422,45 +441,57 @@ function songWordsHTML() {
   if (cur.deck >= 0 && left.length) { const x = left[0], f = faceIn(x), n = main.length, i = wordAt(f.arg).i, more = [...x.forms.values()].filter(y => W.norm(y.w) !== W.norm(f.w)).slice(0, 4);
     return '<div class="count"><span class="muted">' + (left.length === n ? 'Do you know it, or is it one to learn?' : left.length + ' of ' + n + ' left') + '</span><button class="btn ghost" data-act="deckOff">See all</button></div><div class="bar" style="margin-top:4px"><i style="width:' + Math.round((1 - left.length / n) * 100) + '%"></i></div><section class="card deck"><div class="em">' + (f.emoji || '') + '</div><div class="nw">' + esc(f.w) + '</div><p class="muted">' + esc(f.roman) + '</p>' +
       (f.mean ? '<p class="mean">' + esc(f.mean) + '</p>' : mineBox(x.k, f.w)) + fromHTML(f) + (more.length ? '<p class="muted small" style="margin-top:4px">Also here: ' + more.map(y => '<b>' + esc(y.w) + '</b> ' + esc(y.r ? y.r.short : '')).join(' · ') + '</p>' : '') +
-      (i > -1 && vid() ? '<button class="btn ghost" style="margin-top:8px" data-act="hear" data-arg="' + i + '">🔊 Hear it in the song</button>' : '') + '</section><div class="foot stick"><div class="two" style="margin:0"><button class="btn big" data-act="judge" data-arg="0">Learn it</button><button class="btn primary big" data-act="judge" data-arg="1">Know it</button></div></div>'; }
+      (i > -1 && vid() ? '<button class="btn ghost" style="margin-top:8px" data-act="hear" data-arg="' + i + '">🔊 Hear it in the song' + (tube.rate() === 1 ? '' : ' · ' + tube.rate() + '×') + '</button>' : '') + '</section><div class="foot stick"><div class="two" style="margin:0"><button class="btn big" data-act="judge" data-arg="0">Learn it</button><button class="btn primary big" data-act="judge" data-arg="1">Know it</button></div></div>'; }
   const learn = main.filter(x => S.words[x.k] && S.words[x.k].due).length;
   return '<div class="head2" style="margin-top:12px"><h2>' + main.length + ' words</h2><span class="muted">' + learn + ' to learn' + (left.length ? ' · ' + left.length + ' not sorted' : '') + '</span></div>' + (left.length ? '<button class="btn wide" style="margin-top:10px" data-act="deckOn">Keep sorting</button>' : '') +
     '<section class="card">' + wordRows(main.map(faceIn)) + '</section>' + (small.length ? '<details><summary>Small words in this song (' + small.length + ')</summary>' + wordRows(small.map(faceIn)) + '</details>' : '') +
     '<div class="foot"><button class="btn primary big wide" data-act="done" data-arg="words">Next: line by line</button></div>';
 }
-const mineBox = (k, w) => '<div style="margin-top:10px"><p class="muted small">Not in the word bank yet. If you know it or can ask someone, write it in.</p><label class="sr" for="mine">Meaning of ' + esc(w || k) + '</label><input class="field" id="mine" data-k="' + esc(k) + '" style="margin-top:8px" placeholder="What does it mean?" value="' + esc(mineOf(k)) + '"><p style="margin-top:8px">' + askLink('What does the Nepali word “' + (w || k) + '” mean?' + (cur ? ' It’s in the song “' + cur.s.title + '” by ' + cur.s.artist + '.' : '') + ' Give the meaning, how it’s said, and one everyday example sentence.', 'Ask Claude about it') + '</p></div>';
-/* Opens Claude with the question typed in where that works, and copies it as well, so it can be pasted where it doesn't. */
-const claudeUrl = t => { const u = 'https://claude.ai/new?q=' + encodeURIComponent(t); return u.length < 6000 ? u : 'https://claude.ai/new'; };
-const askLink = (t, label) => '<a href="' + esc(claudeUrl(t)) + '" target="_blank" rel="noopener" data-act="ask" data-arg="' + esc(t) + '">' + label + '</a>';
+const mineBox = (k, w) => '<div style="margin-top:10px"><p class="muted small">Not in the word bank yet. If you know it or can ask someone, write it in.</p><label class="sr" for="mine">Meaning of ' + esc(w || k) + '</label><input class="field" id="mine" data-k="' + esc(k) + '" style="margin-top:8px" placeholder="What does it mean?" value="' + esc(mineOf(k)) + '"><p style="margin-top:8px">' + askLink('What does the Nepali word “' + (w || k) + '” mean?' + (cur ? ' It’s in the song “' + cur.s.title + '” by ' + cur.s.artist + '.' : '') + ' Give the meaning, how it’s said, and one everyday example sentence.', 'Ask ChatGPT about it') + '</p></div>';
+/* Opens ChatGPT with the question typed in where that works, and copies it as well, so it can be pasted where it doesn't. */
+const GPT = 'https://chatgpt.com/', gptUrl = t => { const u = GPT + '?q=' + encodeURIComponent(t); return u.length < 6000 ? u : GPT; };
+const askLink = (t, label) => '<a href="' + esc(gptUrl(t)) + '" target="_blank" rel="noopener" data-act="ask" data-arg="' + esc(t) + '">' + label + '</a>';
 
 /* ---------- line by line ----------
-   Hear it plays the line round and round. While a line isn't timed yet, each tap on a word (or anywhere in its box, or space) says "that word
-   starts now"; the last word done, the line is timed, and so is every repeat of it, slower or faster where the song is. */
+   Hear it plays the line once, and Repeat starts it again at any moment. While a line isn't timed yet, each tap on a word (or anywhere in its box, or
+   space) says "that word starts now"; the last word done, the line is timed, and so is every repeat of it, slower or faster where the song is. */
 const lineNow = () => (cur && cur.occ > -1 ? cur.P.lines[cur.occ] : null);
 const ownLine = l => !!l && l.words.every(o => !o.to || o.to[0] === cur.line);                             // not two lines sung as one
 const tapping = () => !!(cur && cur.step === 'lines' && lineNow() && vid() && (cur.redo || !lineNow().tapped) && ownLine(lineNow()));
-function onLine(n) { const U = cur.P.uniq; cur.line = Math.max(0, Math.min(n, U.length - 1)); cur.occ = U[cur.line] ? U[cur.line].i : -1; cur.pass = null; cur.redo = cur.missed = false; }
+function onLine(n) { const U = cur.P.uniq; cur.line = Math.max(0, Math.min(n, U.length - 1)); cur.occ = U[cur.line] ? U[cur.line].i : -1; cur.pass = cur.stopAt = null; cur.redo = cur.heard = false; }
+/* getting about: every line in one place, with a ✓ on the ones that are timed */
+const timed = u => u.i > -1 && !!cur.P.lines[u.i].tapped, here = i => (i === cur.line ? ' aria-current="true"' : '');
+const stripHTML = () => '<div class="strip" id="strip">' + cur.P.uniq.map((u, i) => '<button data-act="goto" data-arg="' + i + '"' + (timed(u) ? ' class="ok"' : '') + here(i) + ' aria-label="Line ' + (i + 1) + (timed(u) ? ', timed' : '') + '">' + (i + 1) + '</button>').join('') + '</div>';
+const allHTML = close => { const U = cur.P.uniq, n = U.filter(timed).length;
+  return '<div class="head2"><b>All ' + plural(U.length, 'line') + '</b><span class="muted small">' + (n ? '<b class="tk">✓</b> ' + n + ' of ' + U.length + ' timed' : U[0].i > -1 ? 'None timed yet' : '') + '</span>' + (close ? '<button class="x" data-act="hide" aria-label="Close">✕</button>' : '') + '</div>' +
+    U.map((u, i) => '<button class="lrow" data-act="goto" data-arg="' + i + '"' + here(i) + '><span class="n">' + (i + 1) + '</span><span><b>' + esc(u.x) + '</b>' + (S.roman && u.dev ? '<small>' + esc(u.words.map(sayIt).join(' ')) + '</small>' : '') + '</span><span class="muted small">' + (u.times > 1 ? '×' + u.times : '') + '</span><span class="tk">' + (timed(u) ? '✓' : '') + '</span></button>').join(''); };
+function toHere(box) { const el = box.querySelector('[aria-current]'); if (!el || !box.clientHeight) return; const a = el.offsetTop, b = a + el.offsetHeight; if (a < box.scrollTop + 48) box.scrollTop = a - 56; else if (b > box.scrollTop + box.clientHeight) box.scrollTop = b - box.clientHeight + 56; }
+function lineMap() { const a = $('#all'), s = $('#strip'), el = s.querySelector('[aria-current]'); a.hidden = false; a.innerHTML = allHTML(); toHere(a); s.scrollLeft = el.offsetLeft - (s.clientWidth - el.offsetWidth) / 2; }
+window.addEventListener('resize', () => { if (cur && $('#strip')) lineMap(); }); // turned on its side: the list or the numbers come up at this line
+function allLines() { const b = $('#sheet'); hideSheet(); b.setAttribute('aria-label', 'All lines'); b.innerHTML = allHTML(true); b.hidden = false; b.scrollTop = 0; toHere(b); }
 const missingLines = () => cur.P.uniq.filter(u => !noteOf(u)).map(u => u.u);
-const question = () => { const U = cur.P.uniq, left = missingLines(); return M.prompt(cur.s, U, cur.P.lines.filter(l => l.x && l.u > -1).map(l => l.u), left.length < U.length ? left : null); };
-function askHTML() { // the two steps that get Claude to explain the whole song; folded away once it has
-  const U = cur.P.uniq, got = U.length - missingLines().length, all = got >= U.length, t = question();
-  const two = '<div class="two"><a class="btn' + (cur.asked ? '' : ' primary') + '" href="' + esc(claudeUrl(t)) + '" target="_blank" rel="noopener" data-act="askAll">1. Ask Claude</a><button class="btn' + (cur.asked ? ' primary' : '') + '" data-act="pasteAll">2. Paste answer</button></div><div id="pasteBox"></div>';
-  if (!got) return '<section class="card ask"><h2>What’s every line saying?</h2><p class="muted small" style="margin-top:4px">1 copies a question with the whole song in it and opens Claude: paste it there. Copy Claude’s answer, come back and press 2.</p>' + two + '</section>';
-  return '<details class="ask"' + (all ? '' : ' open') + '><summary>' + (all ? 'Ask Claude again' : got + ' of ' + U.length + ' lines have a meaning') + '</summary><p class="muted small">' + (all ? 'A new answer takes the place of this one.' : 'Claude stopped part way. 1 asks for the lines still missing.') + '</p>' + two + '</details>';
+const question = () => M.prompt([{ song: cur.s, U: cur.P.uniq, order: cur.P.order, need: missingLines() }]);
+function askHTML() { // the two steps that get ChatGPT to explain the whole song; folded away once it has
+  const U = cur.P.uniq, got = U.length - missingLines().length, all = got >= U.length;
+  const two = '<div class="two"><a class="btn' + (cur.asked ? '' : ' primary') + '" href="' + esc(gptUrl(question())) + '" target="_blank" rel="noopener" data-act="askAll">1. Ask ChatGPT</a><button class="btn' + (cur.asked ? ' primary' : '') + '" data-act="pasteAll">2. Paste answer</button></div><div id="pasteBox"></div>';
+  if (!got) return '<section class="card ask"><h2>What’s every line saying?</h2><p class="muted small" style="margin-top:4px">1 copies a prompt with the whole song in it and opens ChatGPT: paste it there. Copy its answer, come back and press 2. Several songs at once: <a href="#meanings">Meanings</a>.</p>' + two + '</section>';
+  return '<details class="ask"' + (all ? '' : ' open') + '><summary>' + (all ? 'Ask ChatGPT again' : got + ' of ' + U.length + ' lines have a meaning') + '</summary><p class="muted small">' + (all ? 'A new answer takes the place of this one.' : '1 asks for the lines still missing.') + '</p>' + two + '</details>';
 }
+const speedHTML = () => '<label class="btn speed' + (tube.rate() === 1 ? '' : ' on') + '"><select data-speed aria-label="Speed">' + SPEEDS.map(r => '<option value="' + r + '"' + (r === tube.rate() ? ' selected' : '') + '>' + r + '×</option>').join('') + '</select></label>';
 function linesHTML() {
-  const P = cur.P, U = P.uniq, i = cur.line, u = U[i], l = lineNow(), N = noteOf(u), arm = tapping(), base = l ? l.i : -i - 1, mine = cur.st.lines[u.key] || '';
+  const P = cur.P, U = P.uniq, i = cur.line, u = U[i], l = lineNow(), N = noteOf(u), arm = tapping(), can = l && vid(), mine = cur.st.lines[u.key] || '', go = arm ? '' : ' primary';
   const chip = (o, j) => { const m = ctxOf(o) || (o.k && mineOf(o.k)) || (o.r ? o.r.short : ''), h = hintOf(o); return '<button class="gl" data-j="' + j + '" data-act="say" data-arg="' + (u.i > -1 ? u.i : -i - 1) + ':' + j + '"><span class="em">' + ((o.r && o.r.emoji) || '') + '</span><b>' + esc(o.w) + '</b>' + (W.isDev(o.w) ? '<span class="rm">' + esc(sayIt(o)) + '</span>' : '') + '<span class="me">' + esc(m || (o.eng ? 'English' : '?')) + '</span>' + (h ? '<span class="q">or ' + esc(h) + '?</span>' : '') + '</button>'; };
-  const timed = U.every(x => x.i < 0 || P.lines[x.i].tapped) && u.i > -1;
-  return '<div class="lead"><span>Line ' + (i + 1) + ' of ' + U.length + (u.times > 1 ? ' <small>sung ' + u.times + ' times</small>' : '') + '</span>' + (l && vid() ? '<button class="btn" data-act="slow" aria-label="Slow" aria-pressed="' + (tube.rate() !== 1) + '">🐢</button><button class="btn' + (arm ? ' primary' : '') + '" id="hearBtn" data-act="hearLine">' + hearSays() + '</button>' : '') + '</div>' +
+  return '<div class="lead"><span class="which">Line ' + (i + 1) + ' of ' + U.length + (u.times > 1 ? ' <small>sung ' + u.times + ' times</small>' : '') + '</span><button class="btn" data-act="all" aria-haspopup="dialog" aria-label="All lines">' + (i + 1) + ' of ' + U.length + ' <span aria-hidden="true">▼</span></button>' + stripHTML() + '</div>' +
     '<div class="gloss" id="gloss">' + u.words.map(chip).join('') + '</div>' + (l ? '<div class="taphelp" id="taphelp"></div>' : '') +
     (l && l.tapped && vid() && !cur.redo ? '<div class="occ">' + (u.idx.length > 1 ? '<span class="muted small">Check</span>' + u.idx.slice(0, 12).map((x, n) => '<button class="btn" data-act="occ" data-arg="' + x + '" aria-label="Time ' + (n + 1) + ' it’s sung" aria-pressed="' + (x === cur.occ) + '">' + (n + 1) + '</button>').join('') : '') + (ownLine(l) ? '<button class="btn ghost" data-act="retap">Tap it again</button>' : '') + '</div>' : '') +
     (N ? '<div class="says">' + esc(N.m) + (N.n ? '<p class="muted small">' + esc(N.n) + '</p>' : '') + '</div>' : '') +
-    (timed && i === U.length - 1 ? '<p class="taphelp" style="margin-top:12px">🎤 Every line is timed. <a href="../karaoke/#song=' + esc(cur.s.id) + '">Sing it on the karaoke page</a></p>' : '') +
-    (N ? '' : askHTML()) + '<details' + (mine && !N ? ' open' : '') + '><summary>In my own words' + (mine ? ' ✓' : '') + '</summary><label class="muted small" for="mean" style="display:block;margin-top:8px">What is this line really saying?</label><textarea class="field" id="mean" rows="2" style="margin-top:6px" data-key="' + u.key + '">' + esc(mine) + '</textarea><p class="small">' + askLink('I’m studying the Nepali song “' + cur.s.title + '” by ' + cur.s.artist + '. What is this line saying, and is there an image or saying in it I might miss? “' + u.x + '”', 'Ask Claude about this line') + '</p></details>' + (N ? askHTML() : '') +
-    '<div class="foot stick"><div class="nav" style="margin:0"><button class="btn big" data-act="ln" data-arg="-1"' + (i ? '' : ' disabled') + '>← Back</button>' + (i < U.length - 1 ? '<button class="btn big' + (arm ? '' : ' primary') + '" data-act="ln" data-arg="1">Next →</button>' : '<button class="btn primary big" data-act="done" data-arg="lines">Next: the story</button>') + '</div></div>';
+    (i === U.length - 1 && U.every(timed) ? '<p class="taphelp" style="margin-top:12px">🎤 Every line is timed. <a href="../karaoke/#song=' + esc(cur.s.id) + '">Sing it on the karaoke page</a></p>' : '') +
+    (N ? '' : askHTML()) + '<details' + (mine && !N ? ' open' : '') + '><summary>In my own words' + (mine ? ' ✓' : '') + '</summary><label class="muted small" for="mean" style="display:block;margin-top:8px">What is this line really saying?</label><textarea class="field" id="mean" rows="2" style="margin-top:6px" data-key="' + u.key + '">' + esc(mine) + '</textarea><p class="small">' + askLink('I’m studying the Nepali song “' + cur.s.title + '” by ' + cur.s.artist + '. What is this line saying, and is there an image or saying in it I might miss? “' + u.x + '”', 'Ask ChatGPT about this line') + '</p></details>' + (N ? askHTML() : '') +
+    (can ? '<p class="keys muted small">Space plays the line and taps its words · R repeats it · ← → change line</p>' : '') +
+    '<div class="foot stick"><div class="nav' + (can ? '' : ' bare') + '"><button class="btn big" data-act="ln" data-arg="-1" aria-label="Line before"' + (i ? '' : ' disabled') + '>←</button>' + (can ? speedHTML() + '<button class="btn big' + (arm ? ' primary' : '') + '" id="hearBtn" data-act="hearLine">' + hearSays() + '</button>' : '') +
+    (i < U.length - 1 ? '<button class="btn big' + go + '" data-act="ln" data-arg="1" aria-label="Next line">→</button>' : '<button class="btn big' + go + '" data-act="done" data-arg="lines" aria-label="Next: the story">📖</button>') + '</div></div>';
 }
-const hearSays = () => ([1, 3].includes(tube.state()) ? '⏸ Stop' : '🔊 Hear it');
+const hearSays = () => (cur.heard ? '🔁 Repeat' : '🔊 Hear it');
 function makeRoom(slide) { // on a phone: when part of the line (or the word's card) is behind the buttons, the page moves up just enough to show it, as far as the video
   const box = x => x.getBoundingClientRect(), f = $('#step .foot.stick'), a = $('#step .lead, #step .deck'), b = $('#taphelp') || $('#gloss') || a; if (!f || !a || !cur || !/lines|words/.test(cur.step) || window.innerWidth >= 1000) return;
   const h = box($('.side')).height, s = box($('#steps')), max = box(a).top - h; let by = Math.min(box(b).bottom - box(f).top - 6, max); if (by > s.top - h + 2) by = Math.min(Math.max(by, s.bottom - h + 2), max); // the steps show whole or not at all
@@ -469,8 +500,9 @@ function makeRoom(slide) { // on a phone: when part of the line (or the word's c
 const mouse = () => { try { return window.matchMedia('(hover:hover) and (pointer:fine)').matches; } catch (e) { return false; } };
 function tapHelp() {
   const l = lineNow(), u = cur.P.uniq[cur.line], p = cur.pass; if (!l || !vid()) return '';
-  if (tapping()) { const nth = u.idx.indexOf(cur.occ), only = cur.occ !== u.i ? ' Just for time ' + (nth + 1) + '.' : '';
-    return !tube.playing() ? 'Press <b>Hear it</b>, then tap each word as it’s sung.' + only : p ? '<b>' + p.at.filter(x => x != null).length + ' of ' + u.words.length + '</b>' : (cur.missed ? 'Missed the end. <b>Here it comes again.</b>' : '<b>Tap each word</b> as you hear it' + (mouse() ? ', or press space.' : '.')) + only; }
+  if (tapping()) { const only = cur.occ !== u.i ? ' Just for time ' + (u.idx.indexOf(cur.occ) + 1) + '.' : '', got = p ? p.at.filter(x => x != null).length + ' of ' + u.words.length : '';
+    if (tube.playing()) return (p ? '<b>' + got + '</b>' : '<b>Tap each word</b> as you hear it' + (mouse() ? ', or press space.' : '.')) + only;
+    return p ? got + ' words. <b>Repeat</b> it and tap them all.' : 'Press <b>' + (cur.heard ? 'Repeat' : 'Hear it') + '</b>, then tap each word as it’s sung.' + only; }
   const n = u.idx.length - 1; return '✓ Words timed' + (n ? ', and copied to ' + (n === 1 ? 'its repeat' : 'its ' + n + ' repeats') : '');
 }
 function tapUI() { // the word boxes and the line under them, kept up to date while a line is tapped in
@@ -481,64 +513,77 @@ function tapUI() { // the word boxes and the line under them, kept up to date wh
 }
 function tapWord(j) { // a word starts now; -1: the next one in the line
   const l = lineNow(), n = cur.P.uniq[cur.line].words.length, now = Date.now(), t = lyricNow() - LAG * tube.rate() - l.t; let p = cur.pass; if (t < -1.2 || t > endOf(l) - l.t + 0.5) return; // the song is somewhere else
-  if (!p) { p = cur.pass = { at: [], last: -1, when: 0 }; cur.missed = false; } else if (now - p.when < 60 || (j === p.last && now - p.when < 350)) return; // one tap seen twice
+  if (!p) p = cur.pass = { at: [], last: -1, when: 0 }; else if (now - p.when < 60 || (j === p.last && now - p.when < 350)) return; // one tap seen twice
   if (j < 0) j = p.last + 1; if (j <= p.last) p.at.length = j;                                             // back to an earlier word: from there on again
   p.at[j] = t; p.last = j; p.when = now; if (navigator.vibrate) navigator.vibrate(10);
   if (j >= n - 1) keepTaps(); else tapUI();
 }
 function keepTaps() { // the last word is in: the line is timed, and every repeat with it
-  const l = lineNow(), p = cur.pass, id = cur.s.id, at = l.words.map(o => (o.to && o.to[0] === cur.line && p.at[o.to[1]] != null ? p.at[o.to[1]] : null)), full = W.fill(at, l.words.map(o => o.w)); if (!full) return;
+  const l = lineNow(), p = cur.pass, id = cur.s.id, was = cur.P.uniq.every(timed), at = l.words.map(o => (o.to && o.to[0] === cur.line && p.at[o.to[1]] != null ? p.at[o.to[1]] : null)), full = W.fill(at, l.words.map(o => o.w)); if (!full) return;
   const T = J.mine.taps[id] || (J.mine.taps[id] = {}); T[l.n ? l.key + '@' + l.n : l.key] = full; if (!J.keep('taps')) toast('This browser won’t keep your timing. Turn off private browsing.');
-  cur.pass = null; cur.redo = cur.missed = false; didToday(); shareSoon('times'); refresh(); J.burst(['✨', '🎯'], $('#gloss'), 8, 0.8);
+  cur.pass = null; cur.redo = false; didToday(); J.push(cur.s, 'times'); refresh(); J.burst(['✨', '🎯'], $('#gloss'), 8, 0.8); if (!was && cur.P.uniq.every(timed)) toast('Every line is timed. 🎤 It’s ready to sing on the karaoke page.');
 }
-function restart() { if (!cur) return; if (cur.pass) { cur.missed = true; cur.pass = null; tapUI(); } cur.at = null; }  // the line comes round again: an unfinished go is dropped
+const late = () => !!cur.pass && Date.now() - cur.ended < 900; // the line has just stopped: a tap still on its way counts
 
-/* the answer from Claude: read from the clipboard, or from a box to paste it into where the browser won't allow that */
-const NOT = { song: 'That answer is about another song. Open that song to put it in.', question: 'That’s the question. Paste it into Claude, then copy Claude’s answer.', shape: 'That isn’t Claude’s answer. Copy the whole reply and try again.' };
-function take(text) {
-  const r = M.read(text, cur.P.uniq, cur.s.id); if (r.error) return r.error;
-  const old = notes(), n = r.notes, some = old && r.got < r.of; J.mine.notes[cur.s.id] = { at: new Date().toISOString(), about: n.about || (old && old.about) || '', who: n.who || (old && old.who) || '', lines: Object.assign({}, some ? old.lines : null, n.lines) };
-  if (!J.keep('notes')) toast('This browser won’t keep them. Turn off private browsing.'); cur.asked = false; shareSoon('notes'); didToday(); renderStep();
-  const left = cur.P.uniq.filter(u => !noteOf(u)).length; toast(left ? 'Got it. ' + left + (left === 1 ? ' line is' : ' lines are') + ' still missing: ask again for those.' : 'Every line has its meaning now.'); if (!left) J.burst(['📖', '✨', '🎉'], null, 14, 1.1); return '';
+/* An answer from ChatGPT, for one song or a batch: each part goes to the song it names, wherever on this page it was pasted.
+   → '' when something was put in, or why nothing was (a key of NOT) */
+const NOT = { question: 'That’s the prompt. Paste it into ChatGPT, then copy its answer.', shape: 'That isn’t ChatGPT’s answer. Copy the whole reply and try again.', lost: 'No song in Jhapat has the ID in that answer. Copy the whole reply and try again.', offline: 'Couldn’t reach Jhapat to match the lines. Paste it again in a moment.' };
+async function linesFor(id) { if (cur && cur.s.id === id) return cur.P.uniq; if (LY.has(id)) return LY.get(id).uniq; const s = await J.song(id); return s ? cut(s).uniq : null; }
+async function take(text) {
+  const r = M.read(text), from = cur, got = [], odd = []; if (r.error) return r.error; let off = false;
+  for (const o of r.songs) {
+    const c = M.which(o, CAT.songs) || (from && !o.song ? from.s : null), U = c && await linesFor(c.id); if (c && !U) { off = true; continue; }
+    const f = U && M.fit(o, U); if (!f) { odd.push('“' + (o.song || o.title || '?') + '”'); continue; }
+    const s = from && from.s.id === c.id ? from.s : { id: c.id }, old = J.notesOf(s) || {}, n = f.notes, lines = Object.assign({}, old.lines, n.lines), left = U.filter(u => !lines[u.key]).length;
+    J.mine.notes[c.id] = { at: new Date().toISOString(), about: n.about || old.about || '', who: n.who || old.who || '', left, lines }; delete S.sent[c.id]; J.push(s, 'notes'); got.push({ id: c.id, title: c.title, left });
+  }
+  if (!got.length) return off ? 'offline' : 'lost'; const kept = J.keep('notes'), own = from && got.length === 1 && got[0].id === from.s.id, all = got.filter(x => !x.left);
+  const tell = own ? (got[0].left ? 'Got it. ' + plural(got[0].left, 'line') + (got[0].left === 1 ? ' is' : ' are') + ' still missing: ask again for those.' : 'Every line has its meaning now.') :
+    [all.length ? '✓ ' + names(all.map(x => x.title)) + (all.length === 1 ? ' has its meanings.' : ' have their meanings.') : ''].concat(got.filter(x => x.left).map(x => x.title + ' still needs ' + plural(x.left, 'line') + '.'), odd.length ? ['No song here has the ID ' + names(odd) + '.'] : [], off ? ['Couldn’t reach Jhapat for the rest: paste it again in a moment.'] : []).filter(Boolean).join(' ');
+  if (from) didToday(); else save(); if (all.length) J.burst(['📖', '✨', '🎉'], null, 14, 1.1); toast(!kept ? 'This browser won’t keep them. Turn off private browsing.' : cur || own ? tell : plural(got.length, 'song') + ' linked.');
+  if (cur && cur === from) { cur.asked = false; renderStep(); } else if (!cur && tab === 'meanings') { said = tell; bat = -1; render(); } return '';
 }
-async function pasteAll() {
-  let t = ''; try { t = await navigator.clipboard.readText(); } catch (e) {} if (!cur) return; const no = t.trim() ? take(t) : 'none'; if (!no) return;
-  if (no !== 'none') toast(NOT[no]); const b = $('#pasteBox'); if (b && !$('#answer')) b.innerHTML = '<label class="sr" for="answer">Claude’s answer</label><textarea class="field" id="answer" rows="3" style="margin-top:10px" placeholder="Paste Claude’s answer here"></textarea>'; const a = $('#answer'); if (a) a.focus();
+async function pasteAll() { // from the clipboard, or from a box to paste it into where the browser won't allow that
+  let t = ''; try { t = await navigator.clipboard.readText(); } catch (e) {} const no = t.trim() ? await take(t) : 'none'; if (!no) return;
+  if (no !== 'none') toast(NOT[no]); const b = $('#pasteBox'); if (b && !$('#answer')) b.innerHTML = '<label class="sr" for="answer">ChatGPT’s answer</label><textarea class="field" id="answer" rows="3" style="margin-top:10px" placeholder="Paste ChatGPT’s answer here"></textarea>'; const a = $('#answer'); if (a) a.focus();
 }
 
 /* ---------- the story ---------- */
 function storyHTML() {
-  const s = cur.s, n = NOTES[s.id], N = notes(), U = cur.P.uniq, wrote = U.filter(u => cur.st.lines[u.key]), eng = U.filter(u => { const x = noteOf(u); return x && x.m; });
+  const s = cur.s, n = NOTES[s.id], N = notes(), U = cur.P.uniq, wrote = U.filter(u => cur.st.lines[u.key]), eng = U.filter(u => { const x = noteOf(u); return x && x.m; }), rest = STEPS.find(x => x[0] !== 'story' && !cur.st.steps[x[0]]);
   return '<label class="say" for="whole" style="display:block">In a few sentences: what is the whole song saying? Who’s singing to whom, and what do they want?</label><textarea class="field" id="whole" rows="4">' + esc(cur.st.say || '') + '</textarea>' +
-    (n || (N && N.about) ? '<details><summary>Compare: what it’s about</summary>' + (n ? '<p>' + (n.title ? '<b>“' + esc(n.title) + '”</b> ' : '') + esc(n.gist) + '</p>' : '') + (N && N.about ? '<p>' + (n ? '<b>Claude, from the words:</b> ' : '') + esc(N.about) + (N.who ? ' <span class="muted">' + esc(N.who) + '</span>' : '') + '</p>' : '') + '</details>' : '') +
+    (n || (N && N.about) ? '<details><summary>Compare: what it’s about</summary>' + (n ? '<p>' + (n.title ? '<b>“' + esc(n.title) + '”</b> ' : '') + esc(n.gist) + '</p>' : '') + (N && N.about ? '<p>' + (n ? '<b>From the words:</b> ' : '') + esc(N.about) + (N.who ? ' <span class="muted">' + esc(N.who) + '</span>' : '') + '</p>' : '') + '</details>' : '') +
     (eng.length ? '<details><summary>The whole song in English</summary>' + eng.map(u => '<p>' + esc(noteOf(u).m) + '</p>').join('') + '</details>' : askHTML()) +
     (wrote.length ? '<details><summary>My lines so far (' + wrote.length + ')</summary>' + wrote.map(u => '<p>' + esc(cur.st.lines[u.key]) + '</p>').join('') + '</details>' : '') +
     (n ? '<section class="card"><h2>The song</h2><p style="margin-top:6px">' + esc(n.song) + '</p><h2 style="margin-top:14px">' + esc(n.who || s.artist) + '</h2><p style="margin-top:6px">' + esc(n.artist) + '</p>' +
       (n.sources && n.sources.length ? '<p class="muted small" style="margin-top:10px">Sources: ' + n.sources.map(([t, u]) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + '</a>').join(' · ') + '</p>' : '') + '</section>'
       : '<section class="card"><h2>The song and the artist</h2><p class="muted" style="margin-top:6px">No notes on this one yet.</p></section>') +
-    '<p style="margin-top:12px">' + askLink('Tell me the story of the Nepali song “' + s.title + '” by ' + s.artist + ': who wrote and sang it, when it came out, what it’s about, the culture behind it, and who the artist is. Please look it up and give your sources.', 'Ask Claude who made it and why') + '</p><div class="foot"><button class="btn primary big wide" data-act="done" data-arg="story">Next: by heart</button></div>';
+    '<p style="margin-top:12px">' + askLink('Tell me the story of the Nepali song “' + s.title + '” by ' + s.artist + ': who wrote and sang it, when it came out, what it’s about, the culture behind it, and who the artist is. Please look it up and give your sources.', 'Ask ChatGPT who made it and why') + '</p><div class="foot"><button class="btn primary big wide" data-act="done" data-arg="story">' + (cur.st.done ? 'Back to today' : rest ? 'Next: ' + rest[2].toLowerCase() : 'I know this song') + '</button></div>';
 }
 
-/* ---------- by heart: tap through the words, or sing and they show themselves ---------- */
-function heartHTML() {
-  const lvl = lvlOf(cur.st);
-  return '<div class="lv">' + LEVELS.map((x, i) => '<button class="btn" data-act="lvl" data-arg="' + i + '" aria-pressed="' + (i === lvl) + '">' + x + '</button>').join('') + '</div><p class="say">' + ['Sing along with every word.', 'Some words are hidden. Say each one, then tap to check.', 'Say the word from its first letter, then tap to check.', 'Nothing to read. Sing it from memory, or tap to check a word.'][lvl] + '</p>' + togs() + lyricsHTML('heart') + '<div class="foot stick" id="hfoot"></div>';
+/* ---------- meanings: prompts for ChatGPT, a few songs at a time ----------
+   The songs on the list, cut into batches in list order; a batch's prompt holds only what's still missing. Answers can come back in any order, several
+   at once: every song carries its ID, so each answer finds its own. */
+const LY = new Map(); let lyState = '', away = new Set(), bat = -1, said = ''; // LY: songId → its lines; away: songs another device has put in the database; said: what the last answer brought
+async function getLyrics() {
+  const want = listSongs().map(s => s.id).filter(id => !LY.has(id)), show = () => { if (tab === 'meanings' && !cur) render(); }; if (!want.length || lyState) return; lyState = 'busy';
+  const L = await J.lyrics(want); lyState = L ? '' : 'off'; if (L) { want.forEach(id => LY.set(id, { s: byId(id), uniq: [], order: [] })); L.forEach(s => LY.set(s.id, Object.assign(cut(s), { s }))); }
+  show(); if (L) { away = await J.noted(); if (away.size) show(); }
 }
-function heartFoot() { // one row: the next word, hide them again, or done
-  const f = $('#hfoot'); if (!f || !cur) return; const lvl = lvlOf(cur.st), left = document.querySelectorAll('#lyr .w.gap').length, some = cur.peeks.size > 0, key = [lvl, left > 0, some].join();
-  if (f.dataset.k === key) return; f.dataset.k = key; const again = some ? '<button class="btn big" data-act="rehide" aria-label="Hide them again">↺</button>' : '', know = '<button class="btn big' + (left ? '' : ' primary') + '" data-act="sang" data-arg="1">I know it</button>';
-  f.innerHTML = !lvl ? '<button class="btn primary big wide" data-act="lvl" data-arg="1">Harder: some gaps</button>' : '<div class="hrow">' + again + (left ? '<button class="btn primary big" data-act="nextw">Next word</button>' + (lvl > 1 ? know : '') : lvl === 1 ? '<button class="btn primary big" data-act="lvl" data-arg="2">Harder: first letters</button>' : '<button class="btn big" data-act="sang" data-arg="0">Not yet</button>' + know) + '</div>';
-}
-function uncover(el) { // a hidden word shows, because it was tapped or has been sung
-  const id = el.closest('.ln').dataset.r, { j, o } = wordAt(el.dataset.arg); cur.peeks.add(id + ':' + j); el.classList.remove('gap', 'hint'); el.classList.add('shown'); el.innerHTML = wordIn(o, lvlOf(cur.st), el.classList.contains('col'), false); el.dataset.act = 'say'; el.removeAttribute('aria-label');
-}
-function peek(el) { uncover(el); const r = el.closest('.ln'); cur.last = r.dataset.r + ':' + wordAt(el.dataset.arg).j; if (!tube.playing()) { document.querySelectorAll('.ln.on').forEach(x => x.classList.toggle('on', x === r)); r.classList.add('on'); } heartFoot(); }
-function nextWord() { // the first hidden word after the last one tapped, or the first there is
-  const all = [...document.querySelectorAll('#lyr .w')], [r, j] = cur.last.split(':'), from = cur.last ? all.findIndex(x => x.closest('.ln').dataset.r === r && wordAt(x.dataset.arg).j === Number(j)) : -1, el = all.slice(from + 1).find(x => x.classList.contains('gap')) || all.find(x => x.classList.contains('gap')); if (!el) return;
-  const was = document.querySelector('.ln.on'); peek(el); const row = el.closest('.ln'); if (row !== was && row.scrollIntoView) row.scrollIntoView({ block: 'center', behavior: J.reduced() ? 'auto' : 'smooth' });
-}
-function hideRow(id) { // a line comes round again: its words hide until they're sung once more
-  let any = false; [...cur.peeks].forEach(k => { if (k.startsWith(id + ':')) { cur.peeks.delete(k); any = true; } }); const el = rowEl(id); if (any && el) { el.outerHTML = lineHTML(rowOf(id), 'heart'); heartFoot(); }
+const leftOf = id => { const x = LY.get(id), N = J.mine.notes[id]; return !N && away.has(id) ? [] : x.uniq.filter(u => !(N && N.lines && N.lines[u.key])).map(u => u.u); }; // a song's lines that have no meaning yet
+const batches = () => { const ids = listSongs().map(s => s.id), out = []; for (let i = 0; i < ids.length; i += S.batch) out.push(ids.slice(i, i + S.batch)); return out; };
+const stateOf = b => (b.every(id => !leftOf(id).length) ? 'ok' : b.some(id => S.sent[id] && leftOf(id).length) ? 'wait' : '');
+const promptFor = b => { const some = b.filter(id => leftOf(id).length); return M.prompt((some.length ? some : b).map(id => ({ song: LY.get(id).s, U: LY.get(id).uniq, order: LY.get(id).order, need: leftOf(id) })).filter(x => x.U.length)); };
+function meaningsHTML() {
+  const L = batches(), ids = L.flat(); if (!ids.length || ids.some(id => !LY.has(id))) return lyState === 'off' ? '<p class="empty">Couldn’t reach Jhapat’s database.</p><button class="btn wide" data-act="lyAgain">Try again</button>' : '<p class="empty">Getting the words of your songs…</p>';
+  const st = L.map(stateOf), full = ids.filter(id => !leftOf(id).length).length; if (!L[bat]) bat = Math.max(0, st.findIndex(x => x !== 'ok')); const b = L[bat], now = st[bat];
+  const row = id => { const n = leftOf(id).length, all = LY.get(id).uniq.length; return '<button class="brow' + (n ? '' : ' ok') + '" data-act="open" data-arg="' + esc(id) + '/lines"><span><b>' + esc(byId(id).title) + '</b></span><span>' + (n && n < all ? all - n + ' of ' + plural(all, 'line') : (n ? '' : '✓ ') + plural(all, 'line')) + '</span></button>'; };
+  return '<section class="card ask"><div class="head2"><h2>What each line says</h2><span class="muted small" style="white-space:nowrap">' + full + ' of ' + plural(ids.length, 'song') + '</span></div><div class="bar"><i style="width:' + Math.round(full / ids.length * 100) + '%"></i></div>' + (said ? '<p class="got">' + esc(said) + '</p>' : '') +
+    '<p class="kicker" style="margin:14px 0 2px">Batch ' + (bat + 1) + ' of ' + L.length + (now === 'ok' ? ' · done' : now ? ' · waiting for its answer' : '') + '</p>' + b.map(row).join('') +
+    '<div class="two"><a class="btn' + (now ? '' : ' primary') + '" href="' + GPT + '" target="_blank" rel="noopener" data-act="askBatch">1. Ask ChatGPT' + (now ? ' again' : '') + '</a><button class="btn' + (now === 'wait' ? ' primary' : '') + '" data-act="pasteAll">2. Paste answer</button></div><div id="pasteBox"></div>' +
+    '<p class="muted small" style="margin-top:10px">1 copies the prompt and opens ChatGPT: paste it there. Copy its whole answer, come back and press 2. Each song has its own ID, so every answer finds its song.</p></section>' +
+    '<section class="card"><div class="head2" style="align-items:center"><h2>Batches</h2><div class="row sizes" role="group" aria-label="Songs in each prompt">' + [1, 3, 5].map(n => '<button class="btn" data-act="size" data-arg="' + n + '" aria-pressed="' + (S.batch === n) + '">' + plural(n, 'song') + '</button>').join('') + '</div></div>' +
+    '<div class="strip wrap">' + L.map((x, i) => '<button data-act="batch" data-arg="' + i + '"' + (st[i] ? ' class="' + st[i] + '"' : '') + (i === bat ? ' aria-current="true"' : '') + ' aria-label="Batch ' + (i + 1) + (st[i] === 'ok' ? ', done' : st[i] ? ', waiting for its answer' : '') + '">' + (i + 1) + '</button>').join('') + '</div></section>';
 }
 
 /* ---------- a word's sheet ---------- */
@@ -550,11 +595,11 @@ function sheet(k, arg) { // arg: where the word is in this song (line:word); non
   const opt = x => { const v = dev ? x.w : x.roman, inside = '<b>' + esc(v) + '</b> ' + (dev ? esc(x.roman) + ' · ' : '') + esc(x.who); return fixing ? '<button data-act="fix" data-arg="' + esc(v) + '"' + (x.on ? ' class="on"' : '') + '>' + inside + '</button>' : '<span' + (x.on ? ' class="on"' : '') + '>' + inside + '</span>'; };
   $('#sheet').innerHTML = '<button class="x" data-act="hide" aria-label="Close">✕</button><div class="head"><span class="em">' + ((r && r.emoji) || '💬') + '</span><div><div class="nw">' + esc(w) + '</div><div class="muted">' + esc(o ? sayIt(o) : f.roman) + '</div></div></div>' +
     (main ? '<p class="mean">' + esc(main) + '</p>' + (ctx && mean && ctx.toLowerCase() !== mean.toLowerCase() ? '<p class="muted small">On its own: ' + esc(mean) + '</p>' : '') : mineBox(k, w)) + ends +
-    (fixing ? '<p class="lab">What do you hear there?</p>' + (hint ? '<div class="fam"><button data-act="fix" data-arg="' + esc(hint) + '"><b>' + esc(hint) + '</b> what Claude expected</button></div>' : '') : '') + (fam.length > 1 ? '<div class="fam">' + fam.map(opt).join('') + '</div>' : '') +
+    (fixing ? '<p class="lab">What do you hear there?</p>' + (hint ? '<div class="fam"><button data-act="fix" data-arg="' + esc(hint) + '"><b>' + esc(hint) + '</b> suggested</button></div>' : '') : '') + (fam.length > 1 ? '<div class="fam">' + fam.map(opt).join('') + '</div>' : '') +
     (fixing ? '<div class="row" style="margin-top:10px;flex-wrap:nowrap"><label class="sr" for="other">Another word</label><input class="field" id="other" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Or type it, like ramri"><button class="btn" data-act="fixType" style="white-space:nowrap">Use it</button></div><p class="muted small" id="otherSay" style="min-height:1.45em;margin-top:4px"></p>' : '') +
     '<div class="row" style="margin-top:12px"><button class="btn' + (f.learn ? ' primary' : '') + '" data-act="mark" data-arg="0">' + (f.learn ? '✓ Learning' : 'Learn it') + '</button><button class="btn' + (f.known ? ' primary' : '') + '" data-act="mark" data-arg="1">' + (f.known ? '✓ Known' : 'Know it') + '</button>' + (i > -1 && vid() ? '<button class="btn" data-act="hear" data-arg="' + i + '">🔊 Hear</button>' : '') +
     (o && o.was ? '<button class="btn ghost" data-act="fix" data-arg="">Put back ' + esc(W.bare(o.was)) + '</button>' : '') + (o && !fixing ? '<button class="btn ghost" data-act="fixOn">Sung differently?</button>' : '') + '</div>';
-  $('#sheet').hidden = false;
+  $('#sheet').setAttribute('aria-label', 'Word'); $('#sheet').hidden = false;
 }
 function hideSheet() { $('#sheet').hidden = true; sheetK = null; sheetArg = ''; fixing = false; }
 const typed = v => { const t = W.bare(v.trim()), o = wordAt(sheetArg).o; return !t || /\s/.test(t) ? '' : W.isDev(o.w) && !W.isDev(t) ? B.spell(t) : t; }; // one word, in the letters the line is in
@@ -564,40 +609,40 @@ function fixWord(o, w) { // what's really sung there: this word changes in the l
   const put = (key, j) => { const f = Object.assign({}, done[key], F[key]); if (w) f[j] = w; else delete f[j]; F[key] = f; };
   if (!cur.P.lines.length) put(cur.P.uniq[o.to[0]].key, o.to[1]);
   cur.P.lines.forEach(l => l.words.forEach((p, j) => { if (p === o || (o.to && p.to && p.to[0] === o.to[0] && p.to[1] === o.to[1])) { put(l.key, j); n++; } }));
-  if (!J.keep('fixes')) toast('This browser won’t keep that. Turn off private browsing.'); shareSoon('times'); hideSheet(); const y = window.scrollY; cur.s.P = null; cur.P = prep(cur.s); if (i > -1 && !((cur.P.uniq[cur.line] || {}).idx || []).includes(i)) onLine(cur.P.lines[i].u); renderStep(); window.scrollTo(0, y);
+  if (!J.keep('fixes')) toast('This browser won’t keep that. Turn off private browsing.'); J.push(cur.s, 'times'); hideSheet(); const y = window.scrollY; cur.s.P = null; cur.P = prep(cur.s); if (i > -1 && !((cur.P.uniq[cur.line] || {}).idx || []).includes(i)) onLine(cur.P.lines[i].u); renderStep(); window.scrollTo(0, y);
   toast((w ? 'Changed to ' + w : 'Put back') + (n > 1 ? ', all ' + n + ' times it’s sung.' : '.'));
 }
 
 /* ---------- playing ---------- */
 const lineAt = t => { const L = cur.P.lines; let a = -1; for (let i = 0; i < L.length && L[i].t <= t + 0.08; i++) a = i; return a; };
 function setLoop(i) { if (!cur) return; cur.loop = i; $('#loopBtn').setAttribute('aria-pressed', String(i !== false)); }
-const leadIn = () => (tapping() ? 0.8 : 0.4);                                                                 // a line to tap along with gets a longer run-up
-function hear(i) { const l = cur && cur.P.lines[i]; if (!l || !vid()) return; cur.pass = null; cur.at = null; tube.seek(l.t + off() - leadIn()); tube.play(); cur.hold = Date.now() + 700; if (cur.step === 'lines') { setLoop(i); tapUI(); makeRoom(true); } else cur.stopAt = { i, t: endOf(l) }; }
-const endOf = l => { const w = l.words[l.words.length - 1], e = w ? w.e : l.end; return tapping() ? Math.min(l.end + 0.3, e + 2.5) : Math.min(l.end, e + 0.5); }; // not timed yet: the end is a guess, so play on a little
-function playPause() { // in Lines: the line on screen, from its start when the song is somewhere else
-  if (!vid()) { toast('This song has no video in Jhapat.'); return; } cur.stopAt = null; const l = cur.step === 'lines' ? lineNow() : null, t = lyricNow(); if (l && !tube.playing() && (t < l.t - 2 || t > l.end + 0.5)) hear(l.i); else tube.toggle();
+const leadIn = () => (tapping() ? 0.8 : 0.4) * tube.rate();                                                   // a line to tap along with gets a longer run-up
+function hear(i) { // plays a line once, from its start
+  const l = cur && cur.P.lines[i]; if (!l || !vid()) return; cur.pass = null; cur.at = null; setLoop(false); cur.stopAt = { i, on: false }; cur.hold = Date.now() + 700; tube.seek(l.t + off() - leadIn()); tube.play();
+  if (cur.step === 'lines') { cur.heard = true; tapUI(); makeRoom(true); }
 }
-function jump(d) { if (!cur || !cur.P.lines.length) return; if (cur.step === 'lines') { moveLine(d); return; } const L = cur.P.lines; let i = lineAt(lyricNow() + (d < 0 ? -1.2 : 0)) + (d > 0 ? 1 : 0); while (L[i] && !L[i].x) i += d; if (L[i]) { cur.stopAt = null; tube.seek(L[i].t + off() - 0.3); } }
-function moveLine(d) { const n = cur.line + d; if (n < 0 || n >= cur.P.uniq.length) return; const was = tube.playing(); onLine(n); renderStep(); makeRoom(true); const i = cur.occ; if (was && i > -1) hear(i); else if (cur.loop !== false) setLoop(i > -1 ? i : false); }
+function hearLoop(i) { hear(i); cur.stopAt = null; setLoop(i); }
+const endOf = l => { const w = l.words[l.words.length - 1], e = w ? w.e : l.end; return tapping() ? Math.min(l.end + 0.9, e + 2.5) : Math.min(l.end, e + 0.5); }; // not timed yet: the end is a guess, so play on a little
+function playPause() { // in Lines: the line on screen, from its start
+  if (!vid()) { toast('This song has no video in Jhapat.'); return; } if (cur.step === 'lines' && lineNow() && !tube.playing()) { hear(cur.occ); return; } cur.stopAt = null; tube.toggle();
+}
+function jump(d) { if (!cur || !cur.P.lines.length) return; if (cur.step === 'lines') { goLine(cur.line + d); return; } const L = cur.P.lines; let i = cur.loop !== false ? cur.loop + d : lineAt(lyricNow() + (d < 0 ? -1.2 : 0)) + (d > 0 ? 1 : 0); while (L[i] && !L[i].x) i += d; if (!L[i]) return; if (cur.loop !== false) { hearLoop(i); return; } cur.stopAt = null; tube.seek(L[i].t + off() - 0.3); }
+function goLine(n) { if (n < 0 || n >= cur.P.uniq.length) return; hideSheet(); if ([1, 3].includes(tube.state())) tube.pause(); onLine(n); renderStep(); makeRoom(true); } // another line waits for Hear it
 let userScroll = 0; window.addEventListener('wheel', () => { userScroll = Date.now(); }, { passive: true }); window.addEventListener('touchmove', () => { userScroll = Date.now(); }, { passive: true });
 /* where a word being sung is on screen: [row, word], or -1 for a word that isn't part of the line being studied (a हे in front) */
 function place(l, j) { if (every()) return [l.i, j]; for (let k = j; k >= 0; k--) { const to = l.words[k].to; if (to) return k === j ? to : [to[0], -1]; } return [l.u, -1]; }
 function tick() {
   if (cur && tube && cur.P.lines.length) {
     const playing = tube.playing(), t = lyricNow(), L = cur.P.lines, now = Date.now();
-    if (playing && now > (cur.hold || 0)) {
-      if (cur.loop !== false && L[cur.loop]) { const l = L[cur.loop]; if (t > endOf(l) || t < l.t - 1.5) { tube.seek(l.t + off() - leadIn()); cur.hold = now + 700; restart(); } }
-      else if (cur.stopAt && t > cur.stopAt.t) { cur.stopAt = null; tube.pause(); }
-    }
+    if (playing && now > (cur.hold || 0)) { const loop = cur.loop !== false && L[cur.loop], one = cur.stopAt && L[cur.stopAt.i];
+      if (loop) { if (t > endOf(loop) || t < loop.t - 1.5) { tube.seek(loop.t + off() - leadIn()); cur.hold = now + 700; cur.at = null; } }
+      else if (one) { if (t <= endOf(one)) cur.stopAt.on = true; else if (cur.stopAt.on || now > cur.hold + 1500) { cur.stopAt = null; cur.ended = now; tube.pause(); } } } // on: the video has got to the line, so being past its end means it's over
     const i = t < (L[0] ? L[0].t - 0.1 : 0) ? -1 : lineAt(t), l = i > -1 && L[i].x ? L[i] : null; let sung = -1, last = -1; if (l) l.words.forEach((o, j) => { if (t >= o.s) { last = j; if (t < o.e) sung = j; } });
     if (cur.step === 'lines') { const to = l && playing && sung > -1 && !tapping() ? l.words[sung].to : null, q = to && to[0] === cur.line ? to[1] : -1; document.querySelectorAll('#gloss .gl').forEach((el, j) => el.classList.toggle('now', j === q)); }
-    else if (cur.step === 'listen' || cur.step === 'heart') {
-      const heart = cur.step === 'heart', r = l ? place(l, last)[0] : -1, here = i + '>' + r;
-      if (here !== cur.at) { const a = document.querySelector('.ln.on');
-        if (a) { a.classList.remove('on'); a.querySelectorAll('.now').forEach(x => x.classList.remove('now')); if (heart && playing && cur.at !== null) { a.querySelectorAll('.gap').forEach(uncover); heartFoot(); } }
-        cur.at = here; if (heart && playing) hideRow(r); const b = rowEl(r); if (b) { b.classList.add('on'); if (playing && now - userScroll > 4000 && b.scrollIntoView) b.scrollIntoView({ block: 'center', behavior: J.reduced() ? 'auto' : 'smooth' }); } }
-      const b = l && rowEl(r); if (b) { const ws = b.querySelectorAll('.w'), at = sung > -1 ? place(l, sung) : null; if (heart && playing) { let any = false; l.words.forEach((o, j) => { if (t <= o.e) return; const p = place(l, j), el = p[0] === r && ws[p[1]]; if (el && el.classList.contains('gap')) { uncover(el); any = true; } }); if (any) heartFoot(); }
-        ws.forEach((el, j) => el.classList.toggle('now', !!(playing && at && at[0] === r && at[1] === j && !el.classList.contains('gap')))); }
+    else if (cur.step === 'listen') {
+      const r = l ? place(l, last)[0] : -1, at = i + '>' + r, b = rowEl(r);
+      if (at !== cur.at) { const a = document.querySelector('.ln.on'); if (a) { a.classList.remove('on'); a.querySelectorAll('.now').forEach(x => x.classList.remove('now')); } cur.at = at; if (b) { b.classList.add('on'); if (playing && now - userScroll > 4000 && b.scrollIntoView) b.scrollIntoView({ block: 'center', behavior: J.reduced() ? 'auto' : 'smooth' }); } }
+      if (l && b) { const w = sung > -1 ? place(l, sung) : null; b.querySelectorAll('.w').forEach((el, j) => el.classList.toggle('now', !!(playing && w && w[0] === r && w[1] === j))); }
     }
   }
   requestAnimationFrame(tick);
@@ -605,17 +650,15 @@ function tick() {
 
 /* ---------- words the bank is missing ---------- */
 async function scan() {
-  toast('Reading the songs on your list…'); const ids = listSongs().map(s => s.id), rows = []; 
-  for (let i = 0; i < ids.length; i += 40) { const r = await J.getJson(J.REST + 'songs?id=in.(' + ids.slice(i, i + 40).join(',') + ')&select=id,title,lines', { apikey: J.KEY }, 20000); if (r) rows.push(...r); }
-  if (!rows.length) { toast('Couldn’t reach Jhapat’s database.'); return; }
+  toast('Reading the songs on your list…'); const rows = await J.lyrics(listSongs().map(s => s.id)); if (!rows || !rows.length) { toast('Couldn’t reach Jhapat’s database.'); return; }
   const n = new Map(); let all = 0, got = 0;
-  rows.forEach(r => (r.lines || []).forEach(l => { const abc = W.abc(l.x); W.tokens(l.x).forEach(w => { const b = W.bare(w); if (!/\p{L}/u.test(b)) return; if (B.look(b, abc)) { all++; got++; return; } if (!W.isDev(b) && (abc || W.isEng(b))) return; all++; const k = W.norm(b), o = n.get(k) || { w: b, n: 0, songs: new Set() }; o.n++; o.songs.add(r.title); n.set(k, o); }); }));
+  rows.forEach(r => r.lines.forEach(l => { const abc = W.abc(l.x); W.tokens(l.x).forEach(w => { const b = W.bare(w); if (!/\p{L}/u.test(b)) return; if (B.look(b, abc)) { all++; got++; return; } if (!W.isDev(b) && (abc || W.isEng(b))) return; all++; const k = W.norm(b), o = n.get(k) || { w: b, n: 0, songs: new Set() }; o.n++; o.songs.add(r.title); n.set(k, o); }); }));
   missing = { cover: all ? Math.floor(got / all * 1000) / 10 : 0, list: [...n.values()].sort((a, b) => b.n - a.n) }; render();
 }
 const missingText = () => 'Words sung in the songs on my list that Jhapat’s word bank (lib/words.txt) doesn’t have yet, most sung first, with how often and in which song. Add each one to lib/words.txt (its dictionary form, roman spelling, English meaning and an emoji where one fits), then run npm test.\n\n' + missing.list.map(o => o.w + ' · ' + o.n + ' · ' + [...o.songs].slice(0, 2).join(', ')).join('\n') +
   (Object.keys(S.words).some(mineOf) ? '\n\nMeanings I wrote in myself:\n' + Object.keys(S.words).filter(mineOf).map(k => k + ' = ' + mineOf(k)).join('\n') : '');
 function copyNow(t) { const x = document.createElement('textarea'), was = document.activeElement; x.value = t; x.setAttribute('readonly', ''); x.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(x); let ok = false; try { x.select(); x.setSelectionRange(0, t.length); ok = document.execCommand('copy'); } catch (e) {} x.remove(); if (was && was.focus) was.focus({ preventScroll: true }); return ok; }
-async function copy(t, ok) { if (copyNow(t)) { toast(ok); return; } try { await navigator.clipboard.writeText(t); toast(ok); } catch (e) { toast('Copying is blocked in this browser.'); } } // straight away, so opening Claude right after doesn't get in its way
+async function copy(t, ok) { if (copyNow(t)) { toast(ok); return; } try { await navigator.clipboard.writeText(t); toast(ok); } catch (e) { toast('Copying is blocked in this browser.'); } } // straight away, so opening ChatGPT right after doesn't get in its way
 
 /* ---------- taps ---------- */
 document.addEventListener('click', e => {
@@ -637,48 +680,50 @@ document.addEventListener('click', e => {
     case 'quizEnd': quiz = null; render(); break;
     case 'scan': scan(); break;
     case 'copyMissing': copy(missingText(), 'Copied. Paste it to Claude Code in the Jhapat folder.'); break;
-    case 'ask': copy(arg, 'The question is copied too. If Claude opens empty, paste it in.'); break;
+    case 'ask': copy(arg, 'The question is copied too. If ChatGPT opens empty, paste it in.'); break;
     case 'copyAll': copy(JSON.stringify(Object.assign({}, S, { hand: J.mine })), 'Copied. Paste it into this page on the other device.'); break;
     case 'putAll': putAll($('#paste').value); break;
     case 'step': setStep(arg); break;
     case 'done': finish(arg); break;
     case 'play': playPause(); break;
-    case 'hearLine': if ([1, 3].includes(tube.state())) tube.pause(); else hear(cur.occ); break;
+    case 'hearLine': hear(cur.occ); break;
+    case 'all': allLines(); break;
+    case 'goto': goLine(Number(arg)); break;
+    case 'still': still(arg === '1'); break;
     case 'prev': jump(-1); break;
     case 'next': jump(1); break;
-    case 'slow': { const r = tube.rate() === 1 ? 0.75 : 1; tube.rate(r); document.querySelectorAll('[data-act="slow"]').forEach(x => x.setAttribute('aria-pressed', String(r !== 1))); break; }
-    case 'loop': if (cur.loop !== false) setLoop(false); else { const i = cur.step === 'lines' ? cur.occ : lineAt(lyricNow()); if (cur.P.lines[i] && cur.P.lines[i].x) hearLoop(i); } break;
-    case 'tog': S[arg] = !S[arg]; if (arg === 'rep') { cur.peeks = new Set(); cur.last = ''; } save(); renderStep(); break;
+    case 'loop': if (cur.loop !== false) setLoop(false); else { const i = lineAt(lyricNow()); if (cur.P.lines[i] && cur.P.lines[i].x) hearLoop(i); } break;
+    case 'tog': S[arg] = !S[arg]; save(); renderStep(); break;
     case 'askOpen': cur.askOpen = !cur.askOpen; renderStep(); break;
-    case 'askAll': cur.asked = true; copy(question(), 'Copied. Paste it into Claude, then copy its answer and come back.'); b.classList.remove('primary'); b.parentNode.lastChild.classList.add('primary'); break; // the link opens Claude itself
+    case 'askAll': cur.asked = true; copy(question(), 'Copied. Paste it into ChatGPT, then copy its answer and come back.'); b.classList.remove('primary'); b.parentNode.lastChild.classList.add('primary'); break; // the link opens ChatGPT itself
+    case 'askBatch': { const b = batches()[bat]; copy(promptFor(b), 'Copied. Paste it into ChatGPT, then copy its whole answer and come back.'); b.forEach(id => { if (leftOf(id).length) S.sent[id] = 1; }); said = ''; save(); setTimeout(() => { if (!cur && tab === 'meanings') render(); }, 60); break; }
+    case 'batch': bat = Number(arg); said = ''; render(); break;
+    case 'size': S.batch = Number(arg); bat = -1; said = ''; save(); render(); break;
+    case 'lyAgain': lyState = ''; render(); break;
     case 'pasteAll': pasteAll(); break;
-    case 'occ': cur.occ = Number(arg); cur.pass = null; cur.redo = cur.missed = false; renderStep(); hear(cur.occ); break;
+    case 'occ': cur.occ = Number(arg); cur.pass = null; cur.redo = false; renderStep(); hear(cur.occ); break;
     case 'retap': cur.redo = true; cur.pass = null; renderStep(); hear(cur.occ); break;
     case 'fixOn': fixing = true; sheet(sheetK, sheetArg); break;
     case 'fix': fixWord(wordAt(sheetArg).o, arg); break;
     case 'fixType': { const v = typed($('#other').value); if (v) fixWord(wordAt(sheetArg).o, v); else toast('Type the one word you hear.'); break; }
-    case 'nextw': nextWord(); break;
-    case 'rehide': cur.peeks = new Set(); cur.last = ''; renderStep(); window.scrollTo(0, 0); break;
     case 'deckOff': cur.deck = -1; renderStep(); break;
     case 'deckOn': cur.deck = 0; renderStep(); break;
     case 'judge': { const x = toJudge(cur.P)[0], f = x && faceIn(x); if (x) judge(x.k, arg === '1', f.w, f.ctx); didToday(); if (!toJudge(cur.P).length) cur.deck = -1; renderStep(); makeRoom(); break; }
     case 'mark': { const k = sheetK, o = sheetArg && cur ? wordAt(sheetArg).o : null; judge(k, arg === '1', o ? W.bare(o.w) : '', ctxOf(o)); toast(arg === '1' ? 'Marked known.' : 'It’ll be in tomorrow’s quiz.'); hideSheet();
-      if (!cur) render(); else if (cur.step === 'words') renderStep(); else document.querySelectorAll('.ln .w:not(.gap)').forEach(el => { const x = wordAt(el.dataset.arg).o; el.classList.toggle('learn', !!(S.words[x.k] && S.words[x.k].due)); }); break; }
+      if (!cur) render(); else if (cur.step === 'words') renderStep(); else document.querySelectorAll('.ln .w').forEach(el => { const x = wordAt(el.dataset.arg).o; el.classList.toggle('learn', !!(S.words[x.k] && S.words[x.k].due)); }); break; }
     case 'word': sheet(arg, ''); break;
     case 'say': { if (cur.ate && Date.now() - cur.ate < 700) break; const o = wordAt(arg).o, k = o.k || W.norm(W.bare(o.w)); if (o.eng || !k) { toast('That one’s English.'); break; } sheet(k, arg); break; } // ate: that touch was a tap in time with the song
-    case 'peek': peek(b); break;
     case 'hear': b.blur(); hear(Number(arg)); break;
-    case 'ln': moveLine(Number(arg)); break;
-    case 'lvl': cur.st.lvl = Number(arg); cur.peeks = new Set(); cur.last = ''; cur.stopAt = null; save(); renderStep(); if (cur.P.lines[0]) tube.seek(cur.P.lines[0].t + off() - 4); window.scrollTo(0, 0); break;
-    case 'sang': if (arg === '1') { if (cur.st.done) { cur.st.n = (cur.st.n || 0) + 1; cur.st.due = plus(today(), AGAIN[Math.min(cur.st.n, AGAIN.length - 1)]); didToday(); J.burst(['🎉', '🎶', '✨'], b, 16, 1.2); toast('Still by heart. Next check on ' + nice(cur.st.due) + '.'); location.hash = '#today'; } else finish('heart'); }
-      else { cur.st.lvl = Math.max(1, lvlOf(cur.st) - 1); if (cur.st.done) { cur.st.due = plus(today(), 1); } cur.peeks = new Set(); cur.last = ''; didToday(); renderStep(); window.scrollTo(0, 0); toast('Back to ' + LEVELS[cur.st.lvl].toLowerCase() + '. You’ll get it.'); } break;
+    case 'ln': goLine(cur.line + Number(arg)); break;
     case 'hide': hideSheet(); break;
   }
 });
 /* tapping along: on touch, not on release, so the time is right */
-document.addEventListener('pointerdown', e => { if (!tapping() || !tube.playing() || e.button > 0 || !e.target.closest('#gloss')) return; const g = e.target.closest('.gl'); cur.ate = Date.now(); tapWord(g ? Number(g.dataset.j) : -1); });
-function hearLoop(i) { hear(i); cur.stopAt = null; setLoop(i); }
-function putAll(t) { let o = null; try { o = JSON.parse(t); } catch (e) {} if (!o || !o.songs || !o.words || !o.days) { toast('That isn’t copied progress from this page.'); return; }
+document.addEventListener('pointerdown', e => { if (!tapping() || !(tube.playing() || late()) || e.button > 0 || !e.target.closest('#gloss')) return; const g = e.target.closest('.gl'); cur.ate = Date.now(); tapWord(g ? Number(g.dataset.j) : -1); });
+document.addEventListener('change', e => { const el = e.target; if (!el.matches('[data-speed]')) return; tube.rate(Number(el.value)); document.querySelectorAll('.speed').forEach(x => { x.firstChild.value = el.value; x.classList.toggle('on', tube.rate() !== 1); }); el.blur(); }); // blur: space goes back to tapping words
+/* an answer pasted anywhere on the page, not only in its box */
+document.addEventListener('paste', e => { if (/INPUT|TEXTAREA/.test(e.target.tagName) || !(cur || tab === 'meanings') || !e.clipboardData) return; const t = e.clipboardData.getData('text'); if (!t.trim()) return; e.preventDefault(); take(t).then(no => { if (no) toast(NOT[no]); }); });
+function putAll(t) { let o = null; try { o = JSON.parse(t); } catch (e) {} if (!o || !o.songs || !o.words || !o.days) { toast('That isn’t copied progress from this page.'); return; } settle(o.songs);
   for (const id in o.songs) { const a = S.songs[id], b = o.songs[id]; if (!a || Object.keys(b.steps || {}).length >= Object.keys(a.steps || {}).length) S.songs[id] = Object.assign({}, a, b, { lines: Object.assign({}, a && a.lines, b.lines) }); } // the further-along copy of each song wins; lines from both are kept
   for (const k in o.words) if (!S.words[k] || (o.words[k].b || 0) >= (S.words[k].b || 0)) S.words[k] = o.words[k];
   const H = o.hand || {}; for (const k of ['taps', 'fixes']) for (const id in H[k] || {}) J.mine[k][id] = Object.assign({}, H[k][id], J.mine[k][id]); // timing, words put right and meanings: what's here already stays, the newer answer wins
@@ -689,15 +734,16 @@ document.addEventListener('input', e => { const el = e.target, v = el.value;
   if (el.id === 'q') { q = v; shown = 40; $('#songlist').innerHTML = songList(J.find(scope === 'list' ? listSongs() : CAT.songs, q)); }
   else if (el.id === 'wq') { wq = v; const ks = Object.keys(S.words).filter(k => S.words[k].k || S.words[k].due).map(face).filter(f => [f.w, f.roman, f.mean].some(x => x.toLowerCase().includes(wq.toLowerCase()))); $('#wordlist').innerHTML = wordRows(ks) || '<p class="empty">No word like that yet.</p>'; }
   else if (el.id === 'mean' && cur) { cur.st.lines[el.dataset.key] = v; later(); } else if (el.id === 'whole' && cur) { cur.st.say = v; later(); }
-  else if (el.id === 'answer' && cur) { if (v.trim().length > 30 && (e.inputType === 'insertFromPaste' || /\}\s*(```)?\s*$/.test(v))) { const no = take(v); if (no) toast(NOT[no]); } }
+  else if (el.id === 'answer') { if (v.trim().length > 30 && (e.inputType === 'insertFromPaste' || /\}\s*(```)?\s*$/.test(v))) take(v).then(no => { if (no) toast(NOT[no]); }); }
   else if (el.id === 'other') { const t = typed(v), r = t && B.look(t); $('#otherSay').textContent = t ? t + ' · ' + (r ? r.roman + ' · ' + r.mean : W.roman(t)) : ''; }
   else if (el.id === 'mine') { const k = el.dataset.k; S.words[k] = Object.assign(S.words[k] || {}, { mine: v.trim() }); if (!v.trim()) delete S.words[k].mine; later(); } });
 const later = () => { clearTimeout(typeT); typeT = setTimeout(save, 350); };
 window.addEventListener('pagehide', save); document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
 document.addEventListener('keydown', e => {
-  if (/INPUT|TEXTAREA/.test(e.target.tagName)) { if (e.key === 'Enter' && e.target.id === 'other') $('[data-act="fixType"]').click(); return; } if (e.key === 'Escape') hideSheet(); if (!cur || !$('#sheet').hidden) return;
-  if (e.key === ' ' && tapping() && tube.playing()) { e.preventDefault(); if (!e.repeat) tapWord(-1); }                          // space taps the next word in, or shows the next hidden one, or plays
-  else if (e.key === ' ' && e.target.tagName !== 'BUTTON' && e.target.tagName !== 'SUMMARY') { e.preventDefault(); if (cur.step === 'heart' && !tube.playing() && document.querySelector('#lyr .w.gap')) nextWord(); else playPause(); }
+  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) { if (e.key === 'Enter' && e.target.id === 'other') $('[data-act="fixType"]').click(); return; } if (e.key === 'Escape') hideSheet(); if (!cur || !$('#sheet').hidden || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === ' ' && tapping() && (tube.playing() || late())) { e.preventDefault(); if (!e.repeat) tapWord(-1); }              // space taps the next word in, or plays
+  else if (e.key === ' ' && !/^(BUTTON|SUMMARY)$/.test(e.target.tagName)) { e.preventDefault(); playPause(); }
+  else if (/^r$/i.test(e.key) && cur.step === 'lines' && lineNow()) hear(cur.occ);
   else if (e.key === 'ArrowLeft') jump(-1); else if (e.key === 'ArrowRight') jump(1);
 });
 
@@ -705,7 +751,7 @@ document.addEventListener('keydown', e => {
 function go() {
   const h = decodeURIComponent(location.hash.slice(1)), m = h.match(/^song=([a-z0-9-]+)(?:\/(\w+))?$/); hideSheet();
   if (m) { route = { view: 'song', id: m[1], step: m[2] }; openSong(m[1], m[2]); return; }
-  route = { view: h || 'today' }; closeSong(); tab = ['today', 'songs', 'words'].includes(h) ? h : 'today'; render(); window.scrollTo(0, 0);
+  route = { view: h || 'today' }; closeSong(); tab = ['today', 'songs', 'words', 'meanings'].includes(h) ? h : 'today'; said = ''; bat = -1; render(); window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', go);
 (async () => {
@@ -714,6 +760,7 @@ window.addEventListener('hashchange', go);
   const [t, c] = await Promise.all([text, J.catalog(x => { CAT = x; if (!cur) render(); })]);
   if (!t || !c) { $('#view').innerHTML = '<p class="empty">Couldn’t load ' + (t ? 'the song list' : 'the word bank') + '. Check your connection.</p><button class="btn wide" onclick="location.reload()">Try again</button>'; return; }
   B = W.bank(t); CAT = c; go(); requestAnimationFrame(tick);
+  setTimeout(async () => { const n = await J.catchUp(); if (n) toast('Your timing and meanings for ' + plural(n, 'song') + ' are saved to Jhapat now.'); }, window.__soon || 2500); // what was put in while the database couldn't be reached
   const v = await J.newer(VERSION); if (v) { const u = $('#update'); u.dataset.v = v; u.textContent = 'New version · Reload'; u.hidden = false; }
 })();
 })();

@@ -1047,7 +1047,7 @@ grant execute on function public.tally(jsonb) to anon, authenticated;
 --          a chorus tapped once times every repeat, and timings survive a song's lines being timed again; "key@2" is a line's third time on its own.
 --   fixes  { line key: { word number: the word that's really sung there } }, from "Sung differently?" on the study page.
 --   Anyone reads, editors write. The pages work without this table: they estimate word times from each line. It doesn't move the catalog stamp.
--- song_notes, one row a song: what each line means and what the song is about, read back from an editor's own Claude on the study page.
+-- song_notes, one row a song: what each line means and what the song is about, read back from ChatGPT's answer on the study page.
 --   Only editors read or write it.
 create table if not exists public.word_times (
   song_id    text primary key references public.songs (id) on update cascade on delete cascade,

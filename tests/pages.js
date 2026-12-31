@@ -15,11 +15,11 @@ const makeDb = () => ({
 function open(page, opts) {
   opts = opts || {}; const db = opts.db || makeDb();
   const html = rd(page + '/index.html').replace(/<script src="\.\.\/(lib\/[\w.]+)\?v=\d+"><\/script>/g, (m, f) => '<script>' + rd(f).replace(/<\/script/g, '<\\/script') + '</script>');
-  const cat = { stamp: 'abcdef123456', items: [], songs: db.songs.map(s => ({ id: s.id, title: s.title, artist: s.artist, tags: [], videos: s.videos.map(v => ({ yt: v.yt, offset: v.offset_s, synced: true })) })), playlists: [{ id: 'dohori', name: 'Nepali Dohori', songs: ['one', 'two'] }, { id: 'party-mix', name: 'Nepali Party Mix', songs: ['two'] }] };
+  const cat = { stamp: 'abcdef123456', items: [], songs: db.songs.map(s => ({ id: s.id, title: s.title, artist: s.artist, tags: [], videos: s.videos.map(v => ({ yt: v.yt, offset: v.offset_s, synced: true })) })), playlists: [{ id: 'dohori', name: 'Nepali Dohori', songs: opts.list || ['one', 'two'] }, { id: 'party-mix', name: 'Nepali Party Mix', songs: ['two'] }] };
   const yt = { t: 0, st: -1, vid: null, seeks: [], loads: [], rate: 1, dur: 60, set(st) { yt.st = st; if (yt.on) yt.on.onStateChange({ data: st }); }, play() { yt.set(1); } };
   const dom = new JSDOM(html, { runScripts: 'dangerously', url: 'https://jhapat.live/' + page + '/' + (opts.hash || ''), pretendToBeVisual: true,
     beforeParse(win) {
-      if (opts.now) win.__now = opts.now; if (opts.sb) win.__fakeSb = opts.sb; if (opts.store) for (const k in opts.store) win.localStorage.setItem(k, opts.store[k]);
+      if (opts.now) win.__now = opts.now; if (opts.sb) win.__fakeSb = opts.sb; if (opts.soon) win.__soon = opts.soon; if (opts.store) for (const k in opts.store) win.localStorage.setItem(k, opts.store[k]);
       if (opts.ua) Object.defineProperty(win.navigator, 'userAgent', { value: opts.ua, configurable: true });
       win.scrollTo = () => {}; win.HTMLElement.prototype.scrollIntoView = function () { yt.scrolled = this; }; win.matchMedia = () => ({ matches: !!opts.still });
       win.navigator.clipboard = { writeText: async t => { db.copied = t; }, readText: async () => { if (db.clip == null) throw new Error('not allowed'); return db.clip; } };
@@ -46,6 +46,6 @@ function open(page, opts) {
 }
 /* The database for someone signed in at the studio: tables = { word_times: { songId: row }, song_notes: {…} }; error answers every call with that error. */
 const sbOf = (signedIn, tables, error) => ({ auth: { getSession: async () => ({ data: { session: signedIn ? { user: { id: 'u1' } } : null } }) }, from: t => ({
-  select: () => ({ eq: (c, id) => ({ maybeSingle: async () => (error ? { error } : { data: (tables[t] || {})[id] || null, error: null }) }) }),
+  select: () => ({ then: done => done(error ? { data: null, error } : { data: Object.values(tables[t] || {}).map(r => Object.assign({ left: r.notes && r.notes.left }, r)), error: null }), eq: (c, id) => ({ maybeSingle: async () => (error ? { error } : { data: (tables[t] || {})[id] || null, error: null }) }) }),
   upsert: async row => { if (error) return { error }; (tables[t] = tables[t] || {})[row.song_id] = row; return { error: null }; } }) });
 module.exports = { open, makeDb, sbOf, sleep, rd, ROOT };

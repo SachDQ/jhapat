@@ -1041,15 +1041,20 @@ end $$;
 revoke execute on function public.tally(jsonb) from public;
 grant execute on function public.tally(jsonb) to anon, authenticated;
 
--- v58 (30 Dec 2026): word-by-word timing for the karaoke page, tapped in at karaoke/ > Settings > Tap the words in. One row a song:
--- { line key: [seconds after the line starts, one a word] }. The key is a short code of the line's words (lineKey in lib/words.js), so a
--- chorus tapped once times every repeat, and timings survive a song's lines being timed again. Anyone reads, editors write. The pages work
--- without this table: they estimate word times from each line. It doesn't move the catalog stamp.
+-- v58 and v59 (30 and 31 Dec 2026): what's put in by hand on the study and karaoke pages. Safe to run again.
+-- word_times, one row a song:
+--   times  { line key: [seconds after the line starts, one a word] }. The key is a short code of the line's words (lineKey in lib/words.js), so
+--          a chorus tapped once times every repeat, and timings survive a song's lines being timed again; "key@2" is a line's third time on its own.
+--   fixes  { line key: { word number: the word that's really sung there } }, from "Sung differently?" on the study page.
+--   Anyone reads, editors write. The pages work without this table: they estimate word times from each line. It doesn't move the catalog stamp.
+-- song_notes, one row a song: what each line means and what the song is about, read back from an editor's own Claude on the study page.
+--   Only editors read or write it.
 create table if not exists public.word_times (
   song_id    text primary key references public.songs (id) on update cascade on delete cascade,
   times      jsonb not null default '{}'::jsonb check (jsonb_typeof(times) = 'object' and length(times::text) < 60000),
   updated_at timestamptz not null default now()
 );
+alter table public.word_times add column if not exists fixes jsonb not null default '{}'::jsonb check (jsonb_typeof(fixes) = 'object' and length(fixes::text) < 20000);
 alter table public.word_times enable row level security;
 grant select on public.word_times to anon, authenticated;                       -- spelled out: Supabase may not expose a new table by itself
 grant insert, update, delete on public.word_times to authenticated;
@@ -1059,3 +1064,16 @@ drop policy if exists "edit word times" on public.word_times;
 create policy "edit word times" on public.word_times for all to authenticated using (public.is_editor()) with check (public.is_editor());
 drop trigger if exists word_times_touch on public.word_times;
 create trigger word_times_touch before update on public.word_times for each row execute function public.touch();
+
+create table if not exists public.song_notes (
+  song_id    text primary key references public.songs (id) on update cascade on delete cascade,
+  notes      jsonb not null check (jsonb_typeof(notes) = 'object' and length(notes::text) < 200000),
+  updated_at timestamptz not null default now()
+);
+alter table public.song_notes enable row level security;
+revoke all on public.song_notes from anon;
+grant select, insert, update, delete on public.song_notes to authenticated;
+drop policy if exists "editors only song notes" on public.song_notes;
+create policy "editors only song notes" on public.song_notes for all to authenticated using (public.is_editor()) with check (public.is_editor());
+drop trigger if exists song_notes_touch on public.song_notes;
+create trigger song_notes_touch before update on public.song_notes for each row execute function public.touch();

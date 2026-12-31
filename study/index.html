@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=58">
+<link rel="stylesheet" href="../lib/look.css?v=59">
 <style>
 /* Sachin's own study page: one Nepali song a day, every word, every line, the whole song, then from memory. Calmer than the party
    player: the same colours, and nothing moves but the line being sung. */
@@ -70,7 +70,12 @@
 .lyr{margin-top:8px;padding:6px 2px 24vh}
 .ln{padding:7px 10px;border-radius:14px;font-size:21px;line-height:1.55;scroll-margin:42vh 0 30vh;transition:background .2s}
 .ln.on{background:var(--surface);box-shadow:inset 3px 0 0 var(--gold-fill)}
+.ln{position:relative;padding-right:50px}
 .ln .r{display:block;font-size:14px;line-height:1.35;color:var(--muted)}
+.ln .e{display:block;font-size:15.5px;line-height:1.35;color:var(--gold);margin-top:2px}
+.ln .lp{position:absolute;right:2px;top:4px;width:44px;height:40px;border:0;background:none;font-size:16px;opacity:.6;cursor:pointer}
+.ln .rp{position:absolute;right:2px;top:42px;width:44px;text-align:center;font:700 12px/1 var(--body);color:var(--muted)}
+.w.col{display:inline-grid;justify-items:center;vertical-align:top;margin-bottom:5px} .w.col small{font:600 13px/1.2 var(--body);color:var(--muted)} .w.gap.col small{color:inherit}
 .w{border:0;background:none;padding:2px 3px;margin:0 1px;border-radius:7px;cursor:pointer;font:inherit;line-height:1.35;color:inherit;border-bottom:2px solid transparent}
 .w.learn{border-bottom-color:var(--gold-fill)} .w.miss{border-bottom:2px dashed var(--line-2)}
 .w.now{background:var(--gold-fill);color:var(--gold-ink)}
@@ -80,7 +85,8 @@
 
 /* words */
 .deck{text-align:center;padding:14px 14px 12px}
-.deck .em{font-size:58px;line-height:1.15;min-height:1.15em}
+.deck .em{font-size:58px;line-height:1.15} .deck .em:empty{display:none}
+.count{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;min-height:40px} .count .btn{padding:6px 12px;font-size:14px;min-height:40px}
 .deck .nw{font:400 40px/1.25 var(--display)}
 .deck .mean{font-size:22px;line-height:1.3;font-weight:700;margin-top:6px;min-height:1.3em}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
@@ -93,14 +99,35 @@
 .wrow .me{display:block;color:var(--muted);font-size:15px;line-height:1.3}
 
 /* line by line */
-.gloss{display:flex;flex-wrap:wrap;gap:10px 6px;justify-content:center;margin:14px 0 6px}
-.gl{border:1px solid var(--line);background:var(--raise);border-radius:14px;padding:7px 10px;cursor:pointer;display:grid;justify-items:center;gap:1px;max-width:100%}
-.gl .em{font-size:22px;line-height:1.2;min-height:1.2em} .gl b{font-size:22px;line-height:1.35} .gl .rm{font-size:13.5px;color:var(--muted)} .gl .me{font-size:14.5px;color:var(--gold);max-width:15ch;line-height:1.25;text-align:center}
+.gloss{display:flex;flex-wrap:wrap;gap:15px 8px;justify-content:center;margin:18px 0 6px}
+.gl{position:relative;border:1px solid var(--line);background:var(--raise);border-radius:14px;padding:6px 11px 7px;cursor:pointer;display:grid;justify-items:center;align-content:center;gap:1px;max-width:100%}
+.gl .em{position:absolute;top:-13px;right:-7px;font-size:21px;line-height:1.2} .gl b{font-size:22px;line-height:1.35} .gl .rm{font-size:13.5px;color:var(--muted)} .gl .me{font-size:14.5px;color:var(--gold);max-width:15ch;line-height:1.25;text-align:center}
 .gl.now{border-color:var(--gold-fill);box-shadow:0 0 0 2px var(--gold-fill)}
 .nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 details{background:var(--raise);border:1px solid var(--line);border-radius:14px;padding:11px 14px;margin-top:10px}
 summary{cursor:pointer;font-weight:700}
 details p{margin-top:8px}
+.gl{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.gl.want{border-color:var(--gold);border-style:dashed}
+.gl.hit{background:var(--gold-fill);border-color:var(--gold-fill)} .gl.hit :is(b,.rm,.me){color:var(--gold-ink)}
+.gl .q{font-size:13px;line-height:1.2;color:var(--red)}
+.gloss.tapping{background:rgba(255,164,27,.09);box-shadow:0 0 0 10px rgba(255,164,27,.09);border-radius:8px;cursor:pointer}
+#songview:is([data-step="lines"],[data-step="words"]) .ctl{display:none}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;margin-top:10px}
+.lead small{display:block;color:var(--muted);font-size:14px;line-height:1.3} .lead .btn{min-height:46px} .lead #hearBtn{min-width:118px}
+.taphelp{text-align:center;color:var(--muted);font-size:15px;margin-top:4px}
+.taphelp b{color:var(--gold)}
+.occ{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin-top:8px}
+.occ .btn{min-width:44px;padding:8px 10px}
+.says{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold-fill);border-radius:14px;padding:11px 14px;margin-top:12px;font-size:19px;line-height:1.35}
+.says .small{margin-top:5px;font-size:15px}
+.ask .two{margin-top:10px}
+.togs{margin-top:10px} .togs .btn{padding:8px 12px;font-size:14px}
+.fam{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.fam>*{background:var(--raise);border:1px solid var(--line);border-radius:11px;padding:5px 10px;font-size:14px;line-height:1.3;color:var(--muted)} .fam b{color:var(--ink);font-size:17px;font-weight:700} .fam button{cursor:pointer;min-height:44px} .fam .on{border-color:var(--gold-fill)}
+.lab{font-weight:700;margin-top:12px}
+.hrow{display:flex;gap:8px} .hrow .btn{flex:1;padding-inline:8px} .hrow .btn[aria-label]{flex:0 0 58px}
+.sheet{max-height:82vh;max-height:82dvh;overflow:auto}
 .lv{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:10px}
 .lv .btn{font-size:13.5px;padding:8px 3px}
 .head2{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
@@ -109,6 +136,12 @@ details p{margin-top:8px}
   .wrap.wide{max-width:1240px}
   .wide .cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:26px;align-items:start}
   .wide .side{padding-top:6px}
+}
+@media (max-width:999px) and (max-height:760px){ /* a phone with the browser's bars showing: a little tighter, so the words sit above the buttons */
+  .songhead{padding:0 0 7px} .ico{width:44px;height:44px} .songhead b{font-size:19px}
+  .steps button{padding:5px 2px 4px} .steps button span{font-size:17px}
+  .deck{padding:10px 14px} .deck .em{font-size:42px} .deck .nw{font-size:34px} .deck .mean{font-size:20px;margin-top:3px}
+  .foot.stick{padding:14px 0 calc(8px + env(safe-area-inset-bottom,0px))}
 }
 @media (max-width:400px){.steps button{font-size:11.5px}.ctl .btn{font-size:13px}}
 </style>
@@ -153,19 +186,21 @@ details p{margin-top:8px}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=58"></script>
-<script src="../lib/songs.js?v=58"></script>
+<script src="../lib/words.js?v=59"></script>
+<script src="../lib/songs.js?v=59"></script>
+<script src="../lib/meaning.js?v=59"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 58; // `npm run bump` raises it with the other pages
-const W = window.JWords, J = window.JSongs, esc = J.esc, $ = s => document.querySelector(s);
+const VERSION = 59; // `npm run bump` raises it with the other pages
+const W = window.JWords, J = window.JSongs, M = window.JMeaning, esc = J.esc, $ = s => document.querySelector(s);
 const LIST = 'dohori', KEY = 'jhapat.study';   // LIST: the playlist the daily song comes from (Nepali Dohori, from Sachin's Spotify list)
 const STEPS = [['listen', '🎧', 'Listen'], ['words', '🔤', 'Words'], ['lines', '📜', 'Lines'], ['story', '📖', 'Story'], ['heart', '🎤', 'By heart']];
 const BOX = [1, 1, 3, 7, 16, 35, 90];          // days until a word comes back, by how many times in a row it was known
 const AGAIN = [3, 7, 21, 60, 120];             // days until a finished song comes back to be sung from memory
 const SMALL = new Set(['small joining words', 'to be', 'calls and fillers', 'I, you, we', 'this, that, who, where']);
-const LEVELS = ['All words', 'Some gaps', 'First letters', 'No words'];
+const LEVELS = ['All words', 'Some gaps', 'First letters', 'No words'], FIRST = 2; // By heart opens on First letters
+const LAG = 0.12;                              // seconds between a word being sung and the tap landing, when you're tapping along
 
 /* ---------- days ---------- */
 const pad = n => String(n).padStart(2, '0');
@@ -175,12 +210,14 @@ const plus = (day, n) => { const [y, m, d] = day.split('-').map(Number); return 
 const nice = day => { const [y, m, d] = day.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }); };
 
 /* ---------- what's kept on this phone ----------
-   songs: { id: { steps: { listen: day, … }, lines: { lineKey: text }, say, lvl, done, due, n } }, words: { base: { b, due } or { k: 1 }, mine }, days: { day: 1 }, pick: { id, day } */
-const S = (() => { const d = { v: 1, songs: {}, words: {}, days: {}, pick: null, roman: true };
-  try { return Object.assign(d, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { return d; } })();
+   songs: { id: { steps: { listen: day, … }, lines: { lineKey: text }, say, lvl, done, due, n } }, words: { base: { b, due } or { k: 1 }, w: the form that was sung, mine }, days: { day: 1 }, pick: { id, day }
+   roman, eng: roman letters and English under the lines; rep: show repeated lines too. Word timing, words put right and line meanings: lib/songs.js */
+const S = (() => { const d = { v: 2, songs: {}, words: {}, days: {}, pick: null, roman: true, eng: true, rep: false };
+  try { const o = JSON.parse(localStorage.getItem(KEY) || '{}'); if (o.songs && !(o.v > 1)) { for (const id in o.songs) { const x = o.songs[id]; if (!x.lvl && !(x.steps && x.steps.heart)) delete x.lvl; } o.v = 2; } return Object.assign(d, o); } catch (e) { return d; } })();
 let warned = false;
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { if (!warned) { warned = true; toast('This browser won’t keep your progress. Turn off private browsing.'); } } }
-const song = id => S.songs[id] || (S.songs[id] = { steps: {}, lines: {}, say: '', lvl: 0 });
+const song = id => S.songs[id] || (S.songs[id] = { steps: {}, lines: {}, say: '' });
+const lvlOf = st => (st.lvl == null ? FIRST : st.lvl);
 const seen = id => S.songs[id] || null;
 const didToday = () => { if (!S.days[today()]) { S.days[today()] = 1; } save(); streak(); };
 
@@ -193,28 +230,36 @@ let B = null, CAT = null, NOTES = {}, tab = 'today', route = { view: 'today' };
 const ofBase = new Map(); // base → what the bank says, for lists that only know the base
 const bankOf = k => { if (!ofBase.has(k)) ofBase.set(k, B.look(k)); return ofBase.get(k); };
 const mineOf = k => (S.words[k] && S.words[k].mine) || '';
-const face = k => { const r = bankOf(k), m = mineOf(k); return { k, w: r ? r.base : k, roman: r ? r.baseRoman : W.roman(k), mean: m || (r ? r.baseMean : ''), emoji: r ? r.emoji : '', known: !!(S.words[k] && S.words[k].k), learn: !!(S.words[k] && S.words[k].due) }; };
+/* a word kept from a song: the way it was sung there, what that form means, and the dictionary word it comes from */
+const face = k => { const o = S.words[k] || {}, b = bankOf(k), r = (o.w && B.look(o.w)) || b, m = mineOf(k); return { k, w: o.w || (b ? b.base : k), roman: r ? r.roman : W.roman(o.w || k), mean: m || (r ? r.mean : ''), from: o.w && r ? r.from : null, emoji: b ? b.emoji : '', known: !!o.k, learn: !!o.due }; };
+const fromHTML = f => (f.from ? '<p class="from small">from <b>' + esc(f.from.w) + '</b> ' + esc(f.from.roman) + (f.from.mean === f.mean ? '' : ' · ' + esc(f.from.mean)) + '</p>' : '');
 const due = () => Object.keys(S.words).filter(k => S.words[k].due && S.words[k].due <= today());
 const songsDue = () => Object.keys(S.songs).filter(id => S.songs[id].done && S.songs[id].due && S.songs[id].due <= today());
-function judge(k, knows) { const o = S.words[k] || {}; S.words[k] = Object.assign(o.mine ? { mine: o.mine } : {}, knows ? { k: 1 } : { b: 0, due: plus(today(), 1) }); save(); }
+const carry = (o, w, ctx, k) => { const x = {}, form = w && W.norm(w) !== W.norm(k) ? w : o.w; if (form) x.w = form; if (o.mine || (ctx && !bankOf(k))) x.mine = o.mine || ctx; return x; };
+function judge(k, knows, w, ctx) { S.words[k] = Object.assign(carry(S.words[k] || {}, w, ctx, k), knows ? { k: 1 } : { b: 0, due: plus(today(), 1) }); save(); } // w: the form sung; ctx: what it means there, for a word the bank lacks
 function answer(k, got) { // a word in the quiz: known again waits longer, forgotten starts over
-  const o = S.words[k] || {}, b = got ? (o.b || 0) + 1 : 0; const x = o.mine ? { mine: o.mine } : {};
+  const o = S.words[k] || {}, b = got ? (o.b || 0) + 1 : 0, x = carry(o, '', '', k);
   S.words[k] = b >= BOX.length ? Object.assign(x, { k: 1 }) : Object.assign(x, { b, due: plus(today(), BOX[b]) }); save();
 }
-/* A song made ready: every line timed, the lines worth learning (a chorus once), and its words by dictionary form. */
+/* A song made ready: every line timed, the lines to study (each different one once), and its words by dictionary form with every form that's sung.
+   A word's place is "line:word"; lyrics without times have no lines, so there the first number is -1 for the first line to study, -2 for the next. */
 function prep(s) {
   if (s.P) return s.P;
-  const lines = W.timeline(s.lines, s.times), uniq = [], at = new Map(), words = new Map();
-  lines.forEach(l => { if (!l.x) return; l.dev = W.isDev(l.x); if (at.has(l.key)) { uniq[at.get(l.key)].times++; l.u = at.get(l.key); return; } l.u = uniq.length; at.set(l.key, uniq.length); uniq.push({ i: l.i, key: l.key, x: l.x, dev: l.dev, times: 1 }); });
-  lines.forEach(l => { if (!l.x) return; l.words.forEach(o => {
-    const b = W.bare(o.w); if (!/[\p{L}]/u.test(b)) return; const r = B.look(b, l.dev); o.r = r;
-    if (!r && l.dev && !W.isDev(b)) { o.eng = true; return; }                                          // an English word in a Nepali line
-    o.k = r ? r.base : W.norm(b);
-    if (!words.has(o.k)) words.set(o.k, { k: o.k, n: 0, i: l.i, forms: new Map(), small: !!(r && SMALL.has(r.it && r.it.group)), miss: !r }); const x = words.get(o.k); x.n++; if (r && !x.forms.has(b)) x.forms.set(b, r);
+  const fix = J.fixesOf(s), lines = W.timeline(s.lines, J.timesOf(s), fix), uniq = W.unique(lines), words = new Map();
+  lines.forEach(l => { l.dev = W.isDev(l.x); l.abc = W.abc(l.x); }); uniq.forEach(u => { u.dev = lines[u.i].dev; u.words = lines[u.i].words; });
+  if (!uniq.length) String(s.plain || '').split(/\r?\n/).map(x => x.trim()).filter(Boolean).forEach(x => {
+    const key = W.lineKey(x), again = uniq.find(u => u.key === key), f = fix[key] || {}, n = uniq.length; if (again) { again.times++; return; }
+    const ws = W.tokens(x).map((w, j) => Object.assign({ w: f[j] || w, to: [n, j] }, f[j] ? { was: w } : {})); uniq.push({ i: -1, u: n, key, x: ws.map(o => o.w).join(' '), times: 1, idx: [], dev: W.isDev(x), abc: W.abc(x), words: ws }); });
+  (uniq.length && uniq[0].i < 0 ? uniq : lines).forEach(l => { if (!l.x) return; l.words.forEach((o, j) => {
+    const b = W.bare(o.w); if (!/[\p{L}]/u.test(b)) return; const r = o.r = B.inLine(o, l.abc);
+    if (!r && !W.isDev(b) && (l.abc || W.isEng(b))) { o.eng = true; return; }                          // an English word
+    o.k = r ? r.base : W.norm(b); let x = words.get(o.k);
+    if (!x) words.set(o.k, x = { k: o.k, n: 0, forms: new Map(), small: !!(r && SMALL.has(r.it && r.it.group)), miss: !r });
+    x.n++; const f = W.norm(b), y = x.forms.get(f); if (y) y.n++; else x.forms.set(f, { w: b, r, n: 1, arg: (l.i < 0 ? -l.u - 1 : l.i) + ':' + j });
   }); });
-  if (!s.lines.length && s.plain) s.plain.split(/\r?\n/).map(x => x.trim()).filter(Boolean).forEach(x => { if (!uniq.some(u => u.x === x)) uniq.push({ i: -1, key: W.lineKey(x), x, dev: W.isDev(x), times: 1 }); });
   return (s.P = { lines, uniq, words: [...words.values()] });
 }
+const lead = x => [...x.forms.values()].sort((a, b) => b.n - a.n)[0];                                    // the form of a word this song sings most
 const toJudge = P => P.words.filter(x => !x.small && !(S.words[x.k] && (S.words[x.k].k || S.words[x.k].due)));
 
 /* ---------- songs ---------- */
@@ -250,7 +295,7 @@ function todayHTML() {
   } else h += '<section class="card"><h1>Every song on the list is done</h1><p class="muted" style="margin-top:6px">Pick any other Jhapat song under Songs.</p></section>';
   h += '<section class="card line2"><div><b>' + (d.length ? d.length + (d.length === 1 ? ' word' : ' words') + ' to go over' : 'No words to go over today') + '</b><p class="muted small">' + (d.length ? 'A minute or two. Words you know come back less and less.' : 'Words you mark Learn turn up here the next day.') + '</p></div>' + (d.length ? '<button class="btn primary" data-act="quiz">Quiz me</button>' : '') + '</section>';
   if (again.length) h += '<section class="card"><h2>Sing again</h2><p class="muted small" style="margin:4px 0 6px">Songs you’ve finished, back to check they’ve stuck.</p>' + again.map(rowHTML).join('') + '</section>';
-  h += '<details><summary>Move my progress to another phone or laptop</summary><p class="muted small">Everything is kept in this browser only. Copy it here, then paste it into the box on the other one.</p><div class="row" style="margin-top:10px"><button class="btn" data-act="copyAll">Copy my progress</button></div>' +
+  h += '<details><summary>Move my progress to another phone or laptop</summary><p class="muted small">Everything is kept in this browser' + (J.signedIn() ? '; word timing and line meanings save to Jhapat too, since you’re signed in at the studio' : ' only') + '. Copy it here, then paste it into the box on the other one.</p><div class="row" style="margin-top:10px"><button class="btn" data-act="copyAll">Copy my progress</button></div>' +
     '<label class="sr" for="paste">Progress copied from another device</label><textarea class="field" id="paste" rows="2" style="margin-top:10px" placeholder="Paste progress here"></textarea><button class="btn" style="margin-top:8px" data-act="putAll">Put it in</button></details>';
   return h;
 }
@@ -269,7 +314,7 @@ function wordsHTML() {
     '<details' + (missing ? ' open' : '') + '><summary>Words the word bank doesn’t have yet</summary><p class="muted small">Checks every song on your list. Copy the result into Claude Code in the Jhapat folder to have the meanings added for every song.</p>' +
     (missing ? '<p style="margin-top:8px"><b>' + missing.cover + '%</b> of the words sung have a meaning. ' + missing.list.length + ' different words don’t yet.</p><div class="row" style="margin-top:8px"><button class="btn" data-act="copyMissing">Copy the list</button></div>' : '<button class="btn" style="margin-top:10px" data-act="scan">Check my list</button>') + '</details>';
 }
-const wordRows = L => L.slice(0, 120).map(f => '<button class="wrow" data-act="word" data-arg="' + esc(f.k) + '"><span class="em">' + (f.emoji || '') + '</span><span><b>' + esc(f.w) + '</b><span class="rm">' + esc(f.roman) + '</span><span class="me">' + esc(f.mean || 'No meaning yet') + '</span></span><span class="tag ' + (f.learn ? 'on">Learning' : f.known ? 'ok">Known' : '">New') + '</span></button>').join('');
+const wordRows = L => L.slice(0, 120).map(f => '<button class="wrow" data-act="' + (f.arg ? 'say' : 'word') + '" data-arg="' + esc(f.arg || f.k) + '"><span class="em">' + (f.emoji || '') + '</span><span><b>' + esc(f.w) + '</b><span class="rm">' + esc(f.roman) + '</span><span class="me">' + esc(f.mean || 'No meaning yet') + '</span></span><span class="tag ' + (f.learn ? 'on">Learning' : f.known ? 'ok">Known' : '">New') + '</span></button>').join('');
 
 /* ---------- the quiz: words due today ---------- */
 function startQuiz(all) { const ks = (all ? Object.keys(S.words).filter(k => S.words[k].due) : due()).filter(k => face(k).mean); if (!ks.length) { toast('No words to go over right now.'); return; } quiz = { left: ks.sort(() => Math.random() - 0.5), n: ks.length, open: false, got: 0, missed: new Map() }; render(); }
@@ -277,17 +322,17 @@ function quizHTML() {
   if (!quiz.left.length) return '<section class="card deck"><div class="em">🎉</div><h1>' + quiz.got + ' of ' + quiz.n + ' first time</h1><p class="muted" style="margin-top:6px">The ones you missed come back tomorrow.</p><button class="btn primary big wide" style="margin-top:16px" data-act="quizEnd">Done</button></section>';
   const f = face(quiz.left[0]);
   return '<div class="row" style="margin-top:12px;justify-content:space-between"><span class="muted">' + quiz.left.length + ' to go</span><button class="btn ghost" data-act="quizEnd">Stop</button></div><div class="bar"><i style="width:' + Math.max(0, Math.round((1 - quiz.left.length / quiz.n) * 100)) + '%"></i></div>' +
-    '<section class="card deck"><div class="em">' + (quiz.open ? f.emoji || '' : '') + '</div><div class="nw">' + esc(f.w) + '</div><p class="muted">' + esc(f.roman) + '</p><p class="mean">' + (quiz.open ? esc(f.mean) : '') + '</p></section>' +
+    '<section class="card deck"><div class="em">' + (quiz.open ? f.emoji || '' : '') + '</div><div class="nw">' + esc(f.w) + '</div><p class="muted">' + esc(f.roman) + '</p><p class="mean">' + (quiz.open ? esc(f.mean) : '') + '</p>' + (quiz.open ? fromHTML(f) : '') + '</section>' +
     (quiz.open ? '<div class="two"><button class="btn big" data-act="ans" data-arg="0">Not yet</button><button class="btn primary big" data-act="ans" data-arg="1">Got it</button></div>' : '<button class="btn primary big wide" style="margin-top:14px" data-act="reveal">Show meaning</button>');
 }
 
 /* ---------- a song ---------- */
-let cur = null, tube = null; // cur: { s, P, st, step, at, line, loop, vi, deck }
+let cur = null, tube = null; // cur: { s, P, st, step, at, line, occ, loop, vi, deck, peeks, last, pass, redo, missed, asked }
 const vid = () => cur && cur.s.videos[cur.vi], off = () => (vid() ? vid().offset : 0), lyricNow = () => tube.time() - off();
 function needTube() {
   if (tube) return;
   tube = J.tube('yt', {
-    state(st) { $('#playBtn').textContent = st === 1 || st === 3 ? '⏸ Pause' : '▶ Play'; },
+    state(st) { $('#playBtn').textContent = st === 1 || st === 3 ? '⏸ Pause' : '▶ Play'; tapUI(); },
     tap(m) { $('#hint').hidden = $('#ring').hidden = !m; if (m) $('#hint').textContent = m; },
     error(c) { if (!cur) return; if (c !== 'net' && cur.vi < cur.s.videos.length - 1) { cur.vi++; tube.load(vid().yt, 0, false); toast('That upload won’t play here, so it switched to another one.'); } else toast(c === 'net' ? 'YouTube didn’t load. Check your connection.' : 'This song’s video won’t play here. The words still work.'); }
   });
@@ -299,18 +344,20 @@ async function openSong(id, step) {
   cur = null; needTube(); const s = await J.song(id);
   if (route.id !== id) return;
   if (!s) { $('#step').innerHTML = '<p class="empty">Couldn’t reach Jhapat’s database.</p><button class="btn wide" data-act="retry">Try again</button>'; return; }
-  const st = song(id); cur = { s, P: prep(s), st, step: 'listen', at: -1, line: 0, loop: false, vi: 0, deck: null, peeks: new Set() };
+  const st = song(id); cur = { s, P: prep(s), st, step: 'listen', at: null, line: 0, occ: -1, loop: false, vi: 0, deck: null, peeks: new Set(), last: '', pass: null, redo: false, missed: false, asked: false };
   $('#sTitle').textContent = s.title; $('#sArtist').textContent = s.artist;
+  let older = false; cur.P.words.forEach(x => { const o = S.words[x.k], f = lead(x); if (o && !o.w && W.norm(f.w) !== W.norm(x.k)) { o.w = f.w; older = true; } }); if (older) save(); // words sorted before v59 were kept by their dictionary form only
   if (!S.pick || !(byId(S.pick.id)) || (seen(S.pick.id) || {}).done || !doneSteps(S.pick.id)) { if (!st.done) { S.pick = { id, day: today() }; save(); } }
   if (vid()) tube.load(vid().yt, Math.max(0, (cur.P.lines[0] ? cur.P.lines[0].t : 0) + off() - 4), false);
   setStep(step || (st.done ? 'heart' : (STEPS.find(x => !st.steps[x[0]]) || STEPS[0])[0]));
+  J.loadNotes(s).then(newer => { if (newer && cur && cur.s === s) renderStep(); }); // signed in: meanings put in on another device
 }
 function closeSong() { if (tube) tube.pause(); cur = null; $('#songview').hidden = true; $('#home').hidden = false; $('#wrap').classList.remove('wide'); hideSheet(); }
 function setStep(step) {
-  if (!cur) return; cur.step = STEPS.some(x => x[0] === step) ? step : 'listen'; cur.at = -1; hideSheet();
-  setLoop(false); if (cur.step === 'words') cur.deck = null; if (cur.step === 'heart' && cur.st.done) cur.st.lvl = Math.max(cur.st.lvl || 0, 3); cur.peeks = new Set();
+  if (!cur) return; if (cur.loop !== false) tube.pause(); cur.step = STEPS.some(x => x[0] === step) ? step : 'listen'; cur.at = null; hideSheet(); // a line going round and round stops here
+  setLoop(false); if (cur.step === 'words') cur.deck = null; if (cur.step === 'heart' && cur.st.done) cur.st.lvl = Math.max(lvlOf(cur.st), FIRST); cur.peeks = new Set(); cur.last = ''; onLine(cur.line);
   const h = '#song=' + cur.s.id + '/' + cur.step; if (location.hash !== h) history.replaceState(null, '', h); route = { view: 'song', id: cur.s.id, step: cur.step };
-  renderStep(); window.scrollTo(0, 0);
+  renderStep(); window.scrollTo(0, 0); makeRoom();
 }
 function finish(step) { // a step done: on to the next one; all five done: the song comes back in three days
   const st = cur.st; if (!st.steps[step]) st.steps[step] = today(); didToday();
@@ -321,99 +368,240 @@ function renderStep() {
   if (!cur) return; const { st, P } = cur;
   $('#steps').innerHTML = STEPS.map(x => '<button role="tab" data-act="step" data-arg="' + x[0] + '" aria-selected="' + (cur.step === x[0]) + '"' + (st.steps[x[0]] ? ' class="done"' : '') + '><span>' + x[1] + '</span>' + x[2] + '</button>').join('');
   $('#step').innerHTML = !P.uniq.length ? '<p class="empty">Jhapat has no lyrics for this song yet.</p>' : { listen: listenHTML, words: songWordsHTML, lines: linesHTML, story: storyHTML, heart: heartHTML }[cur.step]();
+  $('#songview').dataset.step = cur.step; if (cur.step === 'heart') heartFoot(); if (cur.step === 'lines') tapUI(); cur.at = null;
 }
-/* the lyrics, line by line; mode 'heart' hides words by level until they've been sung */
-function wordCls(o) { const w = o.k && S.words[o.k]; return (w && w.due ? ' learn' : '') + (o.k && !o.r && !mineOf(o.k) ? ' miss' : ''); }
+/* after a word was put right or a line was timed: work the song out again and show it */
+function refresh() { cur.s.P = null; cur.P = prep(cur.s); renderStep(); }
+let shareT = {};
+function shareSoon(what) { const s = cur.s; clearTimeout(shareT[what]); shareT[what] = setTimeout(() => J.share(s, what), 1500); } // to the database too, when an editor is signed in; it's safe in this browser either way
+
+/* what Claude said about a line, and about a word in it (lib/meaning.js) */
+const notes = () => (cur && J.notesOf(cur.s)) || null;
+const noteOf = u => { const N = notes(); return (u && N && N.lines && N.lines[u.key]) || null; };
+const ctxOf = o => { if (!cur || !o || !o.to || o.was) return ''; const n = noteOf(cur.P.uniq[o.to[0]]); return (n && n.w && n.w[o.to[1]]) || ''; };
+const enOf = u => { const n = noteOf(u); return (n && n.m) || (u && cur.st.lines[u.key]) || ''; };
+const hintOf = o => { if (!cur || !o || !o.to || o.was) return ''; const n = noteOf(cur.P.uniq[o.to[0]]), f = n && n.fix && n.fix[o.to[1]]; return f && W.norm(f) !== W.norm(W.bare(o.w)) ? f : ''; };
+const wordAt = arg => { const [i, j] = arg.split(':').map(Number), l = i < 0 ? cur.P.uniq[-i - 1] : cur.P.lines[i]; return { i, j, l, o: l && l.words[j] }; }; // below 0: a line without a time
+const sayIt = o => (o.r && o.r.roman) || W.roman(W.bare(o.w) || o.w);
+
+/* The lyrics. Each different line once (×3: sung three times), or every line in the order it's sung with Repeats on.
+   mode 'heart' hides words by level until they've been tapped or sung. */
+const TOGS = { roman: 'Roman letters', eng: 'English', rep: 'Repeats' };
+function togs() { const P = cur.P, has = { roman: P.uniq.some(u => u.dev), eng: P.uniq.some(enOf), rep: P.lines.length > 0 && P.uniq.some(u => u.times > 1) };
+  return '<div class="row togs">' + Object.keys(TOGS).filter(k => has[k]).map(k => '<button class="btn" data-act="tog" data-arg="' + k + '" aria-pressed="' + !!S[k] + '">' + TOGS[k] + '</button>').join('') + (has.eng ? '' : '<button class="btn" data-act="askOpen" aria-expanded="' + !!cur.askOpen + '">＋ English</button>') + '</div>' + (!has.eng && cur.askOpen ? askHTML() : ''); }
+const every = () => S.rep && cur.P.lines.length > 0;
+const rowOf = id => { const P = cur.P; return every() ? { id, l: P.lines[id], u: P.uniq[P.lines[id].u] } : { id, l: P.uniq[id], u: P.uniq[id] }; };
+const rowEl = id => document.querySelector('#lyr .ln[data-r="' + id + '"]');
+function wordCls(o) { const w = o.k && S.words[o.k]; return (w && w.due ? ' learn' : '') + (o.k && !o.r && !mineOf(o.k) && !ctxOf(o) ? ' miss' : ''); }
 const firstBit = w => { const b = W.bare(w), m = b.match(/^[\u0904-\u0939](?:\u094d[\u0915-\u0939])*[\u093a-\u094c\u0900-\u0903]*/); return (m ? m[0] : b.slice(0, 1)) + '…'; };
-function gapped(o, i, j, lvl) { if (!lvl || !o.k && !o.eng) return false; if (lvl === 1) { const small = o.r && o.r.it && SMALL.has(o.r.it.group); return !small && (i * 7 + j * 3) % 5 < 2; } return true; }
-function lyricsHTML(mode) {
-  const lvl = mode === 'heart' ? cur.st.lvl || 0 : 0, L = cur.P.lines;
-  if (!L.length) return '<div class="lyr">' + cur.P.uniq.map(u => '<div class="ln">' + esc(u.x) + '</div>').join('') + '</div>';
-  return '<div class="lyr" id="lyr">' + L.map(l => !l.x ? '<div class="pause" aria-hidden="true">♪</div>' : '<div class="ln" data-i="' + l.i + '">' + l.words.map((o, j) => {
-    const hide = gapped(o, l.u, j, lvl) && !cur.peeks.has(l.i + ':' + j);
-    return '<button class="w' + (hide ? ' gap' + (lvl === 2 ? ' hint' : '') : wordCls(o)) + '" data-act="' + (hide ? 'peek' : 'say') + '" data-arg="' + l.i + ':' + j + '"' + (hide ? ' aria-label="Hidden word"' : '') + '>' + esc(hide ? (lvl === 2 ? firstBit(o.w) : '\u00a0'.repeat(Math.max(3, W.bare(o.w).length))) : o.w) + '</button>'; }).join(' ') +
-    (S.roman && !lvl && l.dev ? '<span class="r">' + esc(l.words.map(o => (o.r && o.r.roman) || W.roman(o.w)).join(' ')) + '</span>' : '') + '</div>').join('') + '</div>';
+const firstSound = w => (w.match(/^(chh|[kgcjtdpbs]h|ng|.)/i) || ['', ''])[1] + '…';
+function gapped(o, i, j, lvl) { if (!lvl || (!o.k && !o.eng)) return false; if (lvl === 1) { const small = o.r && o.r.it && SMALL.has(o.r.it.group); return !small && (i * 7 + j * 3) % 5 < 2; } return true; }
+function wordIn(o, lvl, col, hide) { // what a word's button says: the word, its first letter, or nothing; col: with roman letters under it
+  const blank = '\u00a0'.repeat(Math.max(3, Math.round(W.bare(o.w).length * 0.8))), top = !hide ? o.w : lvl === 2 ? firstBit(o.w) : blank;
+  return esc(top) + (col ? '<small>' + esc(!hide ? sayIt(o) : lvl === 2 ? firstSound(sayIt(o)) : '\u00a0') + '</small>' : '');
 }
+function lineHTML(r, mode) {
+  const { l, u, id } = r; if (!l.x) return '<div class="pause" aria-hidden="true">♪</div>';
+  const lvl = mode === 'heart' ? lvlOf(cur.st) : 0, dev = !!(u && u.dev), col = !!lvl && S.roman && dev, en = S.eng ? enOf(u) : '', i = l.i < 0 ? -l.u - 1 : l.i;
+  return '<div class="ln" data-r="' + id + '">' + l.words.map((o, j) => { const hide = gapped(o, l.u, j, lvl) && !cur.peeks.has(id + ':' + j), seen1 = !hide && cur.peeks.has(id + ':' + j);
+    return '<button class="w' + (col ? ' col' : '') + (hide ? ' gap' + (lvl === 2 ? ' hint' : '') : wordCls(o) + (seen1 ? ' shown' : '')) + '" data-act="' + (hide ? 'peek' : 'say') + '" data-arg="' + i + ':' + j + '"' + (hide ? ' aria-label="Hidden word"' : '') + '>' + wordIn(o, lvl, col, hide) + '</button>'; }).join(' ') +
+    (S.roman && dev && !lvl ? '<span class="r">' + esc(l.words.map(sayIt).join(' ')) + '</span>' : '') + (en ? '<span class="e">' + esc(en) + '</span>' : '') +
+    (l.i > -1 && vid() ? '<button class="lp" data-act="hear" data-arg="' + l.i + '" aria-label="Hear this line">▶</button>' : '') + (!every() && l.times > 1 ? '<span class="rp" title="Sung ' + l.times + ' times">×' + l.times + '</span>' : '') + '</div>';
+}
+const lyricsHTML = mode => '<div class="lyr" id="lyr">' + (every() ? cur.P.lines : cur.P.uniq).map((l, id) => lineHTML(rowOf(id), mode)).join('') + '</div>';
 function listenHTML() {
-  return '<p class="say">Play it all the way through once. Tap any word for its meaning.</p><div class="row"><button class="btn" data-act="roman" aria-pressed="' + !!S.roman + '">Roman letters</button></div>' + lyricsHTML('listen') + '<div class="foot stick"><button class="btn primary big wide" data-act="done" data-arg="listen">Heard it. Next: words</button></div>';
+  return '<p class="say">Play it all the way through once. Tap any word for its meaning.</p>' + togs() + lyricsHTML('listen') + '<div class="foot stick"><button class="btn primary big wide" data-act="done" data-arg="listen">Heard it. Next: words</button></div>';
 }
+
+/* ---------- words: each one the way it's sung here ---------- */
+const faceIn = x => { const f = lead(x), r = f.r, ctx = ctxOf(wordAt(f.arg).o), w = S.words[x.k] || {}; // a word of this song in the form it's sung most, and what that form means
+  return { k: x.k, w: f.w, roman: r ? r.roman : W.roman(f.w), mean: w.mine || (r ? r.mean : ctx), from: r ? r.from : null, emoji: r ? r.emoji : '', known: !!w.k, learn: !!w.due, ctx, arg: f.arg }; };
 function songWordsHTML() {
   const P = cur.P, main = P.words.filter(x => !x.small), small = P.words.filter(x => x.small), left = toJudge(P);
   if (cur.deck === null) cur.deck = left.length ? 0 : -1;
-  if (cur.deck >= 0 && left.length) { const x = left[0], f = face(x.k), n = main.length, forms = [...x.forms].filter(([w]) => W.fold(w) !== W.fold(f.w)).slice(0, 3);
-    return '<p class="say">Sort each word: do you know it, or is it one to learn?</p><div class="bar"><i style="width:' + Math.round((1 - left.length / n) * 100) + '%"></i></div><section class="card deck"><div class="em">' + (f.emoji || '') + '</div><div class="nw">' + esc(f.w) + '</div><p class="muted">' + esc(f.roman) + '</p>' +
-      (f.mean ? '<p class="mean">' + esc(f.mean) + '</p>' : mineBox(x.k)) + (forms.length ? '<p class="muted small">In this song: ' + forms.map(([w, r]) => '<b>' + esc(w) + '</b> ' + esc(r.short)).join(' · ') + '</p>' : '') +
-      '<button class="btn ghost" style="margin-top:8px" data-act="hear" data-arg="' + x.i + '">🔊 Hear it in the song</button></section><div class="foot stick"><div class="two" style="margin:0"><button class="btn big" data-act="judge" data-arg="0">Learn it</button><button class="btn primary big" data-act="judge" data-arg="1">Know it</button></div></div>' +
-      '<div class="row" style="justify-content:space-between;margin-top:12px"><span class="muted small">' + left.length + ' of ' + n + ' left</span><button class="btn ghost" data-act="deckOff">See them all</button></div>'; }
+  if (cur.deck >= 0 && left.length) { const x = left[0], f = faceIn(x), n = main.length, i = wordAt(f.arg).i, more = [...x.forms.values()].filter(y => W.norm(y.w) !== W.norm(f.w)).slice(0, 4);
+    return '<div class="count"><span class="muted">' + (left.length === n ? 'Do you know it, or is it one to learn?' : left.length + ' of ' + n + ' left') + '</span><button class="btn ghost" data-act="deckOff">See all</button></div><div class="bar" style="margin-top:4px"><i style="width:' + Math.round((1 - left.length / n) * 100) + '%"></i></div><section class="card deck"><div class="em">' + (f.emoji || '') + '</div><div class="nw">' + esc(f.w) + '</div><p class="muted">' + esc(f.roman) + '</p>' +
+      (f.mean ? '<p class="mean">' + esc(f.mean) + '</p>' : mineBox(x.k, f.w)) + fromHTML(f) + (more.length ? '<p class="muted small" style="margin-top:4px">Also here: ' + more.map(y => '<b>' + esc(y.w) + '</b> ' + esc(y.r ? y.r.short : '')).join(' · ') + '</p>' : '') +
+      (i > -1 && vid() ? '<button class="btn ghost" style="margin-top:8px" data-act="hear" data-arg="' + i + '">🔊 Hear it in the song</button>' : '') + '</section><div class="foot stick"><div class="two" style="margin:0"><button class="btn big" data-act="judge" data-arg="0">Learn it</button><button class="btn primary big" data-act="judge" data-arg="1">Know it</button></div></div>'; }
   const learn = main.filter(x => S.words[x.k] && S.words[x.k].due).length;
   return '<div class="head2" style="margin-top:12px"><h2>' + main.length + ' words</h2><span class="muted">' + learn + ' to learn' + (left.length ? ' · ' + left.length + ' not sorted' : '') + '</span></div>' + (left.length ? '<button class="btn wide" style="margin-top:10px" data-act="deckOn">Keep sorting</button>' : '') +
-    '<section class="card">' + wordRows(main.map(x => face(x.k))) + '</section>' + (small.length ? '<details><summary>Small words in this song (' + small.length + ')</summary>' + wordRows(small.map(x => face(x.k))) + '</details>' : '') +
+    '<section class="card">' + wordRows(main.map(faceIn)) + '</section>' + (small.length ? '<details><summary>Small words in this song (' + small.length + ')</summary>' + wordRows(small.map(faceIn)) + '</details>' : '') +
     '<div class="foot"><button class="btn primary big wide" data-act="done" data-arg="words">Next: line by line</button></div>';
 }
-const mineBox = k => '<div style="margin-top:10px"><p class="muted small">Not in the word bank yet. If you know it or can ask someone, write it in.</p><label class="sr" for="mine">Meaning of ' + esc(k) + '</label><input class="field" id="mine" data-k="' + esc(k) + '" style="margin-top:8px" placeholder="What does it mean?" value="' + esc(mineOf(k)) + '"><p style="margin-top:8px">' + askLink('What does the Nepali word “' + k + '” mean?' + (cur ? ' It’s in the song “' + cur.s.title + '” by ' + cur.s.artist + '.' : '') + ' Give the meaning, how it’s said, and one everyday example sentence.', 'Ask Claude about it') + '</p></div>';
+const mineBox = (k, w) => '<div style="margin-top:10px"><p class="muted small">Not in the word bank yet. If you know it or can ask someone, write it in.</p><label class="sr" for="mine">Meaning of ' + esc(w || k) + '</label><input class="field" id="mine" data-k="' + esc(k) + '" style="margin-top:8px" placeholder="What does it mean?" value="' + esc(mineOf(k)) + '"><p style="margin-top:8px">' + askLink('What does the Nepali word “' + (w || k) + '” mean?' + (cur ? ' It’s in the song “' + cur.s.title + '” by ' + cur.s.artist + '.' : '') + ' Give the meaning, how it’s said, and one everyday example sentence.', 'Ask Claude about it') + '</p></div>';
 /* Opens Claude with the question typed in where that works, and copies it as well, so it can be pasted where it doesn't. */
-const askLink = (t, label) => '<a href="https://claude.ai/new?q=' + encodeURIComponent(t) + '" target="_blank" rel="noopener" data-act="ask" data-arg="' + esc(t) + '">' + label + '</a>';
-function linesHTML() {
-  const U = cur.P.uniq, i = Math.min(cur.line, U.length - 1), u = U[i], l = u.i > -1 ? cur.P.lines[u.i] : null;
-  const ws = l ? l.words : W.tokens(u.x).map(w => ({ w, r: B.look(w, u.dev) }));
-  return '<div class="head2" style="margin-top:10px"><span class="muted">Line ' + (i + 1) + ' of ' + U.length + (u.times > 1 ? ' · sung ' + u.times + ' times' : '') + '</span>' + (l ? '<button class="btn" data-act="hear" data-arg="' + u.i + '">🔊 Hear it</button>' : '') + '</div>' +
-    '<div class="gloss" id="gloss">' + ws.map((o, j) => { const m = o.r ? o.r.short : o.k ? mineOf(o.k) : ''; return '<button class="gl" data-j="' + j + '" data-act="say" data-arg="' + (l ? l.i + ':' + j : '-1:' + j) + '"><span class="em">' + ((o.r && o.r.emoji) || '') + '</span><b>' + esc(o.w) + '</b>' + (W.isDev(o.w) ? '<span class="rm">' + esc((o.r && o.r.roman) || W.roman(W.bare(o.w))) + '</span>' : '') + '<span class="me">' + esc(m || (o.eng ? 'English' : '?')) + '</span></button>'; }).join('') + '</div>' +
-    '<label class="say" for="mean" style="display:block">What is this line really saying? Write it your way.</label><textarea class="field" id="mean" rows="2" data-key="' + u.key + '">' + esc(cur.st.lines[u.key] || '') + '</textarea><p class="small" style="margin-top:8px">' + askLink('I’m studying the Nepali song “' + cur.s.title + '” by ' + cur.s.artist + '. What is this line saying, and is there an image or saying in it I might miss? “' + u.x + '”', 'Stuck? Ask Claude about this line') + '</p>' +
-    '<div class="foot stick"><div class="nav" style="margin:0"><button class="btn big" data-act="ln" data-arg="-1"' + (i ? '' : ' disabled') + '>← Back</button>' + (i < U.length - 1 ? '<button class="btn primary big" data-act="ln" data-arg="1">Next →</button>' : '<button class="btn primary big" data-act="done" data-arg="lines">Next: the story</button>') + '</div></div>';
+const claudeUrl = t => { const u = 'https://claude.ai/new?q=' + encodeURIComponent(t); return u.length < 6000 ? u : 'https://claude.ai/new'; };
+const askLink = (t, label) => '<a href="' + esc(claudeUrl(t)) + '" target="_blank" rel="noopener" data-act="ask" data-arg="' + esc(t) + '">' + label + '</a>';
+
+/* ---------- line by line ----------
+   Hear it plays the line round and round. While a line isn't timed yet, each tap on a word (or anywhere in its box, or space) says "that word
+   starts now"; the last word done, the line is timed, and so is every repeat of it, slower or faster where the song is. */
+const lineNow = () => (cur && cur.occ > -1 ? cur.P.lines[cur.occ] : null);
+const ownLine = l => !!l && l.words.every(o => !o.to || o.to[0] === cur.line);                             // not two lines sung as one
+const tapping = () => !!(cur && cur.step === 'lines' && lineNow() && vid() && (cur.redo || !lineNow().tapped) && ownLine(lineNow()));
+function onLine(n) { const U = cur.P.uniq; cur.line = Math.max(0, Math.min(n, U.length - 1)); cur.occ = U[cur.line] ? U[cur.line].i : -1; cur.pass = null; cur.redo = cur.missed = false; }
+const missingLines = () => cur.P.uniq.filter(u => !noteOf(u)).map(u => u.u);
+const question = () => { const U = cur.P.uniq, left = missingLines(); return M.prompt(cur.s, U, cur.P.lines.filter(l => l.x && l.u > -1).map(l => l.u), left.length < U.length ? left : null); };
+function askHTML() { // the two steps that get Claude to explain the whole song; folded away once it has
+  const U = cur.P.uniq, got = U.length - missingLines().length, all = got >= U.length, t = question();
+  const two = '<div class="two"><a class="btn' + (cur.asked ? '' : ' primary') + '" href="' + esc(claudeUrl(t)) + '" target="_blank" rel="noopener" data-act="askAll">1. Ask Claude</a><button class="btn' + (cur.asked ? ' primary' : '') + '" data-act="pasteAll">2. Paste answer</button></div><div id="pasteBox"></div>';
+  if (!got) return '<section class="card ask"><h2>What’s every line saying?</h2><p class="muted small" style="margin-top:4px">1 copies a question with the whole song in it and opens Claude: paste it there. Copy Claude’s answer, come back and press 2.</p>' + two + '</section>';
+  return '<details class="ask"' + (all ? '' : ' open') + '><summary>' + (all ? 'Ask Claude again' : got + ' of ' + U.length + ' lines have a meaning') + '</summary><p class="muted small">' + (all ? 'A new answer takes the place of this one.' : 'Claude stopped part way. 1 asks for the lines still missing.') + '</p>' + two + '</details>';
 }
+function linesHTML() {
+  const P = cur.P, U = P.uniq, i = cur.line, u = U[i], l = lineNow(), N = noteOf(u), arm = tapping(), base = l ? l.i : -i - 1, mine = cur.st.lines[u.key] || '';
+  const chip = (o, j) => { const m = ctxOf(o) || (o.k && mineOf(o.k)) || (o.r ? o.r.short : ''), h = hintOf(o); return '<button class="gl" data-j="' + j + '" data-act="say" data-arg="' + (u.i > -1 ? u.i : -i - 1) + ':' + j + '"><span class="em">' + ((o.r && o.r.emoji) || '') + '</span><b>' + esc(o.w) + '</b>' + (W.isDev(o.w) ? '<span class="rm">' + esc(sayIt(o)) + '</span>' : '') + '<span class="me">' + esc(m || (o.eng ? 'English' : '?')) + '</span>' + (h ? '<span class="q">or ' + esc(h) + '?</span>' : '') + '</button>'; };
+  const timed = U.every(x => x.i < 0 || P.lines[x.i].tapped) && u.i > -1;
+  return '<div class="lead"><span>Line ' + (i + 1) + ' of ' + U.length + (u.times > 1 ? ' <small>sung ' + u.times + ' times</small>' : '') + '</span>' + (l && vid() ? '<button class="btn" data-act="slow" aria-label="Slow" aria-pressed="' + (tube.rate() !== 1) + '">🐢</button><button class="btn' + (arm ? ' primary' : '') + '" id="hearBtn" data-act="hearLine">' + hearSays() + '</button>' : '') + '</div>' +
+    '<div class="gloss" id="gloss">' + u.words.map(chip).join('') + '</div>' + (l ? '<div class="taphelp" id="taphelp"></div>' : '') +
+    (l && l.tapped && vid() && !cur.redo ? '<div class="occ">' + (u.idx.length > 1 ? '<span class="muted small">Check</span>' + u.idx.slice(0, 12).map((x, n) => '<button class="btn" data-act="occ" data-arg="' + x + '" aria-label="Time ' + (n + 1) + ' it’s sung" aria-pressed="' + (x === cur.occ) + '">' + (n + 1) + '</button>').join('') : '') + (ownLine(l) ? '<button class="btn ghost" data-act="retap">Tap it again</button>' : '') + '</div>' : '') +
+    (N ? '<div class="says">' + esc(N.m) + (N.n ? '<p class="muted small">' + esc(N.n) + '</p>' : '') + '</div>' : '') +
+    (timed && i === U.length - 1 ? '<p class="taphelp" style="margin-top:12px">🎤 Every line is timed. <a href="../karaoke/#song=' + esc(cur.s.id) + '">Sing it on the karaoke page</a></p>' : '') +
+    (N ? '' : askHTML()) + '<details' + (mine && !N ? ' open' : '') + '><summary>In my own words' + (mine ? ' ✓' : '') + '</summary><label class="muted small" for="mean" style="display:block;margin-top:8px">What is this line really saying?</label><textarea class="field" id="mean" rows="2" style="margin-top:6px" data-key="' + u.key + '">' + esc(mine) + '</textarea><p class="small">' + askLink('I’m studying the Nepali song “' + cur.s.title + '” by ' + cur.s.artist + '. What is this line saying, and is there an image or saying in it I might miss? “' + u.x + '”', 'Ask Claude about this line') + '</p></details>' + (N ? askHTML() : '') +
+    '<div class="foot stick"><div class="nav" style="margin:0"><button class="btn big" data-act="ln" data-arg="-1"' + (i ? '' : ' disabled') + '>← Back</button>' + (i < U.length - 1 ? '<button class="btn big' + (arm ? '' : ' primary') + '" data-act="ln" data-arg="1">Next →</button>' : '<button class="btn primary big" data-act="done" data-arg="lines">Next: the story</button>') + '</div></div>';
+}
+const hearSays = () => ([1, 3].includes(tube.state()) ? '⏸ Stop' : '🔊 Hear it');
+function makeRoom(slide) { // on a phone: when part of the line (or the word's card) is behind the buttons, the page moves up just enough to show it, as far as the video
+  const box = x => x.getBoundingClientRect(), f = $('#step .foot.stick'), a = $('#step .lead, #step .deck'), b = $('#taphelp') || $('#gloss') || a; if (!f || !a || !cur || !/lines|words/.test(cur.step) || window.innerWidth >= 1000) return;
+  const h = box($('.side')).height, s = box($('#steps')), max = box(a).top - h; let by = Math.min(box(b).bottom - box(f).top - 6, max); if (by > s.top - h + 2) by = Math.min(Math.max(by, s.bottom - h + 2), max); // the steps show whole or not at all
+  if (by > 0) window.scrollTo({ top: window.scrollY + by, behavior: slide && !J.reduced() ? 'smooth' : 'auto' });
+}
+const mouse = () => { try { return window.matchMedia('(hover:hover) and (pointer:fine)').matches; } catch (e) { return false; } };
+function tapHelp() {
+  const l = lineNow(), u = cur.P.uniq[cur.line], p = cur.pass; if (!l || !vid()) return '';
+  if (tapping()) { const nth = u.idx.indexOf(cur.occ), only = cur.occ !== u.i ? ' Just for time ' + (nth + 1) + '.' : '';
+    return !tube.playing() ? 'Press <b>Hear it</b>, then tap each word as it’s sung.' + only : p ? '<b>' + p.at.filter(x => x != null).length + ' of ' + u.words.length + '</b>' : (cur.missed ? 'Missed the end. <b>Here it comes again.</b>' : '<b>Tap each word</b> as you hear it' + (mouse() ? ', or press space.' : '.')) + only; }
+  const n = u.idx.length - 1; return '✓ Words timed' + (n ? ', and copied to ' + (n === 1 ? 'its repeat' : 'its ' + n + ' repeats') : '');
+}
+function tapUI() { // the word boxes and the line under them, kept up to date while a line is tapped in
+  const g = $('#gloss'), h = $('#taphelp'), b = $('#hearBtn'); if (!cur || cur.step !== 'lines' || !g || !h) return; const on = tapping() && tube.playing(), p = cur.pass, t = tapHelp();
+  if (b) b.textContent = hearSays();
+  g.classList.toggle('tapping', on); g.querySelectorAll('.gl').forEach((el, j) => { el.classList.toggle('hit', !!(on && p && p.at[j] != null)); el.classList.toggle('want', on && j === (p ? p.last + 1 : 0)); });
+  if (h.dataset.s !== t) { h.dataset.s = t; h.innerHTML = t; }
+}
+function tapWord(j) { // a word starts now; -1: the next one in the line
+  const l = lineNow(), n = cur.P.uniq[cur.line].words.length, now = Date.now(), t = lyricNow() - LAG * tube.rate() - l.t; let p = cur.pass; if (t < -1.2 || t > endOf(l) - l.t + 0.5) return; // the song is somewhere else
+  if (!p) { p = cur.pass = { at: [], last: -1, when: 0 }; cur.missed = false; } else if (now - p.when < 60 || (j === p.last && now - p.when < 350)) return; // one tap seen twice
+  if (j < 0) j = p.last + 1; if (j <= p.last) p.at.length = j;                                             // back to an earlier word: from there on again
+  p.at[j] = t; p.last = j; p.when = now; if (navigator.vibrate) navigator.vibrate(10);
+  if (j >= n - 1) keepTaps(); else tapUI();
+}
+function keepTaps() { // the last word is in: the line is timed, and every repeat with it
+  const l = lineNow(), p = cur.pass, id = cur.s.id, at = l.words.map(o => (o.to && o.to[0] === cur.line && p.at[o.to[1]] != null ? p.at[o.to[1]] : null)), full = W.fill(at, l.words.map(o => o.w)); if (!full) return;
+  const T = J.mine.taps[id] || (J.mine.taps[id] = {}); T[l.n ? l.key + '@' + l.n : l.key] = full; if (!J.keep('taps')) toast('This browser won’t keep your timing. Turn off private browsing.');
+  cur.pass = null; cur.redo = cur.missed = false; didToday(); shareSoon('times'); refresh(); J.burst(['✨', '🎯'], $('#gloss'), 8, 0.8);
+}
+function restart() { if (!cur) return; if (cur.pass) { cur.missed = true; cur.pass = null; tapUI(); } cur.at = null; }  // the line comes round again: an unfinished go is dropped
+
+/* the answer from Claude: read from the clipboard, or from a box to paste it into where the browser won't allow that */
+const NOT = { song: 'That answer is about another song. Open that song to put it in.', question: 'That’s the question. Paste it into Claude, then copy Claude’s answer.', shape: 'That isn’t Claude’s answer. Copy the whole reply and try again.' };
+function take(text) {
+  const r = M.read(text, cur.P.uniq, cur.s.id); if (r.error) return r.error;
+  const old = notes(), n = r.notes, some = old && r.got < r.of; J.mine.notes[cur.s.id] = { at: new Date().toISOString(), about: n.about || (old && old.about) || '', who: n.who || (old && old.who) || '', lines: Object.assign({}, some ? old.lines : null, n.lines) };
+  if (!J.keep('notes')) toast('This browser won’t keep them. Turn off private browsing.'); cur.asked = false; shareSoon('notes'); didToday(); renderStep();
+  const left = cur.P.uniq.filter(u => !noteOf(u)).length; toast(left ? 'Got it. ' + left + (left === 1 ? ' line is' : ' lines are') + ' still missing: ask again for those.' : 'Every line has its meaning now.'); if (!left) J.burst(['📖', '✨', '🎉'], null, 14, 1.1); return '';
+}
+async function pasteAll() {
+  let t = ''; try { t = await navigator.clipboard.readText(); } catch (e) {} if (!cur) return; const no = t.trim() ? take(t) : 'none'; if (!no) return;
+  if (no !== 'none') toast(NOT[no]); const b = $('#pasteBox'); if (b && !$('#answer')) b.innerHTML = '<label class="sr" for="answer">Claude’s answer</label><textarea class="field" id="answer" rows="3" style="margin-top:10px" placeholder="Paste Claude’s answer here"></textarea>'; const a = $('#answer'); if (a) a.focus();
+}
+
+/* ---------- the story ---------- */
 function storyHTML() {
-  const n = NOTES[cur.s.id], wrote = Object.keys(cur.st.lines).filter(k => cur.st.lines[k]).length, s = cur.s;
+  const s = cur.s, n = NOTES[s.id], N = notes(), U = cur.P.uniq, wrote = U.filter(u => cur.st.lines[u.key]), eng = U.filter(u => { const x = noteOf(u); return x && x.m; });
   return '<label class="say" for="whole" style="display:block">In a few sentences: what is the whole song saying? Who’s singing to whom, and what do they want?</label><textarea class="field" id="whole" rows="4">' + esc(cur.st.say || '') + '</textarea>' +
-    (wrote ? '<details><summary>My lines so far (' + wrote + ')</summary>' + cur.P.uniq.filter(u => cur.st.lines[u.key]).map(u => '<p>' + esc(cur.st.lines[u.key]) + '</p>').join('') + '</details>' : '') +
-    (n ? '<details><summary>Compare: what it’s about</summary><p>' + (n.title ? '<b>“' + esc(n.title) + '”</b> ' : '') + esc(n.gist) + '</p></details>' + '<section class="card"><h2>The song</h2><p style="margin-top:6px">' + esc(n.song) + '</p><h2 style="margin-top:14px">' + esc(n.who || s.artist) + '</h2><p style="margin-top:6px">' + esc(n.artist) + '</p>' +
+    (n || (N && N.about) ? '<details><summary>Compare: what it’s about</summary>' + (n ? '<p>' + (n.title ? '<b>“' + esc(n.title) + '”</b> ' : '') + esc(n.gist) + '</p>' : '') + (N && N.about ? '<p>' + (n ? '<b>Claude, from the words:</b> ' : '') + esc(N.about) + (N.who ? ' <span class="muted">' + esc(N.who) + '</span>' : '') + '</p>' : '') + '</details>' : '') +
+    (eng.length ? '<details><summary>The whole song in English</summary>' + eng.map(u => '<p>' + esc(noteOf(u).m) + '</p>').join('') + '</details>' : askHTML()) +
+    (wrote.length ? '<details><summary>My lines so far (' + wrote.length + ')</summary>' + wrote.map(u => '<p>' + esc(cur.st.lines[u.key]) + '</p>').join('') + '</details>' : '') +
+    (n ? '<section class="card"><h2>The song</h2><p style="margin-top:6px">' + esc(n.song) + '</p><h2 style="margin-top:14px">' + esc(n.who || s.artist) + '</h2><p style="margin-top:6px">' + esc(n.artist) + '</p>' +
       (n.sources && n.sources.length ? '<p class="muted small" style="margin-top:10px">Sources: ' + n.sources.map(([t, u]) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + '</a>').join(' · ') + '</p>' : '') + '</section>'
       : '<section class="card"><h2>The song and the artist</h2><p class="muted" style="margin-top:6px">No notes on this one yet.</p></section>') +
-    '<p style="margin-top:12px">' + askLink('Tell me the story of the Nepali song “' + s.title + '” by ' + s.artist + ': who wrote and sang it, when it came out, what it’s about, the culture behind it, and who the artist is. Please look it up and give your sources.', 'Ask Claude for the full story') + '</p><div class="foot"><button class="btn primary big wide" data-act="done" data-arg="story">Next: by heart</button></div>';
+    '<p style="margin-top:12px">' + askLink('Tell me the story of the Nepali song “' + s.title + '” by ' + s.artist + ': who wrote and sang it, when it came out, what it’s about, the culture behind it, and who the artist is. Please look it up and give your sources.', 'Ask Claude who made it and why') + '</p><div class="foot"><button class="btn primary big wide" data-act="done" data-arg="story">Next: by heart</button></div>';
 }
+
+/* ---------- by heart: tap through the words, or sing and they show themselves ---------- */
 function heartHTML() {
-  const lvl = cur.st.lvl || 0;
-  return '<p class="say">' + ['Sing along with every word.', 'Some words are hidden. Each one shows once it’s been sung.', 'Only the first letter of each word.', 'Nothing to read. Sing it from memory; tap a gap to peek.'][lvl] + '</p><div class="lv">' + LEVELS.map((x, i) => '<button class="btn" data-act="lvl" data-arg="' + i + '" aria-pressed="' + (i === lvl) + '">' + x + '</button>').join('') + '</div>' + lyricsHTML('heart') + heartFoot(lvl);
+  const lvl = lvlOf(cur.st);
+  return '<div class="lv">' + LEVELS.map((x, i) => '<button class="btn" data-act="lvl" data-arg="' + i + '" aria-pressed="' + (i === lvl) + '">' + x + '</button>').join('') + '</div><p class="say">' + ['Sing along with every word.', 'Some words are hidden. Say each one, then tap to check.', 'Say the word from its first letter, then tap to check.', 'Nothing to read. Sing it from memory, or tap to check a word.'][lvl] + '</p>' + togs() + lyricsHTML('heart') + '<div class="foot stick" id="hfoot"></div>';
 }
-const heartFoot = lvl => '<div class="foot stick">' + (lvl < 3 ? '<button class="btn primary big wide" data-act="lvl" data-arg="' + (lvl + 1) + '">Harder: ' + LEVELS[lvl + 1].toLowerCase() + '</button>' : '<div class="two"><button class="btn big" data-act="sang" data-arg="0">Not yet</button><button class="btn primary big" data-act="sang" data-arg="1">I sang it all</button></div>') + '</div>';
+function heartFoot() { // one row: the next word, hide them again, or done
+  const f = $('#hfoot'); if (!f || !cur) return; const lvl = lvlOf(cur.st), left = document.querySelectorAll('#lyr .w.gap').length, some = cur.peeks.size > 0, key = [lvl, left > 0, some].join();
+  if (f.dataset.k === key) return; f.dataset.k = key; const again = some ? '<button class="btn big" data-act="rehide" aria-label="Hide them again">↺</button>' : '', know = '<button class="btn big' + (left ? '' : ' primary') + '" data-act="sang" data-arg="1">I know it</button>';
+  f.innerHTML = !lvl ? '<button class="btn primary big wide" data-act="lvl" data-arg="1">Harder: some gaps</button>' : '<div class="hrow">' + again + (left ? '<button class="btn primary big" data-act="nextw">Next word</button>' + (lvl > 1 ? know : '') : lvl === 1 ? '<button class="btn primary big" data-act="lvl" data-arg="2">Harder: first letters</button>' : '<button class="btn big" data-act="sang" data-arg="0">Not yet</button>' + know) + '</div>';
+}
+function uncover(el) { // a hidden word shows, because it was tapped or has been sung
+  const id = el.closest('.ln').dataset.r, { j, o } = wordAt(el.dataset.arg); cur.peeks.add(id + ':' + j); el.classList.remove('gap', 'hint'); el.classList.add('shown'); el.innerHTML = wordIn(o, lvlOf(cur.st), el.classList.contains('col'), false); el.dataset.act = 'say'; el.removeAttribute('aria-label');
+}
+function peek(el) { uncover(el); const r = el.closest('.ln'); cur.last = r.dataset.r + ':' + wordAt(el.dataset.arg).j; if (!tube.playing()) { document.querySelectorAll('.ln.on').forEach(x => x.classList.toggle('on', x === r)); r.classList.add('on'); } heartFoot(); }
+function nextWord() { // the first hidden word after the last one tapped, or the first there is
+  const all = [...document.querySelectorAll('#lyr .w')], [r, j] = cur.last.split(':'), from = cur.last ? all.findIndex(x => x.closest('.ln').dataset.r === r && wordAt(x.dataset.arg).j === Number(j)) : -1, el = all.slice(from + 1).find(x => x.classList.contains('gap')) || all.find(x => x.classList.contains('gap')); if (!el) return;
+  const was = document.querySelector('.ln.on'); peek(el); const row = el.closest('.ln'); if (row !== was && row.scrollIntoView) row.scrollIntoView({ block: 'center', behavior: J.reduced() ? 'auto' : 'smooth' });
+}
+function hideRow(id) { // a line comes round again: its words hide until they're sung once more
+  let any = false; [...cur.peeks].forEach(k => { if (k.startsWith(id + ':')) { cur.peeks.delete(k); any = true; } }); const el = rowEl(id); if (any && el) { el.outerHTML = lineHTML(rowOf(id), 'heart'); heartFoot(); }
+}
 
 /* ---------- a word's sheet ---------- */
-let sheetK = null;
-function sheet(k, o, lineI) {
-  const r = (o && o.r) || bankOf(k), f = face(k), w = o ? W.bare(o.w) : f.w, form = r && (r.ends.length || ((r.verb || r.given) && W.fold(w) !== W.fold(r.base)));
-  sheetK = k; const parts = form ? '<div class="parts"><span><b>' + esc(r.base) + '</b> ' + esc(mineOf(k) || r.baseMean) + '</span>' + r.ends.map(e => '<span><b>+ ' + esc(e.x) + '</b> ' + esc(e.m) + '</span>').join('') + '</div>' : '';
-  $('#sheet').innerHTML = '<button class="x" data-act="hide" aria-label="Close">✕</button><div class="head"><span class="em">' + (f.emoji || '💬') + '</span><div><div class="nw">' + esc(w) + '</div><div class="muted">' + esc(o && r && r.roman ? r.roman : f.roman) + '</div></div></div>' +
-    (r || f.mean ? '<p class="mean">' + esc(form ? r.mean : f.mean) + '</p>' : mineBox(k)) + parts +
-    '<div class="row" style="margin-top:14px"><button class="btn' + (f.learn ? ' primary' : '') + '" data-act="mark" data-arg="0">' + (f.learn ? '✓ Learning' : 'Learn it') + '</button><button class="btn' + (f.known ? ' primary' : '') + '" data-act="mark" data-arg="1">' + (f.known ? '✓ Known' : 'Know it') + '</button>' + (lineI > -1 && cur ? '<button class="btn" data-act="hear" data-arg="' + lineI + '">🔊 Hear</button>' : '') + '</div>';
+let sheetK = null, sheetArg = '', fixing = false;
+function sheet(k, arg) { // arg: where the word is in this song (line:word); none: a word from the Words tab
+  const o = arg && cur ? wordAt(arg).o : null, f = face(k), w = o ? W.bare(o.w) : f.w, r = o ? o.r : B.look(w) || bankOf(k), ctx = ctxOf(o), own = mineOf(k), mean = own || (r ? r.mean : ''), main = ctx || mean, fam = r ? B.forms(w, r.base) : [], hint = hintOf(o), i = o ? wordAt(arg).i : -1, dev = !o || W.isDev(o.w);
+  if (k !== sheetK || arg !== sheetArg) fixing = !!hint; sheetK = k; sheetArg = arg || '';
+  const ends = r && r.ends.length ? '<div class="parts"><span><b>' + esc(r.base) + '</b> ' + esc(own || r.baseMean) + '</span>' + r.ends.map(e => '<span><b>+ ' + esc(e.x) + '</b> ' + esc(e.m) + '</span>').join('') + '</div>' : r && r.from ? fromHTML(r) : '';
+  const opt = x => { const v = dev ? x.w : x.roman, inside = '<b>' + esc(v) + '</b> ' + (dev ? esc(x.roman) + ' · ' : '') + esc(x.who); return fixing ? '<button data-act="fix" data-arg="' + esc(v) + '"' + (x.on ? ' class="on"' : '') + '>' + inside + '</button>' : '<span' + (x.on ? ' class="on"' : '') + '>' + inside + '</span>'; };
+  $('#sheet').innerHTML = '<button class="x" data-act="hide" aria-label="Close">✕</button><div class="head"><span class="em">' + ((r && r.emoji) || '💬') + '</span><div><div class="nw">' + esc(w) + '</div><div class="muted">' + esc(o ? sayIt(o) : f.roman) + '</div></div></div>' +
+    (main ? '<p class="mean">' + esc(main) + '</p>' + (ctx && mean && ctx.toLowerCase() !== mean.toLowerCase() ? '<p class="muted small">On its own: ' + esc(mean) + '</p>' : '') : mineBox(k, w)) + ends +
+    (fixing ? '<p class="lab">What do you hear there?</p>' + (hint ? '<div class="fam"><button data-act="fix" data-arg="' + esc(hint) + '"><b>' + esc(hint) + '</b> what Claude expected</button></div>' : '') : '') + (fam.length > 1 ? '<div class="fam">' + fam.map(opt).join('') + '</div>' : '') +
+    (fixing ? '<div class="row" style="margin-top:10px;flex-wrap:nowrap"><label class="sr" for="other">Another word</label><input class="field" id="other" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Or type it, like ramri"><button class="btn" data-act="fixType" style="white-space:nowrap">Use it</button></div><p class="muted small" id="otherSay" style="min-height:1.45em;margin-top:4px"></p>' : '') +
+    '<div class="row" style="margin-top:12px"><button class="btn' + (f.learn ? ' primary' : '') + '" data-act="mark" data-arg="0">' + (f.learn ? '✓ Learning' : 'Learn it') + '</button><button class="btn' + (f.known ? ' primary' : '') + '" data-act="mark" data-arg="1">' + (f.known ? '✓ Known' : 'Know it') + '</button>' + (i > -1 && vid() ? '<button class="btn" data-act="hear" data-arg="' + i + '">🔊 Hear</button>' : '') +
+    (o && o.was ? '<button class="btn ghost" data-act="fix" data-arg="">Put back ' + esc(W.bare(o.was)) + '</button>' : '') + (o && !fixing ? '<button class="btn ghost" data-act="fixOn">Sung differently?</button>' : '') + '</div>';
   $('#sheet').hidden = false;
 }
-function hideSheet() { $('#sheet').hidden = true; sheetK = null; }
+function hideSheet() { $('#sheet').hidden = true; sheetK = null; sheetArg = ''; fixing = false; }
+const typed = v => { const t = W.bare(v.trim()), o = wordAt(sheetArg).o; return !t || /\s/.test(t) ? '' : W.isDev(o.w) && !W.isDev(t) ? B.spell(t) : t; }; // one word, in the letters the line is in
+function fixWord(o, w) { // what's really sung there: this word changes in the line and in every repeat of it; '' puts the written one back
+  if (w && W.norm(w) === W.norm(W.bare(o.was || o.w))) w = ''; if (!w && !o.was) { hideSheet(); return; }     // that's what's written already
+  const i = cur.occ, id = cur.s.id, F = J.mine.fixes[id] || (J.mine.fixes[id] = {}), done = J.fixesOf(cur.s); let n = 0;
+  const put = (key, j) => { const f = Object.assign({}, done[key], F[key]); if (w) f[j] = w; else delete f[j]; F[key] = f; };
+  if (!cur.P.lines.length) put(cur.P.uniq[o.to[0]].key, o.to[1]);
+  cur.P.lines.forEach(l => l.words.forEach((p, j) => { if (p === o || (o.to && p.to && p.to[0] === o.to[0] && p.to[1] === o.to[1])) { put(l.key, j); n++; } }));
+  if (!J.keep('fixes')) toast('This browser won’t keep that. Turn off private browsing.'); shareSoon('times'); hideSheet(); const y = window.scrollY; cur.s.P = null; cur.P = prep(cur.s); if (i > -1 && !((cur.P.uniq[cur.line] || {}).idx || []).includes(i)) onLine(cur.P.lines[i].u); renderStep(); window.scrollTo(0, y);
+  toast((w ? 'Changed to ' + w : 'Put back') + (n > 1 ? ', all ' + n + ' times it’s sung.' : '.'));
+}
 
 /* ---------- playing ---------- */
 const lineAt = t => { const L = cur.P.lines; let a = -1; for (let i = 0; i < L.length && L[i].t <= t + 0.08; i++) a = i; return a; };
 function setLoop(i) { if (!cur) return; cur.loop = i; $('#loopBtn').setAttribute('aria-pressed', String(i !== false)); }
-function hear(i) { const l = cur && cur.P.lines[i]; if (!l || !vid()) return; tube.seek(l.t + off() - 0.4); tube.play(); cur.hold = Date.now() + 700; if (cur.step === 'lines') setLoop(i); else cur.stopAt = { i, t: endOf(l) }; }
-const endOf = l => { const w = l.words[l.words.length - 1]; return Math.min(l.end, (w ? w.e : l.end) + 0.5); };
+const leadIn = () => (tapping() ? 0.8 : 0.4);                                                                 // a line to tap along with gets a longer run-up
+function hear(i) { const l = cur && cur.P.lines[i]; if (!l || !vid()) return; cur.pass = null; cur.at = null; tube.seek(l.t + off() - leadIn()); tube.play(); cur.hold = Date.now() + 700; if (cur.step === 'lines') { setLoop(i); tapUI(); makeRoom(true); } else cur.stopAt = { i, t: endOf(l) }; }
+const endOf = l => { const w = l.words[l.words.length - 1], e = w ? w.e : l.end; return tapping() ? Math.min(l.end + 0.3, e + 2.5) : Math.min(l.end, e + 0.5); }; // not timed yet: the end is a guess, so play on a little
+function playPause() { // in Lines: the line on screen, from its start when the song is somewhere else
+  if (!vid()) { toast('This song has no video in Jhapat.'); return; } cur.stopAt = null; const l = cur.step === 'lines' ? lineNow() : null, t = lyricNow(); if (l && !tube.playing() && (t < l.t - 2 || t > l.end + 0.5)) hear(l.i); else tube.toggle();
+}
 function jump(d) { if (!cur || !cur.P.lines.length) return; if (cur.step === 'lines') { moveLine(d); return; } const L = cur.P.lines; let i = lineAt(lyricNow() + (d < 0 ? -1.2 : 0)) + (d > 0 ? 1 : 0); while (L[i] && !L[i].x) i += d; if (L[i]) { cur.stopAt = null; tube.seek(L[i].t + off() - 0.3); } }
-function moveLine(d) { const n = cur.line + d; if (n < 0 || n >= cur.P.uniq.length) return; cur.line = n; const u = cur.P.uniq[n], was = tube.playing(); renderStep(); if (was && u.i > -1) hear(u.i); else if (cur.loop !== false && u.i > -1) setLoop(u.i); }
+function moveLine(d) { const n = cur.line + d; if (n < 0 || n >= cur.P.uniq.length) return; const was = tube.playing(); onLine(n); renderStep(); makeRoom(true); const i = cur.occ; if (was && i > -1) hear(i); else if (cur.loop !== false) setLoop(i > -1 ? i : false); }
 let userScroll = 0; window.addEventListener('wheel', () => { userScroll = Date.now(); }, { passive: true }); window.addEventListener('touchmove', () => { userScroll = Date.now(); }, { passive: true });
+/* where a word being sung is on screen: [row, word], or -1 for a word that isn't part of the line being studied (a हे in front) */
+function place(l, j) { if (every()) return [l.i, j]; for (let k = j; k >= 0; k--) { const to = l.words[k].to; if (to) return k === j ? to : [to[0], -1]; } return [l.u, -1]; }
 function tick() {
   if (cur && tube && cur.P.lines.length) {
     const playing = tube.playing(), t = lyricNow(), L = cur.P.lines, now = Date.now();
     if (playing && now > (cur.hold || 0)) {
-      if (cur.loop !== false && L[cur.loop]) { const l = L[cur.loop]; if (t > endOf(l) || t < l.t - 1.5) { tube.seek(l.t + off() - 0.4); cur.hold = now + 700; } }
+      if (cur.loop !== false && L[cur.loop]) { const l = L[cur.loop]; if (t > endOf(l) || t < l.t - 1.5) { tube.seek(l.t + off() - leadIn()); cur.hold = now + 700; restart(); } }
       else if (cur.stopAt && t > cur.stopAt.t) { cur.stopAt = null; tube.pause(); }
     }
-    const i = t < (L[0] ? L[0].t - 0.1 : 0) ? -1 : lineAt(t);
-    if (cur.step === 'lines') { const u = cur.P.uniq[cur.line]; if (u && L[i] && L[i].key === u.key) L[i].words.forEach((o, j) => { const el = document.querySelector('#gloss [data-j="' + j + '"]'); if (el) el.classList.toggle('now', playing && t >= o.s && t < o.e); }); }
+    const i = t < (L[0] ? L[0].t - 0.1 : 0) ? -1 : lineAt(t), l = i > -1 && L[i].x ? L[i] : null; let sung = -1, last = -1; if (l) l.words.forEach((o, j) => { if (t >= o.s) { last = j; if (t < o.e) sung = j; } });
+    if (cur.step === 'lines') { const to = l && playing && sung > -1 && !tapping() ? l.words[sung].to : null, q = to && to[0] === cur.line ? to[1] : -1; document.querySelectorAll('#gloss .gl').forEach((el, j) => el.classList.toggle('now', j === q)); }
     else if (cur.step === 'listen' || cur.step === 'heart') {
-      if (i !== cur.at) { const a = document.querySelector('.ln.on'); if (a) { a.classList.remove('on'); a.querySelectorAll('.now').forEach(x => x.classList.remove('now')); if (cur.step === 'heart' && playing) a.querySelectorAll('.gap').forEach(uncover); }
-        cur.at = i; const b = document.querySelector('.ln[data-i="' + i + '"]'); if (b) { b.classList.add('on'); if (playing && now - userScroll > 4000 && b.scrollIntoView) b.scrollIntoView({ block: 'center', behavior: J.reduced() ? 'auto' : 'smooth' }); } }
-      const b = document.querySelector('.ln.on'); if (b && L[i]) L[i].words.forEach((o, j) => { const el = b.children[j]; if (!el) return; if (cur.step === 'heart' && playing && t > o.e && el.classList.contains('gap')) uncover(el); el.classList.toggle('now', playing && t >= o.s && t < o.e && !el.classList.contains('gap')); });
+      const heart = cur.step === 'heart', r = l ? place(l, last)[0] : -1, here = i + '>' + r;
+      if (here !== cur.at) { const a = document.querySelector('.ln.on');
+        if (a) { a.classList.remove('on'); a.querySelectorAll('.now').forEach(x => x.classList.remove('now')); if (heart && playing && cur.at !== null) { a.querySelectorAll('.gap').forEach(uncover); heartFoot(); } }
+        cur.at = here; if (heart && playing) hideRow(r); const b = rowEl(r); if (b) { b.classList.add('on'); if (playing && now - userScroll > 4000 && b.scrollIntoView) b.scrollIntoView({ block: 'center', behavior: J.reduced() ? 'auto' : 'smooth' }); } }
+      const b = l && rowEl(r); if (b) { const ws = b.querySelectorAll('.w'), at = sung > -1 ? place(l, sung) : null; if (heart && playing) { let any = false; l.words.forEach((o, j) => { if (t <= o.e) return; const p = place(l, j), el = p[0] === r && ws[p[1]]; if (el && el.classList.contains('gap')) { uncover(el); any = true; } }); if (any) heartFoot(); }
+        ws.forEach((el, j) => el.classList.toggle('now', !!(playing && at && at[0] === r && at[1] === j && !el.classList.contains('gap')))); }
     }
   }
   requestAnimationFrame(tick);
 }
-function uncover(el) { const [i, j] = el.dataset.arg.split(':').map(Number), o = cur.P.lines[i].words[j]; el.classList.remove('gap', 'hint'); el.classList.add('shown'); el.textContent = o.w; el.dataset.act = 'say'; el.removeAttribute('aria-label'); }
 
 /* ---------- words the bank is missing ---------- */
 async function scan() {
@@ -421,12 +609,13 @@ async function scan() {
   for (let i = 0; i < ids.length; i += 40) { const r = await J.getJson(J.REST + 'songs?id=in.(' + ids.slice(i, i + 40).join(',') + ')&select=id,title,lines', { apikey: J.KEY }, 20000); if (r) rows.push(...r); }
   if (!rows.length) { toast('Couldn’t reach Jhapat’s database.'); return; }
   const n = new Map(); let all = 0, got = 0;
-  rows.forEach(r => (r.lines || []).forEach(l => { const dev = W.isDev(l.x); W.tokens(l.x).forEach(w => { const b = W.bare(w); if (!/\p{L}/u.test(b) || (dev && !W.isDev(b))) return; all++; if (B.look(b, dev)) { got++; return; } const k = W.norm(b), o = n.get(k) || { w: b, n: 0, songs: new Set() }; o.n++; o.songs.add(r.title); n.set(k, o); }); }));
+  rows.forEach(r => (r.lines || []).forEach(l => { const abc = W.abc(l.x); W.tokens(l.x).forEach(w => { const b = W.bare(w); if (!/\p{L}/u.test(b)) return; if (B.look(b, abc)) { all++; got++; return; } if (!W.isDev(b) && (abc || W.isEng(b))) return; all++; const k = W.norm(b), o = n.get(k) || { w: b, n: 0, songs: new Set() }; o.n++; o.songs.add(r.title); n.set(k, o); }); }));
   missing = { cover: all ? Math.floor(got / all * 1000) / 10 : 0, list: [...n.values()].sort((a, b) => b.n - a.n) }; render();
 }
 const missingText = () => 'Words sung in the songs on my list that Jhapat’s word bank (lib/words.txt) doesn’t have yet, most sung first, with how often and in which song. Add each one to lib/words.txt (its dictionary form, roman spelling, English meaning and an emoji where one fits), then run npm test.\n\n' + missing.list.map(o => o.w + ' · ' + o.n + ' · ' + [...o.songs].slice(0, 2).join(', ')).join('\n') +
   (Object.keys(S.words).some(mineOf) ? '\n\nMeanings I wrote in myself:\n' + Object.keys(S.words).filter(mineOf).map(k => k + ' = ' + mineOf(k)).join('\n') : '');
-async function copy(t, ok) { try { await navigator.clipboard.writeText(t); toast(ok); } catch (e) { toast('Copying is blocked in this browser.'); } }
+function copyNow(t) { const x = document.createElement('textarea'), was = document.activeElement; x.value = t; x.setAttribute('readonly', ''); x.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(x); let ok = false; try { x.select(); x.setSelectionRange(0, t.length); ok = document.execCommand('copy'); } catch (e) {} x.remove(); if (was && was.focus) was.focus({ preventScroll: true }); return ok; }
+async function copy(t, ok) { if (copyNow(t)) { toast(ok); return; } try { await navigator.clipboard.writeText(t); toast(ok); } catch (e) { toast('Copying is blocked in this browser.'); } } // straight away, so opening Claude right after doesn't get in its way
 
 /* ---------- taps ---------- */
 document.addEventListener('click', e => {
@@ -449,45 +638,68 @@ document.addEventListener('click', e => {
     case 'scan': scan(); break;
     case 'copyMissing': copy(missingText(), 'Copied. Paste it to Claude Code in the Jhapat folder.'); break;
     case 'ask': copy(arg, 'The question is copied too. If Claude opens empty, paste it in.'); break;
-    case 'copyAll': copy(JSON.stringify(S), 'Copied. Paste it into this page on the other device.'); break;
+    case 'copyAll': copy(JSON.stringify(Object.assign({}, S, { hand: J.mine })), 'Copied. Paste it into this page on the other device.'); break;
     case 'putAll': putAll($('#paste').value); break;
     case 'step': setStep(arg); break;
     case 'done': finish(arg); break;
-    case 'play': if (!vid()) { toast('This song has no video in Jhapat.'); break; } cur.stopAt = null; tube.toggle(); break;
+    case 'play': playPause(); break;
+    case 'hearLine': if ([1, 3].includes(tube.state())) tube.pause(); else hear(cur.occ); break;
     case 'prev': jump(-1); break;
     case 'next': jump(1); break;
-    case 'slow': { const r = tube.rate() === 1 ? 0.75 : 1; tube.rate(r); b.setAttribute('aria-pressed', String(r !== 1)); break; }
-    case 'loop': if (cur.loop !== false) setLoop(false); else { const i = cur.step === 'lines' ? cur.P.uniq[cur.line].i : lineAt(lyricNow()); if (cur.P.lines[i] && cur.P.lines[i].x) hearLoop(i); } break;
-    case 'roman': S.roman = !S.roman; save(); renderStep(); break;
+    case 'slow': { const r = tube.rate() === 1 ? 0.75 : 1; tube.rate(r); document.querySelectorAll('[data-act="slow"]').forEach(x => x.setAttribute('aria-pressed', String(r !== 1))); break; }
+    case 'loop': if (cur.loop !== false) setLoop(false); else { const i = cur.step === 'lines' ? cur.occ : lineAt(lyricNow()); if (cur.P.lines[i] && cur.P.lines[i].x) hearLoop(i); } break;
+    case 'tog': S[arg] = !S[arg]; if (arg === 'rep') { cur.peeks = new Set(); cur.last = ''; } save(); renderStep(); break;
+    case 'askOpen': cur.askOpen = !cur.askOpen; renderStep(); break;
+    case 'askAll': cur.asked = true; copy(question(), 'Copied. Paste it into Claude, then copy its answer and come back.'); b.classList.remove('primary'); b.parentNode.lastChild.classList.add('primary'); break; // the link opens Claude itself
+    case 'pasteAll': pasteAll(); break;
+    case 'occ': cur.occ = Number(arg); cur.pass = null; cur.redo = cur.missed = false; renderStep(); hear(cur.occ); break;
+    case 'retap': cur.redo = true; cur.pass = null; renderStep(); hear(cur.occ); break;
+    case 'fixOn': fixing = true; sheet(sheetK, sheetArg); break;
+    case 'fix': fixWord(wordAt(sheetArg).o, arg); break;
+    case 'fixType': { const v = typed($('#other').value); if (v) fixWord(wordAt(sheetArg).o, v); else toast('Type the one word you hear.'); break; }
+    case 'nextw': nextWord(); break;
+    case 'rehide': cur.peeks = new Set(); cur.last = ''; renderStep(); window.scrollTo(0, 0); break;
     case 'deckOff': cur.deck = -1; renderStep(); break;
     case 'deckOn': cur.deck = 0; renderStep(); break;
-    case 'judge': { const x = toJudge(cur.P)[0]; if (x) judge(x.k, arg === '1'); didToday(); if (!toJudge(cur.P).length) cur.deck = -1; renderStep(); break; }
-    case 'mark': { const k = sheetK; judge(k, arg === '1'); toast(arg === '1' ? 'Marked known.' : 'It’ll be in tomorrow’s quiz.'); hideSheet(); if (cur) { if (cur.step === 'words') renderStep(); else document.querySelectorAll('.ln .w:not(.gap)').forEach(el => { const [i, j] = el.dataset.arg.split(':').map(Number), o = cur.P.lines[i].words[j]; el.classList.toggle('learn', !!(S.words[o.k] && S.words[o.k].due)); }); } else render(); break; }
-    case 'word': sheet(arg, null, cur ? (cur.P.words.find(x => x.k === arg) || { i: -1 }).i : -1); break;
-    case 'say': { const [i, j] = arg.split(':').map(Number), u = cur.P.uniq[cur.line], o = i > -1 ? cur.P.lines[i].words[j] : { w: W.tokens(u.x)[j], r: B.look(W.tokens(u.x)[j], u.dev) }; const k = o.k || (o.r && o.r.base) || W.norm(o.w); if (o.eng || !k) { toast('That one’s English.'); break; } sheet(k, o, cur.step === 'lines' ? -1 : i); break; }
-    case 'peek': uncover(b); cur.peeks.add(arg); break;
-    case 'hear': hear(Number(arg)); break;
+    case 'judge': { const x = toJudge(cur.P)[0], f = x && faceIn(x); if (x) judge(x.k, arg === '1', f.w, f.ctx); didToday(); if (!toJudge(cur.P).length) cur.deck = -1; renderStep(); makeRoom(); break; }
+    case 'mark': { const k = sheetK, o = sheetArg && cur ? wordAt(sheetArg).o : null; judge(k, arg === '1', o ? W.bare(o.w) : '', ctxOf(o)); toast(arg === '1' ? 'Marked known.' : 'It’ll be in tomorrow’s quiz.'); hideSheet();
+      if (!cur) render(); else if (cur.step === 'words') renderStep(); else document.querySelectorAll('.ln .w:not(.gap)').forEach(el => { const x = wordAt(el.dataset.arg).o; el.classList.toggle('learn', !!(S.words[x.k] && S.words[x.k].due)); }); break; }
+    case 'word': sheet(arg, ''); break;
+    case 'say': { if (cur.ate && Date.now() - cur.ate < 700) break; const o = wordAt(arg).o, k = o.k || W.norm(W.bare(o.w)); if (o.eng || !k) { toast('That one’s English.'); break; } sheet(k, arg); break; } // ate: that touch was a tap in time with the song
+    case 'peek': peek(b); break;
+    case 'hear': b.blur(); hear(Number(arg)); break;
     case 'ln': moveLine(Number(arg)); break;
-    case 'lvl': cur.st.lvl = Number(arg); cur.peeks = new Set(); save(); renderStep(); if (cur.P.lines[0]) tube.seek(cur.P.lines[0].t + off() - 4); window.scrollTo(0, 0); break;
+    case 'lvl': cur.st.lvl = Number(arg); cur.peeks = new Set(); cur.last = ''; cur.stopAt = null; save(); renderStep(); if (cur.P.lines[0]) tube.seek(cur.P.lines[0].t + off() - 4); window.scrollTo(0, 0); break;
     case 'sang': if (arg === '1') { if (cur.st.done) { cur.st.n = (cur.st.n || 0) + 1; cur.st.due = plus(today(), AGAIN[Math.min(cur.st.n, AGAIN.length - 1)]); didToday(); J.burst(['🎉', '🎶', '✨'], b, 16, 1.2); toast('Still by heart. Next check on ' + nice(cur.st.due) + '.'); location.hash = '#today'; } else finish('heart'); }
-      else { cur.st.lvl = 1; if (cur.st.done) { cur.st.due = plus(today(), 1); } cur.peeks = new Set(); didToday(); renderStep(); window.scrollTo(0, 0); toast('Back to some gaps. You’ll get it.'); } break;
+      else { cur.st.lvl = Math.max(1, lvlOf(cur.st) - 1); if (cur.st.done) { cur.st.due = plus(today(), 1); } cur.peeks = new Set(); cur.last = ''; didToday(); renderStep(); window.scrollTo(0, 0); toast('Back to ' + LEVELS[cur.st.lvl].toLowerCase() + '. You’ll get it.'); } break;
     case 'hide': hideSheet(); break;
   }
 });
+/* tapping along: on touch, not on release, so the time is right */
+document.addEventListener('pointerdown', e => { if (!tapping() || !tube.playing() || e.button > 0 || !e.target.closest('#gloss')) return; const g = e.target.closest('.gl'); cur.ate = Date.now(); tapWord(g ? Number(g.dataset.j) : -1); });
 function hearLoop(i) { hear(i); cur.stopAt = null; setLoop(i); }
 function putAll(t) { let o = null; try { o = JSON.parse(t); } catch (e) {} if (!o || !o.songs || !o.words || !o.days) { toast('That isn’t copied progress from this page.'); return; }
   for (const id in o.songs) { const a = S.songs[id], b = o.songs[id]; if (!a || Object.keys(b.steps || {}).length >= Object.keys(a.steps || {}).length) S.songs[id] = Object.assign({}, a, b, { lines: Object.assign({}, a && a.lines, b.lines) }); } // the further-along copy of each song wins; lines from both are kept
   for (const k in o.words) if (!S.words[k] || (o.words[k].b || 0) >= (S.words[k].b || 0)) S.words[k] = o.words[k];
+  const H = o.hand || {}; for (const k of ['taps', 'fixes']) for (const id in H[k] || {}) J.mine[k][id] = Object.assign({}, H[k][id], J.mine[k][id]); // timing, words put right and meanings: what's here already stays, the newer answer wins
+  for (const id in H.notes || {}) { const a = J.mine.notes[id], b = H.notes[id]; if (!a || (b.at || '') > (a.at || '')) J.mine.notes[id] = b; } Object.keys(J.mine).forEach(J.keep);
   Object.assign(S.days, o.days); if (o.pick) S.pick = o.pick; save(); render(); toast('Your progress is here now.'); }
 let typeT = null;
 document.addEventListener('input', e => { const el = e.target, v = el.value;
   if (el.id === 'q') { q = v; shown = 40; $('#songlist').innerHTML = songList(J.find(scope === 'list' ? listSongs() : CAT.songs, q)); }
   else if (el.id === 'wq') { wq = v; const ks = Object.keys(S.words).filter(k => S.words[k].k || S.words[k].due).map(face).filter(f => [f.w, f.roman, f.mean].some(x => x.toLowerCase().includes(wq.toLowerCase()))); $('#wordlist').innerHTML = wordRows(ks) || '<p class="empty">No word like that yet.</p>'; }
   else if (el.id === 'mean' && cur) { cur.st.lines[el.dataset.key] = v; later(); } else if (el.id === 'whole' && cur) { cur.st.say = v; later(); }
+  else if (el.id === 'answer' && cur) { if (v.trim().length > 30 && (e.inputType === 'insertFromPaste' || /\}\s*(```)?\s*$/.test(v))) { const no = take(v); if (no) toast(NOT[no]); } }
+  else if (el.id === 'other') { const t = typed(v), r = t && B.look(t); $('#otherSay').textContent = t ? t + ' · ' + (r ? r.roman + ' · ' + r.mean : W.roman(t)) : ''; }
   else if (el.id === 'mine') { const k = el.dataset.k; S.words[k] = Object.assign(S.words[k] || {}, { mine: v.trim() }); if (!v.trim()) delete S.words[k].mine; later(); } });
 const later = () => { clearTimeout(typeT); typeT = setTimeout(save, 350); };
 window.addEventListener('pagehide', save); document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
-document.addEventListener('keydown', e => { if (/INPUT|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'Escape') hideSheet(); if (!cur) return; if (e.key === ' ' && e.target.tagName !== 'BUTTON') { e.preventDefault(); tube.toggle(); } else if (e.key === 'ArrowLeft') jump(-1); else if (e.key === 'ArrowRight') jump(1); });
+document.addEventListener('keydown', e => {
+  if (/INPUT|TEXTAREA/.test(e.target.tagName)) { if (e.key === 'Enter' && e.target.id === 'other') $('[data-act="fixType"]').click(); return; } if (e.key === 'Escape') hideSheet(); if (!cur || !$('#sheet').hidden) return;
+  if (e.key === ' ' && tapping() && tube.playing()) { e.preventDefault(); if (!e.repeat) tapWord(-1); }                          // space taps the next word in, or shows the next hidden one, or plays
+  else if (e.key === ' ' && e.target.tagName !== 'BUTTON' && e.target.tagName !== 'SUMMARY') { e.preventDefault(); if (cur.step === 'heart' && !tube.playing() && document.querySelector('#lyr .w.gap')) nextWord(); else playPause(); }
+  else if (e.key === 'ArrowLeft') jump(-1); else if (e.key === 'ArrowRight') jump(1);
+});
 
 /* ---------- start ---------- */
 function go() {

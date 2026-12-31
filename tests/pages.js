@@ -22,7 +22,7 @@ function open(page, opts) {
       if (opts.now) win.__now = opts.now; if (opts.sb) win.__fakeSb = opts.sb; if (opts.store) for (const k in opts.store) win.localStorage.setItem(k, opts.store[k]);
       if (opts.ua) Object.defineProperty(win.navigator, 'userAgent', { value: opts.ua, configurable: true });
       win.scrollTo = () => {}; win.HTMLElement.prototype.scrollIntoView = function () { yt.scrolled = this; }; win.matchMedia = () => ({ matches: !!opts.still });
-      win.navigator.clipboard = { writeText: async t => { db.copied = t; } };
+      win.navigator.clipboard = { writeText: async t => { db.copied = t; }, readText: async () => { if (db.clip == null) throw new Error('not allowed'); return db.clip; } };
       win.fetch = async url => { db.log.push(url); const j = d => ({ ok: true, status: 200, json: async () => d, text: async () => d });
         if (/words\.txt/.test(url)) return j(rd('lib/words.txt')); if (/notes\.json/.test(url)) return j(JSON.parse(opts.notes || '{}')); if (/version\.json/.test(url)) return j({ v: opts.ver || 0 });
         if (/catalog\.json/.test(url)) return j(cat); if (db.down) throw new Error('offline');
@@ -33,11 +33,19 @@ function open(page, opts) {
         this.cueVideoById = a => { yt.vid = a.videoId; yt.t = a.startSeconds || 0; yt.set(5); }; this.loadVideoById = a => { yt.vid = a.videoId; yt.t = a.startSeconds || 0; yt.loads.push(a.videoId); yt.set(opts.blocked ? -1 : 1); };
         this.getVideoData = () => ({ video_id: yt.vid }); this.getCurrentTime = () => yt.t; this.getDuration = () => yt.dur; this.getPlayerState = () => yt.st;
         this.playVideo = () => { if (!opts.blocked) yt.set(1); }; this.pauseVideo = () => yt.set(2); this.seekTo = t => { yt.t = t; yt.seeks.push(t); }; this.setPlaybackRate = r => { yt.rate = r; };
-        setTimeout(() => o.events.onReady({}), 0); } };
+        setTimeout(() => { yt.ready = true; o.events.onReady({}); }, 0); } };
     } });
   const w = dom.window, d = w.document;
   const click = sel => { const el = typeof sel === 'string' ? d.querySelector(sel) : sel; if (!el) throw new Error('missing ' + sel); el.dispatchEvent(new w.MouseEvent('click', { bubbles: true })); };
   const type = (sel, v) => { const el = d.querySelector(sel); el.value = v; el.dispatchEvent(new w.Event('input', { bubbles: true })); };
-  return { w, d, yt, db, click, type, sleep, text: () => d.body.textContent };
+  const text = () => [...d.body.children].filter(x => x.tagName !== 'SCRIPT').map(x => x.textContent).join(' '); // what's on the page, not its code
+  const until = async (fn, ms) => { const t0 = Date.now(); while (!fn()) { if (Date.now() - t0 > (ms || 6000)) return false; await sleep(8); } return true; };
+  const busy = () => { const v = d.querySelector('#songview:not([hidden]) #step, #show:not([hidden]) #lines') || d.querySelector('#view, #songs'); return !v || !v.textContent.trim() || /^Getting /.test(v.textContent.trim()); };
+  const up = async () => { await until(() => !busy() && (!/^#song=/.test(w.location.hash) || yt.ready)); await sleep(25); }; // the part on screen has loaded, however busy the computer is
+  return { w, d, yt, db, click, type, sleep, until, up, text };
 }
-module.exports = { open, makeDb, sleep, rd, ROOT };
+/* The database for someone signed in at the studio: tables = { word_times: { songId: row }, song_notes: {…} }; error answers every call with that error. */
+const sbOf = (signedIn, tables, error) => ({ auth: { getSession: async () => ({ data: { session: signedIn ? { user: { id: 'u1' } } : null } }) }, from: t => ({
+  select: () => ({ eq: (c, id) => ({ maybeSingle: async () => (error ? { error } : { data: (tables[t] || {})[id] || null, error: null }) }) }),
+  upsert: async row => { if (error) return { error }; (tables[t] = tables[t] || {})[row.song_id] = row; return { error: null }; } }) });
+module.exports = { open, makeDb, sbOf, sleep, rd, ROOT };

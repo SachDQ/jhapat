@@ -3,7 +3,7 @@
   "private": true,
   "description": "Jhapat party player and tagging studio. No build step; this file only holds the test setup.",
   "scripts": {
-    "test": "node tests/player.test.js && node tests/studio.test.js && node tests/seo.test.js && node tests/words.test.js && node tests/study.test.js && node tests/karaoke.test.js",
+    "test": "node scripts/test.mjs",
     "bump": "node scripts/bump.js",
     "seo": "node scripts/build-seo.mjs",
     "words": "node scripts/missing-words.mjs"

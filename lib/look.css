@@ -69,6 +69,7 @@ textarea.field{resize:vertical;line-height:1.45}
 .parts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .parts span{background:var(--raise);border-radius:10px;padding:5px 10px;font-size:15px}
 .parts b{color:var(--gold)}
+.from{margin-top:4px;color:var(--muted)} .from b{color:var(--ink)}
 
 #toast{position:fixed;z-index:60;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,24px);opacity:0;pointer-events:none;max-width:min(92vw,440px);
   background:var(--ink);color:var(--bg);font-weight:700;border-radius:14px;padding:11px 16px;transition:opacity .2s,transform .2s;text-align:center}

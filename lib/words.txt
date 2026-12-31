@@ -23,7 +23,7 @@
 हाम्रै | hamrai | our very own | 👫 | = हाम्रो
 तिमी/तिमि | timi | you | 🫵
 तिमीलाई/तिम्लाई/तिमलाई | timilai/timlai | you, to you | 🫵 | = तिमी
-तिमीले/तिम्ले | timile/timle | you (did it) | 🫵 | = तिमी
+तिमीले/तिम्ले/तिमले | timile/timle | you (did it) | 🫵 | = तिमी
 तिम्रो | timro | your, yours | 🫵
 तिम्रै | timrai | only yours, your very own | 🫵 | = तिम्रो
 तँ | ta | you (very close, or rough) | 👉
@@ -57,6 +57,9 @@
 आफ्नै | aafnai | one's very own | 🫶 | = आफ्नो
 आफैं/आफै | aafai | by oneself | 🪞
 आफन्त | aafanta | relatives, one's own people | 👪
+हाम्लाई/हाम्लाइ/हामीलाई | hamlai/hamilai | us, to us | 👫 | = हामी
+उसै | usai | him, her (that very one) | 👤 | = ऊ
+तैँ/तैं | tai | you yourself (very close, or rough) | 👉 | = तँ
 
 # ---------- this, that, who, where ----------
 यो | yo | this | 👇
@@ -90,7 +93,7 @@
 कसैको | kasaiko | someone's, anyone's | 👤
 कसैलाई/कसैलाइ | kasailai | someone, to anyone | 👤
 कसैले | kasaile | someone (did it), anyone | 👤
-कोही/कोहि | kohi | someone, anyone | 👤
+कोही/कोहि/कोइ | kohi | someone, anyone | 👤
 जसको | jasko | the one whose
 जसले | jasle | the one who (did it)
 जसलाई | jaslai | the one whom
@@ -99,7 +102,7 @@
 केको | keko | of what, what for | ❓
 केले | kele | with what, why | ❓
 किन | kina | why | 🤷
-कहाँ/काँ | kaha/kahaa | where | 📍
+कहाँ/काँ/काँहा | kaha/kaa/kaaha | where | 📍
 कता | kata | which way, where to | 🧭
 कतै | katai | somewhere, anywhere; what if | 🧭
 कति | kati | how much, how many; so much | 🔢
@@ -114,7 +117,7 @@
 जता | jata | whichever way | 🧭
 जतासुकै | jatasukai | wherever, everywhere | 🧭
 जताततै | jatatatai | everywhere | 🌍
-जहिले | jahile | whenever | 🕰️
+जहिले/जैले | jahile | whenever | 🕰️
 जहिल्यै | jahilyai | always, every time | ♾️
 जब | jaba | when
 तब | taba | then
@@ -146,6 +149,16 @@
 अरू/अरु | aru | others, other, more | 👥
 अर्को | arko | another, the other | ➕
 अर्कै | arkai | a different one, someone else | ➕ | = अर्को
+सो | so | that, the same | 👉
+यसो | yaso | like this; just a little | 👌
+कल्ले | kalle | who (did it)? (said for कसले) | ❓
+इत्ती | itti | this little | 🤏
+जेजति | jejati | whatever there is |
+कसै | kasai | someone, anyone | 👤
+जुनै | junai | whichever | ❓ | = जुन
+कहीँ/कहिँ/कहीं | kahi/kahi/kahin | somewhere; (with a no) nowhere | 📍
+यस्तरी/एसरी | yastari/esari | like this, this way | 👌
+जिनको | jinko | whose (respectful) | 👤
 
 # ---------- small joining words ----------
 र | ra | and | ➕
@@ -204,7 +217,7 @@
 धेरै | dherai | a lot, many, very | 📚
 थोरै | thorai | a little, few | 🤏
 थोडा | thoda | a little | 🤏
-अलि | ali | a little | 🤏
+अलि/अल्लि | ali | a little | 🤏
 अलिकति | alikati | a little bit | 🤏
 साह्रै/सारै/साह्रे | sahrai/sarai | very, terribly
 असाध्यै | asadhyai | extremely
@@ -228,7 +241,7 @@
 बाहेक | bahek | except
 समेत | samet | even, including
 सहित | sahit | along with
-भरी/भरि | bhari | full of, all over, throughout | 🫙
+भरी/भरि/भोरी | bhari | full of, all over, throughout | 🫙
 भर | bhar | all through; trust, support
 जसो | jaso | as, however
 कसो | kaso | how
@@ -237,6 +250,20 @@
 चाहिं/चाहीं/चाहि | chahi | (points out) that one | 👆
 पो | po | (stress) actually, it's that
 क्यारे | kyare | I suppose, probably | 🤔
+अनुसार | anusar | according to |
+पट्टि/पट्टी | patti | side, towards | ↔️
+पटक्क/पटक्कै | patakka/patakkai | (not) at all | 🙅
+बित्तिकै | bittikai | as soon as | ⏱️
+अचाक्ली | achakli | far too much | ⬆️
+चौपट्ट/चौपट्टै | chaupatta | terribly, really very | ⬆️
+बिस्तारबिस्तार |  | bit by bit | 🐢
+सुकै | sukai | -ever (जतिसुकै: however much) | ♾️
+औ | au | and |
+बडो | bado | very, really | ⬆️
+बेसरी | besari | badly, ever so much | ⬆️
+प्राय | praya | mostly, often | 🔁
+सकेजति/सकेसम्म | sakejati/sakesamma | as much as one can | 💪 | = सक्नु
+चाहिएजति/चाहिनेजति | chahiejati/chahinejati | as much as is needed | 👌 | = चाहिनु
 
 # ---------- to be ----------
 हुनु | hunu | to be, to happen |  | v भ हो
@@ -301,12 +328,26 @@
 नभई/नभइ | nabhai | without being, unless | 🙅
 नभए | nabhae | if not | 🙅
 नभएको | nabhaeko | that isn't, that doesn't have | 🙅
+भाछु | bhachhu | I have become (said for भएछु) |  | = हुनु
+भाछौ/भाछ्यौ | bhachhau | you have become |  | = हुनु
+भाछ/भाछन् | bhachha | it has happened, it has become (said for भएछ) |  | = हुनु
+भाछैन/भाछैनन् | bhachhaina | it hasn’t happened |  | = हुनु
+भाथ्यो/भाथे/भाथें | bhathyo | it had happened, it had become |  | = हुनु
+भा | bha | became, happened (said for भए, भएको) |  | = हुनु
+भाक्या/भाक्यौ | bhakya | that’s how it is (said for भएको) |  | = हुनु
+रहेछौ/रैछौ/रहेछ्यौ/रैछ्यौ | rahechhau/raichhau | it turns out you are | 💡
+रहेछु/रैछु | rahechhu/raichhu | it turns out I am | 💡
+रैन/रहेन/रहेनन् | raina/rahena | is no more, didn’t stay | 🕳️ | = रहनु
+भाछौँ/भाछौं | bhachhau | we have become |  | = हुनु
+भएजति/भाजति | bhaejati/bhajati | all there is | 🧺 | = हुनु
+छँदै | chhadai | while it lasts, already there | ⏳ | = हुनु
+भइगो/भैगो/भयिगो | bhaigo | never mind, that’s enough | 🤚 | = हुनु
 
 # ---------- calls and fillers ----------
 ए | e | hey | 📣
 हे | he | hey, oh | 📣
 ओ | o | oh | 📣
-ओइ/ओई/ओय | oi | hey you | 📣
+ओइ/ओई/ओय/ओए/ओऐ | oi | hey you | 📣
 अरे | are | hey, oh | 📣
 आहा/अहा | aaha | how lovely! | 🤩
 ओहो | oho | oh wow | 😮
@@ -325,6 +366,30 @@
 स्वागत | swagat | welcome | 🤗
 चुप | chup | quiet, silent | 🤫
 बस | basa | sit!, stay; enough; bus | 🪑
+हा/हाहा/हाहाहा | ha | ha! (a sung sound) | 🎶
+आ/आआ | aa | ah (a sung sound) | 🎶
+होइ/होई/ओहोइ/ओहोई/होए | hoi/ohoi | hey! (a sung call) | 📣
+हाइ/हाई | hai | oh! (a sung sound) | 🎶
+लै/लैलै/लैलैलै | lai | lai (a sung sound) | 🎶
+लहै/लहैलहै | lahai | lahai (a sung sound) | 🎶
+लैबरी/लैबरि | laibari | laibari (a sung refrain) | 🎶
+रिमै/रिमाई | rimai | rimai (a sung refrain) | 🎶
+बरिलै/बरिलाई | barilai | barilai (a sung refrain) | 🎶
+च्यैट/च्यै/च्यैच्यै | chyait/chyai | chyait (a sung sound) | 🎶
+झ्याइँ/झ्याईँ | jhyai | clash! (a sung sound, like cymbals) | 🥁
+स | sa | sa (a sung call from Karnali) | 📣
+नाइँ/नाईँ/नाई | nai | no! no way! | 🙅
+लु/लुलु | lu | okay then (said for लौ) | 👍
+लौन | launa | please, do something! | 🙏
+रामा | rama | oh my! (a sung cry) | 😮
+नारन | naran | oh my! (a sung cry) | 😮
+हुर्र/हुरर/हुर्रर | hurra | whoosh! | 💨
+उफ्फ/उफ | uph | phew! ugh! | 😮‍💨
+ना | na | no (a sung sound) | 🎶
+कु/कू/कुकू | ku/kuku | coo (a cuckoo’s call) | 🐦
+कुन्नि/कुन्नी/कुनि/कुनी | kunni/kunni/kuni/kuni | who knows | 🤷
+आहोइ/आहोई | aahoi | hey ho! (a sung call) | 📣
+हेई/हेइ | hei | hey! | 📣
 
 # ---------- time ----------
 आज | aaja | today | 📅
@@ -332,7 +397,7 @@
 हिजो | hijo | yesterday | 📅
 पर्सि/पर्सी | parsi | the day after tomorrow | 📅
 अस्ति/अस्ती | asti | the other day, the day before yesterday | 📅
-आजकल/आजकाल | aajakal | these days | 📅
+आजकल/आजकाल | aajakal/aajkal | these days | 📅
 अब/अव | aba | now, from now on | ⏳
 अहिले/ऐले | ahile/aile | right now | ⏱️
 भर्खर/भर्खरै | bharkhar | just now, recently | ⏱️
@@ -340,7 +405,7 @@
 पछि/पछी | pachhi | after, later | ⏩
 पहिला/पहिले/पैले/पैला | pahila/pahile | first, before | 🥇
 पहिलो/पैलो | pahilo | first | 🥇
-पहिल्यै | pahilyai | already, long before | ⏪
+पहिल्यै/पहिलै | pahilyai | already, long before | ⏪
 समय | samaya | time | ⌚
 बेला | bela | time, moment, when | ⌚
 घडी | ghadi | clock, watch; a moment | 🕰️
@@ -372,8 +437,8 @@
 रात | raat | night | 🌃
 राति/राती | rati | at night | 🌃 | = रात
 रातभर | raatbhar | all night | 🌃
-रातदिन/दिनरात | raatdin/dinraat | day and night | 🌗
-मध्यरात | madhyaraat | midnight | 🕛
+रातदिन/दिनरात/रातैदिन/दिनराता | raatdin/dinraat | day and night | 🌗
+मध्यरात/आधारात | madhyaraat | midnight | 🕛
 हप्ता | hapta | week | 🗓️
 महिना/मैना | mahina | month; (मैना) myna bird | 🗓️
 साल | saal | year; sal tree | 🗓️
@@ -384,7 +449,7 @@
 उमेर | umer | age | 🎂
 बैंस/बैस/वैश/बैँश/बैंश | bais | the bloom of youth | 🌸
 जवानी | jawani | youth | 🌸
-जोवन/जोबन/यौवन | jowan | youth, prime of life | 🌸
+जोवन/जोबन/यौवन/जोबान/जवँन/जोवान | jowan | youth, prime of life | 🌸
 बाल्यकाल | balyakal | childhood | 🧒
 बालापन | balapan | childhood | 🧒
 बुढेसकाल/बुढ्यौली | budheskal | old age | 👵
@@ -431,6 +496,29 @@
 हतार | hataar | hurry | 🏃
 अचानक | achanak | suddenly | 💥
 एकाएक | ekaek | all of a sudden | 💥
+आजभोलि/आजभोली | aajabholi | these days | 📅
+एकदिन | ekdin | one day | 📅
+एकबार | ekbar | once, one time | ☝️
+बिहानै | bihanai | early in the morning | 🌅
+वर्षदिन/बर्षदिन | barsadin | a whole year | 🗓️
+महिनादिन | mahinadin | a whole month | 🗓️
+बाह्रमास/बाह्रैमास/बाह्रमासे/बाह्रमासै | bahramas/bahraimas/bahramase | all year round | 🗓️
+मास | mas | month; black lentils | 🗓️
+छिनछिन/छिनछिनै | chhinchhin | every moment | ⏱️
+दुईदिने | duidine | lasting only two days | ⏳
+साउने | saune | of Saun, the monsoon month | 🌧️ | = साउन
+विगत | bigat | the past | 🕰️
+अबेला/अबेर | abela/aber | late | 🕰️
+झिसमिसे/झिसमिस/झिसमिसै | jhismise | the half-dark just before dawn | 🌄
+एकादशी | ekadashi | the eleventh day of the moon | 🌙
+घरी/घरि | ghari | a moment; now and then | ⏱️
+अचेल/आचेल | achel | these days | 📅
+गोधूलि/गोधुली/गुधुली/गुधुलि | godhuli/godhuli/gudhuli/gudhuli | dusk, when the cows come home | 🌆
+रात्रि/रात्री | ratri | night | 🌙
+जमाना | jamana | the times, an age | 🕰️
+मिर्मिरे | mirmire | daybreak | 🌅
+काल | kal | time, an age; death | ⏳
+फुर्सद | phursad | free time | 🛋️
 
 # ---------- love and feelings ----------
 माया/मया | maya | love, affection | ❤️
@@ -439,7 +527,7 @@
 इश्क/इस्क | ishq | love, passion | ❤️‍🔥
 प्रीत/प्रीति/प्रिति/प्रित | preet/priti | love, devotion | ❤️
 पिरती/पिरति/पीरति/पिर्ती/पिरिती/पीरती | pirati | love (the folk-song word) | ❤️
-मायालु/मायालू | mayalu | sweetheart, dear | 🥰
+मायालु/मायालू/मयालु | mayalu | sweetheart, dear | 🥰
 मायाप्रीति/मायापिरती/मायाप्रिती | maya-priti | love and affection | ❤️
 प्यारो | pyaro | dear, lovable | 🥰
 प्रिय/प्रिया | priya | dear, beloved | 🥰
@@ -461,12 +549,12 @@
 मुटु/मुटू | mutu | heart (the organ, and love) | 💗
 हृदय/ह्रदय | hridaya | heart | 💗
 दिल | dil | heart | 💗
-छाती | chhati | chest, heart | 🫀
+छाती | chhati/chaati | chest, heart | 🫀
 आत्मा | aatma | soul | 🕊️
 सम्झना/सम्झनाहरू | samjhana | memory, missing someone | 📷
 याद | yaad | memory, missing someone | 📷
 यादगार/यादगारी | yadgar | memorable, a keepsake | 📷
-झल्को/झझल्को | jhalko/jhajhalko | a flash of someone's memory | ✨
+झल्को/झझल्को/झलका | jhalko/jhajhalko | a flash of someone's memory | ✨
 सपना/सपनी | sapana | dream | 💤
 विपना/बिपना/विपनी/बिपनी | bipana | waking life (not a dream) | 👁️
 भावना | bhawana | feeling, emotion | 🎭
@@ -475,7 +563,7 @@
 भरोसा | bharosa | trust, reliance | 🤝
 धोका/धोखा | dhoka | betrayal, deceit | 💔
 धोकेबाज/धोखेबाज | dhokebaaj | cheater, betrayer | 🐍
-बेइमान/बेईमान | beiman | dishonest, unfaithful one | 🐍
+बेइमान/बेईमान/बेमान | beiman | dishonest, unfaithful one | 🐍
 बैमानी/बेइमानी | baimani | dishonest, unfaithful; betrayal | 🐍
 निष्ठुरी/निष्ठूरी/निस्ठुरी/निठुरी | nisthuri | heartless one | 🧊
 निर्दयी | nirdayi | merciless | 🧊
@@ -566,7 +654,7 @@
 कदर | kadar | appreciation, respect | 🎖️
 इज्जत | ijjat | honour | 🎖️
 सम्मान | samman | respect | 🎖️
-सहारा | sahara | support | 🤝
+सहारा/साहारा | sahara | support | 🤝
 आड/आडभरोसा | aad | support, something to lean on | 🤝
 अभाव | abhab | lack, missing | 🕳️
 बाध्यता | badhyata | having no choice | ⛓️
@@ -575,6 +663,68 @@
 व्याकुल/ब्याकुल | byakul | restless, distressed | 😖
 सन्तोष | santosh | contentment | 😌
 गर्व | garba | pride | 🏅
+पियार | piyar | love | ❤️
+पियारी/पियारो/प्यारी | piyari/piyaro/pyari | dear, darling | 🥰
+चित्त | chitta | heart, mind (चित्त बुझ्नु: to be content) | 💭
+मनमाया | manmaya | heart and love | ❤️
+मनकामना | mankamana | the heart’s wish; Manakamana, a hilltop place | 💫
+न्यास्रो | nyasro | lonely, missing someone | 🥺
+नरमाइलो | naramailo | sad, no fun | 😞
+पछुतो | pachhuto | regret | 😞
+क्षमा | kshama | forgiveness | 🕊️
+शङ्का/शंका/सङ्का/संका/सन्का | shanka | doubt, suspicion | 🤨
+दोमन/दुईमन | doman | in two minds | 🤔
+दोधार | dodhar | torn between two | 🤔
+अलमल | almal | dithering, not sure what to do | 😵‍💫
+छक्क | chhakka | amazed | 😲
+दिक्क | dikka | fed up | 😮‍💨
+अत्यास | atyas | a heavy dread | 😰
+सङ्कोच/संकोच | sankoch | shyness, holding back | 😳
+दकस | dakas | shyness, holding back | 😳
+बैँसालु/बैंसालु | baisalu | in the bloom of youth | 🌺
+हौसला | hausala | courage, cheering on | 💪
+हुरहुरी | hurhuri | a restless longing | 🔥
+भुतुक्क/भुतुक्कै | bhutukka/bhutukkai | completely gone, head over heels | 😵‍💫
+मायाजाल | mayajal | the net of love | 🕸️
+लगनगाँठो | lagangatho | the wedding knot | 🪢
+मृगतृष्णा | mrigatrishna | a mirage | 🏜️
+हत्ते | hatte | pestering, insisting | 😤
+मनमौजी | manmauji | free and easy, doing as one likes | 😎
+मौज/मोज | mauj | fun, a good time | 🎉
+उजाड | ujad | desolate, empty | 🏚️
+सञ्चो | sancho | well, in good health | 😌
+परान/प्राण | paran/pran | life, soul | 🫀
+पीरव्यथा |  | worry and pain | 😣
+आँसुदाना | asudana | teardrops | 💧
+झेल | jhel | cheating, foul play (in a game) | 🃏
+मायालो | mayalo | loving, tender | 🥰
+मनमगन | manmagan | blissful, lost in joy | 😌
+घायल | ghayal | wounded | 🤕
+अनाडी | anadi | clumsy, a novice | 🤪
+लरबर/लरबरी/लरीबरी | larbar/larbari/laribari | swaying, unsteady | 🥴
+भ्रम | bhram | an illusion | 🌫️
+धैर्य | dhairya | patience | 🧘
+विवश/बिबश | bibash | helpless | 😔
+निर्माया/निरमाया/निर्मायै | nirmaya | without love, heartless | 💔
+परवाह/पर्वाह | parwah | care, worry | 🤷
+मजा/मज्जा | maja/majja | fun | 🎉
+मजाले/मज्जाले | majale/majjale | nicely, happily | 😊
+खुशियाली/खुसियाली | khusiyali | joy, celebration | 🎉
+कामना | kamana | a wish | 💫
+अभिलाषा | abhilasha | a longing, a wish | 💫
+भतभती | bhatbhati | with a burning pain | 🔥
+फिदा | phida | smitten | 😍
+भक्कानो | bhakkano | a sob held back | 😢
+रुन्ची/रुन्चे | runchi/runche | tearful, a crybaby | 😢
+गुनासो | gunaso | a complaint | 😕
+बेकाबु/बेकाबू | bekabu | out of control | 🌀
+नशालु | nashalu | intoxicating | 🥴
+प्यासी | pyasi | thirsty | 🥤
+बेहोसी/बेहोशी | behosi/behos/behosi | senseless, passed out | 😵
+हँसिलो | hasilo | smiling, cheerful | 😊
+निश्चल/निश्छल | nishchal | pure, steady | 🤍
+समर्पण | samarpan | giving oneself up to | 🤲
+परिस्थिति | paristhiti | how things are | 🌦️
 
 # ---------- family and people ----------
 आमा | aama | mum, mother | 👩
@@ -646,9 +796,9 @@
 सानु/सानू/सानी/सानि | sanu/sani | little one, sweetheart | 🥰
 सान्नानी/सन्नानी/सान्नानि | sannani | dear little one (to a girl you like) | 🥰
 नानी/नानि | nani | child, dear | 👧
-बाबुनानी/नानीबाबु | nanibabu | little ones | 👧👦
+बाबुनानी/नानीबाबु | babunani/nanibabu | little ones | 👧👦
 मैया/मैयाँ | maiya | young lady, dear girl | 👧
-मान्छे/मान्छेहरू | manchhe | person, people | 🧑
+मान्छे/मान्छेहरू/मुन्छे | manchhe | person, people | 🧑
 मानिस | manis | person, human | 🧑
 मानव | manab | human being | 🧑
 केटा | keta | boy, guy | 👦
@@ -699,6 +849,44 @@
 फटाहा | phataha | liar, cheat | 🤥
 गोर्खाली/गोरखाली | gorkhali | Gurkha, of Gorkha | 🪖
 नेपाली | nepali | Nepali | 🇳🇵
+दाजै | daajai | big brother! (calling him) | 👦 | = दाजु
+साथीभाइ/साथिभाइ | sathibhai | friends | 👫
+बबुवा | babuwa | little boy, dear child | 👶
+गुरुजी | guruji | teacher, sir; driver | 🧑‍🏫
+सोल्टीज्यू/सोल्टिज्यू | soltijyu | dear solti (teasing a sweetheart) | 😉
+पोइ/पोई | poi | husband (village talk) | 🤵
+पोइला | poila | running off with another man | 🏃
+जोईटिङ्ग्रे | joitingre | a henpecked husband | 😅
+कुमारी | kumari | a maiden | 👧
+मर्द | marda | a real man | 💪
+गफाडी | gaphadi | a big talker | 🗣️
+सिकारी/शिकारी | sikari | hunter | 🏹
+छोरीचेली | chhoricheli | the girls of the family | 👧
+जोरीपारी | joripari | neighbours, rivals | 🏘️
+फुलमाया/फूलमाया/फुलमया | phulmaya | Phulmaya, a girl’s name | 👩
+उजेली | ujeli | Ujeli, a girl’s name; bright | 👩
+सुनचरी | sunchari | golden bird (a sweet name for a girl) | 🐤
+जन | jan | people; a hired hand | 👥
+उल्लु/उल्लू | ullu | a fool; an owl | 🦉
+सानुमाया | sanumaya | Sanumaya, a girl’s name; little love | 👩
+रामसाइँला | ramsaila | Ramsaila, a man’s name | 👨
+आँटी/आन्टी | aati/anti | auntie | 👩
+दुईजना/दुइजना/दुईजनै | duijana/duijana/duijanai | two people, both | 👫
+फूलकुमारी/फुलकुमारी | phulkumari | flower maiden; a girl’s name | 👩
+मोरी | mori | the rascal (a girl) | 😜
+जननी | janani | mother, the one who gave birth | 🤱
+हली | hali | ploughman | 🐂
+छापामार | chhapamar | guerrilla fighter | 🎖️
+जनता | janata | the people | 👥
+झाँक्री/धामी | jhakri/dhami | village shaman | 🥁
+राई | rai | Rai, a people of the eastern hills | ⛰️
+बाहुन | bahun | Bahun, a hill people | 👤
+पोखरेली | pokhareli | from Pokhara | 🏞️
+मुस्ताङी | mustangi | from Mustang | 🏔️
+कश्मीरे/कश्मिरे | kashmire | from Kashmir | 🏔️
+साइनो | saino | how two people are related | 🔗
+रणजित | ranjit | Ranjit, a man’s name | 👨
+संगीता/सङ्गीता | sangita | Sangita, a girl’s name | 👩
 
 # ---------- the body ----------
 आँखा/आंखा/आखा | aankha | eyes | 👀
@@ -758,7 +946,7 @@
 आवाज | aawaj | voice, sound | 🔊
 स्वर | swar | voice, tone | 🎙️
 बोली/बोलि | boli | speech, way of talking | 🗣️
-निद्रा/निन्द्रा/निद/निन्द | nidra/nid | sleep | 😴
+निद्रा/निन्द्रा/निद/निन्द/निदरी | nidra/nid | sleep | 😴
 भोक | bhok | hunger | 🍽️
 प्यास | pyas | thirst | 🥤
 रोग | rog | illness | 🤒
@@ -766,9 +954,19 @@
 औषधि/औषधी/ओखती | aushadhi/okhati | medicine | 💊
 ज्वरो/जरो | jwaro | fever | 🤒
 छाया/छायाँ/छाँया | chhaya | shadow, shade | 👤
-हड्डी/हाड | haad | bone | 🦴
+हड्डी/हाड | haddi/haad | bone | 🦴
 कलेजो | kalejo | liver; one's dearest | 💝
 उचाइ | uchai | height | 📏
+गला | gala | neck, throat; voice | 🗣️
+आँत | aat | the gut, deep inside | 🫃
+नङ | nang | fingernail | 💅
+थुतुनो | thutuno | snout, face (rude) | 🐽
+बाडुल्की/बाडुली | badulki/baduli | hiccups (someone is missing you) | 🫢
+खोकी | khoki | a cough | 😷
+ऐँठन | aithan | a cramp, a twisting pain | 😖
+दम | dam | breath, strength | 😮‍💨
+कोठी | kothi | a mole, a beauty spot | ⚫
+बदन | badan | body | 🧍
 
 # ---------- sky, weather, land ----------
 आकाश/अकाश/आकास | aakash | sky | 🌌
@@ -853,9 +1051,9 @@
 उपत्यका | upatyaka | valley | 🏞️
 तराई/मधेस/मधेश | tarai/madhesh | the southern plains | 🌾
 खोला | khola | stream, river | 🏞️
-खोली/खोल्सी/खोल्सा | kholsi | little stream | 🏞️
+खोली/खोल्सी/खोल्सा | kholi/kholsi/kholsa | little stream | 🏞️
 नदी/नदि | nadi | river | 🏞️
-गङ्गा/गंगा | ganga | the Ganges; river | 🏞️
+गङ्गा/गंगा/गङ्गाजी | ganga | the Ganges; river | 🏞️
 झरना/झर्ना | jharana | waterfall | 💦
 छाँगो/छाँगा/छहरा | chhango/chhahara | waterfall | 💦
 ताल | taal | lake; beat | 🏞️
@@ -877,7 +1075,7 @@
 हाँगा/हाँगो/डाली | haanga | branch | 🌿
 पात/पत्ता | paat | leaf | 🍃
 जरा | jara | root | 🌱
-काँडा/काँढा | kaada | thorn | 🌵
+काँडा/काँढा/काडा | kaada | thorn | 🌵
 घाँस/घास | ghaas | grass, fodder | 🌿
 बाँस | baas | bamboo | 🎋
 बर | bar | banyan tree; bridegroom | 🌳
@@ -891,6 +1089,57 @@
 गुफा | gupha | cave | 🕳️
 ऋतु | ritu | season | 🍂
 स्वर्ग | swarga | heaven | ☁️
+घामपानी | ghampani | sun and rain together | 🌦️
+बर्सात/बरसात | barsat | rain, the rainy season | 🌧️
+जूनतारा | juntara | moon and stars | 🌙
+क्षितिज | kshitij | the horizon | 🌅
+उज्याली | ujyali | bright, moonlit | 🌙 | = उज्यालो
+अन्धकार | andhakar | darkness | 🌑
+प्रकाश | prakash | light | 💡
+घमाइलो | ghamailo | sunny | ☀️
+शीतल/सितल/शितल | shital | cool, soothing | 🍃
+राप | rap | heat, the glow of a fire | 🔥
+ताप | tap | heat | 🌡️
+बरफ | baraph | ice | 🧊
+गड्याङगुडुङ | gadyangudung | the rumble of thunder | ⛈️
+टहटह | tahataha | bright (moonlight) | 🌕
+फेद/फेदी | phed/phedi | the foot (of a hill or tree) | ⛰️
+भिरालो | bhiralo | steep | ⛰️
+पहिरो | pahiro | a landslide | ⛰️
+बगर | bagar | a sandy riverbank | 🏖️
+दोभान | dobhan | where two rivers meet | 🏞️
+मुहान | muhan | a spring, the source | ⛲
+खहर/खहरे | khahare | a flash stream | 🌊
+दुवाली | duwali | a small dam (for catching fish) | 🐟
+रातोमाटो | ratomato | red soil | 🟤
+बाँझो | bajho | left unploughed | 🟫
+गैरी | gairi | low-lying fields | 🌾
+घुम्ती | ghumti | a bend in the road | ↪️
+दुलो | dulo | a hole | 🕳️
+धर्को/धर्सो | dharko | a streak, a line | 〰️
+डल्लो | dallo | a ball, a lump | 🪨
+बुकी | buki | a high meadow; its little flower | 🌼
+सङ्लो | sanglo | clear (water) | 💧
+ब्रह्माण्ड/ब्रमाण्ड | brahmanda/brahamanda | the universe | 🌌
+हिउँचुली | hiuchuli | Hiunchuli, a snow peak | 🏔️
+हिमालचुली | himalchuli | Himalchuli, a snow peak | 🏔️
+नौलाख/नौलाखे | naulakh/naulakhe | nine hundred thousand (stars) | ✨
+रन | ran | the wilds, wasteland (रनवन: all over the wilds) | 🏜️
+फाँट | phaat | a plain, level fields | 🌾
+आली | aali | the ridge between fields | 🌾
+मैदान | maidan | an open field | 🏟️
+मूल | mul | a spring, the source; main | ⛲
+मरुभूमि | marubhumi | desert | 🏜️
+दुबो | dubo | a creeping grass | 🌱
+दिशा | disha | direction | 🧭
+वेग | beg | speed, force | 💨
+गहिराइ | gahirai | depth | 🌊
+उजेलो | ujelo | bright, light | 💡 | = उज्यालो
+अँधेरो | adhero | dark | 🌑 | = अँध्यारो
+ज्योति/ज्योती | jyoti | light, a flame | 🕯️
+शून्य | shunya | empty; zero | ⭕
+शून्यता | shunyata | emptiness | 🕳️
+सृष्टि | srishti | creation, the world | 🌍
 
 # ---------- flowers ----------
 फूल/फुल | phool | flower; (फुल) egg | 🌸
@@ -910,11 +1159,22 @@
 थुँगा/थुङ्गा/थुंगा | thunga | a single bloom | 🌼
 फूलबारी/फूलवारी/फुलबारी | phoolbari | flower garden | 🌷
 बगैंचा/बगैचा | bagaicha | garden | 🌷
-बास्ना/वास्ना/सुवास/सुवासना | baasna/subas | fragrance | 🌸
+बास्ना/वास्ना/सुवास/सुवासना/बासना | baasna/subas | fragrance | 🌸
 माला/मालाहरू | mala | garland, necklace | 📿
 गजरा | gajara | flowers worn in the hair | 💐
 रङ/रंग/रङ्ग | rang | colour | 🎨
 रस | ras | juice, nectar | 🍯
+बहार | bahar | bloom, spring; a grand time | 🌸
+सुगन्ध | sugandha | fragrance | 🌸
+फूलपाती | phulpati | flowers and leaves | 🌺
+झ्याङ/झ्याङ् | jhyang | a thicket | 🌿
+सिमली/सिमल | simali/simal | the silk-cotton tree | 🌳
+लाँकुरी | lakuri | the ash tree | 🌳
+भुवा | bhuwa | fluff, down | ☁️
+कलिलो | kalilo | tender, young | 🌱
+लहरा | lahara | a vine | 🌿
+ढकमक्क | dhakamakka | in full bloom | 🌺
+बाबरी | babari | a sweet-smelling herb | 🌿
 
 # ---------- animals ----------
 चरी/चरि | chari | bird | 🐦
@@ -945,8 +1205,8 @@
 मौरी/माहुरी/मौरि | mauri | honey bee | 🐝
 पुतली/पुतलि | putali | butterfly; doll | 🦋
 जुनकिरी/जुनकीरी | junkiri | firefly | ✨
-किरो/कीरा/किरा | kira | insect, worm | 🐛
-माछो/माछा/माछी/माछि | machha/machhi | fish | 🐟
+किरो/कीरा/किरा | kiro/kira | insect, worm | 🐛
+माछो/माछा/माछी/माछि | machho/machha/machhi | fish | 🐟
 सर्प/साप | sarpa | snake | 🐍
 गाई | gai | cow | 🐄
 गोरु | goru | ox | 🐂
@@ -965,6 +1225,17 @@
 स्याल | syal | jackal | 🐺
 मुसा/मुसो | musa | mouse | 🐁
 जनावर | janawar | animal | 🐾
+बुलबुली/बुलबुल | bulbuli/bulbul | bulbul, a songbird | 🐦
+चखेवा | chakhewa | the duck that pairs for life | 🦆
+मालचरी | malchari | a bird that flies over in flocks | 🐦
+कौवा | kauwa | crow | 🐦‍⬛
+माकुरा/माकुरी/माकुरो | makura/makuri/makuro | spider | 🕷️
+बारुला/बारुलो | barula | wasp | 🐝
+बोको | boko | billy goat | 🐐
+माउ | mau | a mother animal | 🐄
+कस्तूरी/कस्तुरी | kasturi | musk deer | 🦌
+पङ्ख/पंख | pankha | wing | 🪽
+बथान | bathan | a herd, a flock | 🐑
 
 # ---------- food and drink ----------
 भात | bhaat | cooked rice | 🍚
@@ -1012,7 +1283,7 @@
 चुरोट | churot | cigarette | 🚬
 बिँडी/बिडी | bidi | hand-rolled cigarette | 🚬
 सुर्ती | surti | tobacco | 🍂
-फलफूल/फल | phal | fruit | 🍎
+फलफूल/फल | phalphul/phal | fruit | 🍎
 स्याउ | syau | apple | 🍎
 सुन्तला/सुन्तली | suntala | orange | 🍊
 आँप | aap | mango | 🥭
@@ -1026,6 +1297,26 @@
 खाजा | khaja | snack | 🍿
 पानीपुरी/पानिपुरी | panipuri | crisp shells with spicy water | 🥟
 चटपटे | chatpate | spicy tossed puffed-rice snack | 🌶️
+अङ्गुर/अंगुर | angur | grapes | 🍇
+करेली/करेला | kareli/karela | bitter gourd | 🥒
+चुक | chuk | sour lemon juice; a slip, a missed chance | 🍋
+घुउ | ghiu | ghee | 🧈
+मुसुरो | musuro | red lentils | 🫘
+गेडागुडी/गेडागुँडी | gedagudi | beans and lentils | 🫘
+गेडा | geda | a grain, a seed | 🫘
+दाना | dana | a grain, a bead | 🫘
+फापर | phapar | buckwheat | 🌾
+तिहुन/तिउन | tihun | a side dish, curry | 🍛
+जुठो | jutho | left over from someone’s plate | 🍽️
+लड्डु/लड्डू | laddu | laddu, a round sweet | 🟠
+तीनपाने | tinpane | strong home-made liquor | 🥃
+जहर | jahar | poison | ☠️
+हजम | hajam | swallowed, gone; digested | 😋
+सेकुवा | sekuwa | grilled meat | 🍢
+रसवरी/रसबरी | rasbari | rasbari, a syrupy sweet | 🍮
+तातोपानी | tatopani | hot water; Tatopani, the hot springs | ♨️
+पीठो/पिठो | pitho | flour | 🌾
+अमृत | amrit | nectar | 🍯
 
 # ---------- home and things ----------
 घर | ghar | home, house | 🏠
@@ -1072,7 +1363,7 @@
 थाल/थाली | thaal | plate | 🍽️
 गिलास/ग्लास | gilas | glass | 🥃
 बोतल/बोत्तल/शिशी/सिसी | botal/sisi | bottle | 🍾
-चिठी/चिट्ठी | chithi | letter | ✉️
+चिठी/चिट्ठी/चिठ्ठी | chithi | letter | ✉️
 पत्र | patra | letter | ✉️
 कलम | kalam | pen | 🖊️
 कापी | kapi | notebook | 📓
@@ -1088,7 +1379,7 @@
 क्यामेरा | camera | camera | 📷
 गाडी | gadi | car, vehicle | 🚗
 मोटर | motar | motorcar | 🚗
-मोटरसाइकल/बाइक | bike | motorbike | 🏍️
+मोटरसाइकल/बाइक/मोटरबाइक | motorcycle/bike | motorbike | 🏍️
 साइकल | saikal | bicycle | 🚲
 रेल | rel | train | 🚂
 जहाज | jahaj | plane, ship | ✈️
@@ -1097,7 +1388,7 @@
 पुल/साँघु/सांघु | pul/saghu | bridge | 🌉
 पिङ | ping | the big swing put up at Dashain | 🎡
 चङ्गा/चंगा | changa | kite | 🪁
-लट्टाई/लट्टाइ | lattai | kite reel | 🪁
+लट्टाई/लट्टाइ/लटाइ/लटाई | lattai | kite reel | 🪁
 तास | taas | playing cards | 🃏
 जुवा | juwa | gambling | 🎲
 गुडिया/पुतला | gudiya | doll | 🪆
@@ -1107,6 +1398,54 @@
 पिँजडा/पिंजडा/पिँजरा | pijada | cage | 🪤
 भाँडा/भाडा | bhada | pots and pans; rent, fare | 🍲
 सामान | saman | things, luggage | 📦
+बिस्तारा/बिस्तरा | bistara | bedding | 🛏️
+पलङ | palang | bed | 🛏️
+खाट | khat | a cot | 🛏️
+बेड | bed | bed | 🛏️
+भान्छा | bhanchha | kitchen | 🍳
+झोली | jholi | bag; a cupped shawl | 👜
+चोया | choya | a strip of bamboo | 🎋
+कुरुस | kurus | a crochet hook | 🧶
+करौँती/करौती/करौंती | karauti | a saw | 🪚
+अङ्कुशी/अङ्कुसे/अंकुशे | ankushi | a hook | 🪝
+तोप | top | cannon | 💥
+गुलेली | guleli | catapult, slingshot | 🎯
+छुरा | chhura | a blade, a razor | 🔪
+मदानी | madani | a churning stick | 🥛
+ठेकी | theki | a wooden pot for yoghurt | 🪣
+चिलिम | chilim | a clay pipe | 🚬
+पराल | paral | straw | 🌾
+खर | khar | thatch grass | 🌾
+झिँगटी/झिंगटी | jhigati | clay roof tiles | 🏠
+टिन | tin | tin (for roofs) | 🏠
+पाङ्ग्रा/पाँग्रा | pangra | wheel | 🛞
+चारपाङ्ग्रे | charpangre | a car (four wheels) | 🚗
+रथ | rath | chariot | 🛞
+मसी | masi | ink | 🖋️
+खरी | khari | chalk | 🖍️
+तन्तु | tantu | thread, fibre | 🧵
+डाम | dam | a burn mark | 🔥
+पितल | pital | brass | 🟡
+जेब | jeb | pocket | 👖
+खल्ती | khalti | pocket | 👖
+तबेला | tabela | stable | 🐴
+वस्तु | bastu | a thing | 📦
+पुला | pula | bundles, sheaves | 🌾
+लाइट | light | light | 💡
+फलामे | phalame | made of iron | ⛓️ | = फलाम
+घरजम | gharjam | a home of one’s own | 🏡
+काठे | kathe | of wood, wooden | 🪵 | = काठ
+सिरान | siran/sirani | pillow, the head of the bed | 🛏️
+सलाई | salai | matches | 🔥
+राँको | rako | a flaming torch | 🔥
+बाती | bati | a lamp’s wick | 🕯️
+बम | bam | bomb | 💣
+भटभटे | bhatbhate | motorbike | 🏍️
+चीज/चिज | chij | thing | 📦
+चित्र | chitra | picture | 🖼️
+काँस/काँसा | kas/kasa | bronze | 🔔
+काँसे | kase | made of bronze | 🔔 | = काँस
+नकाब | nakab | mask | 🎭
 
 # ---------- clothes and jewellery ----------
 लुगा/कपडा | luga/kapada | clothes | 👗
@@ -1123,7 +1462,7 @@
 कुर्ता/कुर्था | kurta | long tunic | 👘
 पछ्यौरी/पछ्यौरा/पछेउरी/पछेउरा | pachhyauri | shawl, scarf | 🧣
 मजेत्रो/मजेत्री | majetro | headscarf | 🧕
-घलेक | ghalek | cloth worn across the chest | 🧣
+घलेक/घलेकी | ghalek | cloth worn across the chest | 🧣
 ओढ्ने/ओढनी | odhne | shawl, cover | 🧣
 दौरा | daura | the traditional men's shirt | 👔
 सुरुवाल/सुरूवाल | suruwal | the trousers worn with daura | 👖
@@ -1153,7 +1492,7 @@
 बुलाकी | bulaki | ornament hanging from the nose | 👃
 हार | haar | necklace; defeat | 📿
 सिक्री | sikri | gold chain | 📿
-कण्ठी/कण्ठा | kantha | necklace | 📿
+कण्ठी/कण्ठा | kanthi/kantha | necklace | 📿
 औँठी/औंठी/औठी | authi | ring | 💍
 पाउजु/पाउजेब/पायल/पाउजेप | pauju | anklets that jingle | 🔔
 कल्ली | kalli | thick silver anklet | 🔔
@@ -1164,12 +1503,22 @@
 मेहन्दी/मेहेन्दी | mehendi | henna | 🖐️
 सिँगार/श्रृंगार/सिंगार | singar | dressing up, adornment | 💄
 फेसन | phesan | fashion | 🕶️
+नौगेडी | naugedi | a necklace of nine gold beads | 📿
+झुम्केरुमाल | jhumkerumal | a handkerchief with tassels | 🧣
+बाहुला | bahula | sleeve | 👕
+लर्को | larko | a long string, a row | 📿
+सुनचाँदी | sunchadi | gold and silver | 🪙
+नक्कली | nakkali | fake | 🎭
+तुना | tuna | the ties of a blouse | 🎀
+गलबन्दी | galbandi | scarf | 🧣
+फूलबुट्टे/फुलबुट्टे | phulbutte | with a flower pattern | 🌸
+जालेरुमाल/जालीरुमाल | jalerumal | a lace handkerchief | 🧣
 
 # ---------- places and the road ----------
 नेपाल/नेपालको | nepal | Nepal | 🇳🇵
 काठमाडौं/काठमाण्डौ/काठमाडौँ/काठमान्डु | kathmandu | Kathmandu | 🏙️
 पोखरा | pokhara | Pokhara, the lake city | 🏞️
-फेवाताल/फेवा | phewa | Phewa Lake in Pokhara | 🏞️
+फेवाताल/फेवा | phewataal/phewa | Phewa Lake in Pokhara | 🏞️
 पाल्पा | palpa | Palpa district | 📍
 गोरखा/गोर्खा | gorkha | Gorkha, home of the Gurkhas | 📍
 लमजुङ | lamjung | Lamjung district | 📍
@@ -1192,7 +1541,10 @@
 दार्जीलिङ/दार्जिलिङ | darjeeling | Darjeeling | 🍃
 सिक्किम | sikkim | Sikkim | 📍
 ठमेल | thamel | Thamel, Kathmandu's nightlife quarter | 🌃
-मलेसिया/मलेशिया/कतार/दुबई/खाडी | khadi | where many Nepalis go to work (Malaysia, the Gulf) | ✈️
+मलेसिया/मलेशिया | malaysia | Malaysia, where many Nepalis go to work | 🇲🇾
+कतार | qatar | Qatar, where many Nepalis go to work; a queue | 🇶🇦
+दुबई | dubai | Dubai, where many Nepalis go to work | 🏙️
+खाडी | khadi | the Gulf, where many Nepalis go to work | ✈️
 लाहुर | lahur | going abroad to earn; foreign service | ✈️
 गाउँ/गाउ/गाँउ | gau/gaun/gaaun | village | 🏘️
 गाउँघर | gaughar | the village and home | 🏘️
@@ -1207,7 +1559,7 @@
 चौबाटो/दोबाटो | chaubato/dobato | crossroads, fork in the road | 🔀
 मोड | mod | bend, turn | ↪️
 कुना/कुनो | kuna | corner | 📐
-पँधेरो/पँधेरा/पँधेरी/पधेरो/पधेंरी | padhero | the spring where the village fetches water | 🚰
+पँधेरो/पँधेरा/पँधेरी/पधेरो/पधेंरी/पधेरी | padhero | the spring where the village fetches water | 🚰
 कुवा/कुवाँ | kuwa | well | 🪣
 धारा/धारो | dhara | tap, spout | 🚰
 घाट | ghaat | riverbank steps | 🏞️
@@ -1227,7 +1579,7 @@
 देश/देस | desh | country | 🗺️
 विदेश/बिदेश | bidesh | abroad | ✈️
 परदेश/परदेस | pardes | a land far from home | ✈️
-स्वदेश | swadesh | one's own country | 🇳🇵
+स्वदेश/स्वदेशी | swadesh | one's own country | 🇳🇵
 मुलुक | muluk | country | 🗺️
 सिमाना/सीमाना/सिमा/सीमा | simana | border, limit | 🚧
 ठाउँ/ठाउ | thau | place | 📍
@@ -1267,6 +1619,50 @@
 दक्षिण | dakshin | south | 🧭
 मेची/मेचि | mechi | the Mechi, Nepal's eastern edge | 🏞️
 महाकाली | mahakali | the Mahakali, Nepal's western edge | 🏞️
+मर्स्याङ्दी/मर्स्यांदी | marsyangdi | the Marsyangdi, a river | 🏞️
+कालापानी | kalapani | Kalapani, a far-off place (“black water”) | 🗺️
+गलकोट/गलकोटे | galkot/galkote | Galkot, a hill town; from Galkot | ⛰️
+गोर्खापल्टन/गोरखापल्टन | gorkhapaltan | the Gorkha regiment | 🎖️
+गुर्जाघाट | gurjaghat | Gurja Ghat, a place by the river | 🏞️
+गुर्जाखानी | gurjakhani | Gurja Khani, a village | ⛰️
+लुलाङ | lulang | Lulang, a village | ⛰️
+ताकम | takam | Takam, a village | ⛰️
+बेनी | beni | Beni, a town where rivers meet | 🏞️
+म्याग्दी | myagdi | Myagdi, a district | 🏞️
+चन्द्रकोट | chandrakot | Chandrakot, a village | ⛰️
+नौडाँडा | naudada | Naudanda, a hill village | ⛰️
+नालापानी | nalapani | Nalapani, an old battlefield | 🗺️
+कालेबुङ/कालिम्पोङ | kalebung | Kalimpong, a hill town | ⛰️
+टिस्टा | tista | the Tista, a river | 🏞️
+मादी | madi | the Madi, a river | 🏞️
+कालीगङ्गा | kaliganga | the Kali Ganga, a river | 🏞️
+उत्तरगङ्गा | uttarganga | the Uttarganga, a river | 🏞️
+पाटन | patan | Patan, the old city; a high meadow | 🏘️
+भद्रकाली | bhadrakali | Bhadrakali, a spot in Kathmandu | 🗺️
+असन | asan | Asan, the old market in Kathmandu | 🏘️
+नाम्चे | namche | Namche, a town near Everest | 🏔️
+बम्बई | bambai | Bombay (Mumbai) | 🏙️
+कश्मीर | kashmir | Kashmir | 🏔️
+मुग्लान | muglan | Muglan: India, where men went to work | 🧳
+बसाइँ | basai | moving house for good (बसाइँ सर्नु) | 🧳
+बास/बासै | bas/basai | a place to sleep, a home; a smell | 🛖
+जग्गा | jagga | land, a plot | 🏞️
+कुनाकाप्चा | kunakapcha | every nook and corner | 🔎
+बाहिरी | bahiri | outer | ↗️
+दायाँ/दाहिने/दायिने/दाहिनी | daaya/dahine/dayine/dahini | right (side) | ➡️
+बायाँ/देब्रे | baaya/debre | left (side) | ⬅️
+उँभो/उभो/उभई | ubho | up, uphill | ⬆️
+उँधो/उधो/उधई | udho | down, downhill | ⬇️
+दायाँबायाँ | dayabaya | left and right, here and there | ↔️
+घुम्टे | ghumte | Ghumte, a peak in Baglung | ⛰️
+गाज | gaja | Gaja, a hill in Baglung | ⛰️
+दरम | daram | Daram, a river in Baglung | 🏞️
+अन्तु | antu | Antu, the sunrise hill in Ilam | 🌄
+बगरकोट | bagarkot | Bagarkot, a village | 🗺️
+धनगढी | dhangadhi | Dhangadhi, a town in the far west | 🏘️
+रुकुम | rukum | Rukum, a hill district | ⛰️
+दमौली | damauli | Damauli, a town where rivers meet | 🏞️
+चाइना | china | China | 🇨🇳
 
 # ---------- music and dance ----------
 गीत/गित/गीति | geet | song | 🎵
@@ -1292,13 +1688,18 @@
 सारङ्गी/सारंगी | sarangi | the four-stringed folk fiddle | 🎻
 गितार | gitar | guitar | 🎸
 बाजा | baja | musical instrument, band | 🎺
-पञ्चेबाजा/पञ्चै | panche-baja | the wedding band of five instruments | 🎺
+पञ्चेबाजा/पञ्चै/पञ्चे/पञ्चैबाजा | panche-baja | the wedding band of five instruments | 🎺
 सनई/सहनाई | sanai | wedding oboe | 🎺
 नाच/नाँच | naach | dance; (नाच्नु) dance! | 💃
 ताली | tali | clapping | 👏
-सिट्ठी/सुसेली/सुसेलि | suseli | whistle | 😗
+सिट्ठी/सुसेली/सुसेलि | sitthi/suseli | whistle | 😗
 भजन | bhajan | hymn | 🎶
 कविता | kabita | poem | 📜
+छम/छमी | chham/chhami | the jingle of anklets | 💃
+तिरिरी/तिरिरि | tiriri | the trill of a flute | 🎶
+सुरताल | surtal | tune and beat | 🎵
+हरफ | haraph | a line of writing | ✍️
+सरगम | sargam | the notes of the scale | 🎼
 
 # ---------- money and work ----------
 पैसा | paisa | money | 💰
@@ -1327,6 +1728,25 @@
 राजीनामा/राजिनामा | rajinama | resignation | 📝
 पास | pas | passed; near | ✅
 खर्च | kharcha | spending | 💸
+सुक्को/सुका/सक्को | sukko/suka | a penny | 🪙
+भाउ | bhau | price, worth | 🏷️
+मूल्य/मुल्य | mulya | price, value | 🏷️
+नोकरी | nokari | a job | 💼
+कम्पनी | company | company | 🏢
+हिसाब | hisab | accounts, a sum | 🧮
+खाताबही | khatabahi | an account book | 📒
+पुर्जा | purja | a deed, a slip of paper | 📄
+नामसारी | namsari | putting land in someone’s name | 📄
+वाणिज्य | banijya | business, commerce | 💼
+ठेका | theka | a contract | 📝
+बेरोजगारी | berojgari | unemployment | 😞
+खेती | kheti | farming | 🌾
+हलो | halo | plough | 🐂
+धनसम्पत्ति |  | wealth | 💰
+तोला | tola | a tola (about 11 g, for gold) | ⚖️
+सरकारी | sarkari | of the government | 🏛️
+लिलामी/लिलाम | lilami/lilam | an auction | 🔨
+बोझ | bojh | a burden | 🎒
 
 # ---------- ideas and talk ----------
 कुरा | kura | thing, talk, matter | 💬
@@ -1348,7 +1768,7 @@
 दैव/दैब | daiba | fate, god | 🌠
 भगवान/भगवान् | bhagwan | God | 🌠
 ईश्वर/इश्वर | ishwar | God | 🌠
-देवता/देउता | deuta | god | 🌠
+देवता/देउता | dewata/deuta | god | 🌠
 पूजा/पुजा | puja | worship | 🪷
 धर्म | dharma | faith, duty | 🪷
 पाप | paap | sin | ⚖️
@@ -1361,7 +1781,7 @@
 चलन/रीत/रीति/रितिथिति | chalan/reet | custom, the way things are done | 📜
 जात | jaat | caste, kind | 👥
 संस्कृति | sanskriti | culture | 🎭
-बिहे/बिहा/विवाह/विहे/बिवाह | bihe | wedding, marriage | 💒
+बिहे/बिहा/विवाह/विहे/बिवाह/ब्या/ब्याह | bihe | wedding, marriage | 💒
 डोली/डोलि | doli | the litter a bride is carried in | 👰
 बिदा/विदा | bida | farewell; holiday | 👋
 बिदाइ/बिदाई/विदाई/विदाइ | bidai | farewell, seeing someone off | 👋
@@ -1382,7 +1802,7 @@
 चर्चा | charcha | talk, gossip | 🗯️
 हल्ला | halla | noise, rumour | 📢
 चाल | chaal | walk, movement; trick | 🚶
-बानी/बानि | bani | habit | 🔁
+बानी/बानि | bani/bani/baani | habit | 🔁
 गुण/गुन | gun | good quality; kindness owed | 🌟
 शक्ति | shakti | strength, power | 💪
 बल | bal | strength; (बल्नु) burn! | 💪
@@ -1410,7 +1830,7 @@
 टुना/टुनामुना | tuna | spell, witchcraft | 🪄
 रहस्य | rahasya | secret, mystery | 🕵️
 चमत्कार | chamatkar | miracle | ✨
-संयोग | sanyog | coincidence, chance | 🎲
+संयोग/सन्जोग/सञ्जोग/संजोग | sanyog | coincidence, chance | 🎲
 मौका/मौकामा/अवसर | mauka | chance, opportunity | 🎯
 पालो/पाली | palo | turn | 🔄
 जोर | jor | force, strength; pair | 💪
@@ -1419,7 +1839,7 @@
 तनाव/टेन्सन | tanab/tension | stress | 😩
 उपकार | upakar | favour, kindness | 🤲
 सपथ/शपथ | sapath | oath | 🤞
-अनुरोध/बिन्ती/विन्ती/बिन्ति | binti | plea, request | 🙏
+अनुरोध/बिन्ती/विन्ती/बिन्ति | anurodh/binti | plea, request | 🙏
 लेखा/लेख | lekha | what is written, one's fate | ✍️
 लेखान्त | lekhanta | what fate has written | ✍️
 जग | jag | the world; foundation | 🌍
@@ -1435,6 +1855,109 @@
 संकेत/सङ्केत/इशारा/इसारा | sanket/isara | sign, hint | 👉
 बैना | baina | advance paid to seal a deal | 🤝
 सट्टा | satta | in exchange | 🔄
+गफ | gaph | chat, talk | 💬
+टुक्का | tukka | a saying, a quip | 💬
+ठट्टा | thatta | joking, teasing | 😜
+गन्थन | ganthan | idle chatter | 🗨️
+निहुँ/निहु | nihu | an excuse | 🤥
+बयान | bayan | a description, telling it all | 🗣️
+नालीबेली | nalibeli | the whole story | 📜
+ब्यहोरा/व्यहोरा | byahora | the facts of it | 📜
+सुरुवात/शुरूवात/सुरुआत/शुरुवात | suruwat | the start | 🎬
+मेसो | meso | a clue, the way to do it | 🔎
+झलक | jhalak | a glimpse | 👀
+निधो | nidho | a decision | ✅
+लक्ष्य | lakshya | goal | 🎯
+सफल | saphal | successful | 🏆
+प्रगति | pragati | progress | 📈
+प्रतिभा | pratibha | talent | 🌟
+कला | kala | art, skill | 🎨
+सीप | sip | skill | 🧰
+विद्या/बिद्या | bidya | learning | 📚
+शिक्षा | shiksha | education | 🎓
+कक्षा | kaksha | class (at school) | 🏫
+शास्त्र | shastra | the old books of learning | 📚
+भिक्षा | bhiksha | alms | 🤲
+भूमिका | bhumika | role, part | 🎭
+पक्ष | paksha | side (पक्षमा: in favour) | ⚖️
+फैसला | phaisala | a verdict, a decision | ⚖️
+मुद्दा | mudda | a court case | ⚖️
+कसुर/कसूर | kasur | fault, offence | 🚨
+खोट | khot | a flaw | 🔍
+आन्दोलन | andolan | a protest | ✊
+हड्ताल | hadtal | a strike | ✊
+चार्ज | charge | charge (लाठीचार्ज: a police baton charge) | 🚨
+अत्याचार | atyachar | cruelty | 💢
+भोकमरी | bhokmari | hunger, famine | 🍽️
+हैजा | haija | cholera | 🤒
+जनसङ्ख्या | janasankhya | population | 👥
+जिम्मेवारी | jimmewari | responsibility | 🫡
+इमान | iman | honesty, good faith | 🤝
+इमानदार | imandar | honest | 🤝
+अहम् | aham | pride, ego | 😤
+शान | shan | pride, style | 😎
+धाक | dhak | showing off | 😎
+आनाकानी | anakani | making excuses, stalling | 🤥
+कर | kar | pressing someone to do it; tax | 🫸
+गडबडी/गडबड | gadbadi/gadbad | a mix-up, trouble | 🌀
+गोलमाल | golmal | a muddle, funny business | 🌀
+तहल्का | tahalka | a sensation, an uproar | 📢
+खाँचो | khacho | need, lack | 🕳️
+ख्याल | khyal | care, attention; fooling about | 🧐
+दर्शन | darshan | meeting someone you look up to | 🤝
+मौनता | maunta | silence | 🤐
+झारफुक | jharphuk | a healer’s charm | 🪄
+बधाई | badhai | congratulations | 🎉
+सलाम | salam | salute, greetings | 🫡
+हाँसीखुसी | hasikhusi | all smiles, happily | 😄
+हाँसखेल | haskhel | fun and games | 😄
+रसरङ्ग | rasranga | fun, merriment | 🎉
+छियाछिया/छिया | chhiya | in shreds, shattered | 💔
+गाली | gali | a scolding, harsh words | 🗯️
+ख्यालठट्टा | khyalthatta | joking around | 😜
+ख्यालख्याल/ख्यालख्यालै | khyalkhyal/khyalkhyalai | in fun, as a game | 😜
+स्वरूप/स्वरुप | swarup | form, likeness | 🪞
+शब्द | shabda | word | 🔤
+सिलसिला | silsila | one thing after another | ⛓️
+परिवर्तन | paribartan | change | 🔄
+टुङ्गो | tungo | what’s decided, an end | ✅
+हुकुम | hukum | an order | 👑
+प्रेरणा | prerana | inspiration | 💡
+बाधा | badha | an obstacle | 🚧
+प्रलय | pralaya | the end of the world | 🌋
+जय | jaya | victory, hail | 🏆
+प्रार्थना | prarthana | a prayer | 🙏
+रमिता | ramita | a show, a sight | 👀
+तमासा | tamasa | a show, a spectacle | 🎪
+सल्लाह | sallah | advice | 💬
+व्यवहार/ब्यवहार | byabahar | behaviour, dealings | 🤝
+वर्णन/बर्णन | barnan | a description | 🗣️
+कदम | kadam | a step | 👣
+दाउ | dau | a turn in a game, a stake | 🎲
+घात | ghat | a betrayal, a blow | 🗡️
+आश्वासन | aashwasan | an assurance | 🤞
+ऊर्जा/उर्जा | urja | energy | ⚡
+गति | gati | speed, movement | 🏃
+भाषण | bhashan | a speech | 🎤
+महिमा | mahima | glory | ✨
+कमी | kami | a lack | 🕳️
+शासन | shasan | rule, government | 🏛️
+प्रतिज्ञा | pratigya | a vow | 🤞
+नमुना | namuna | a sample, a fine example | 🧩
+नतिजा | natija | the result | 📋
+स्वार्थ | swartha | selfishness | 🪙
+नम्बर | number | number | 🔢
+मेल | mel | harmony, a match | 🤝
+आगमन | aagaman | an arrival | 🛬
+साधना | sadhana | practice, devotion | 🧘
+मन्त्र | mantra | a chant, magic words | 🪄
+सम्बोधन | sambodhan | how someone is addressed | 🗨️
+लुकामारी | lukamari | hide and seek | 🙈
+भीक/भिख/भीख | bhik | alms | 🤲
+बेन्ड/ब्यान्ड/ब्याण्ड | band | a band | 🎸
+भीड/भिड | bhid | a crowd | 👥
+खलबली | khalbali | a commotion | 🌀
+हङ्गामा/हंगामा | hangama | an uproar | 📢
 
 # ---------- describing words ----------
 राम्रो/राम्ररी | ramro | good, beautiful; (राम्ररी) properly | 👍
@@ -1445,7 +1968,7 @@
 नराम्रो | naramro | bad, ugly | 👎
 खराब | kharab | bad | 👎
 मिठो/मीठो/मिठास | mitho | tasty, sweet | 😋
-मीठामीठा/मिठामिठा/मिठोमिठो | mitho-mitho | sweet, sweet | 😋
+मीठामीठा/मिठामिठा/मिठोमिठो | mitha-mitha/mitho-mitho | sweet, sweet | 😋
 नमिठो/नमीठो | namitho | unpleasant, sad | 😕
 गुलियो | guliyo | sweet (like sugar) | 🍬
 अमिलो | amilo | sour | 🍋
@@ -1474,7 +1997,7 @@
 हलुका/हलुङ्गो | haluka | light (not heavy) | 🪶
 गह्रौं/गह्रुङ्गो | gahrau | heavy | 🏋️
 सजिलो | sajilo | easy | 👌
-गाह्रो/गारो/साह्रो | gahro/garo | hard, difficult | 😓
+गाह्रो/गारो/साह्रो/गार्हो | gahro/garo | hard, difficult | 😓
 अप्ठ्यारो/अप्ठेरो | apthyaro | awkward, difficult | 😬
 असम्भव | asambhab | impossible | 🚫
 सम्भव | sambhab | possible | ✅
@@ -1487,13 +2010,13 @@
 मैलो | mailo | dirty | 🟤
 चोखो | chokho | pure, untouched | 🤍
 पवित्र | pabitra | pure, holy | 🤍
-साँच्चो/सच्चा | saccha | true, sincere | 💯
+साँच्चो/सच्चा | sachcho/saccha/sacha | true, sincere | 💯
 सोझो/सोझी | sojho | honest, innocent | 😇
-चञ्चल/चन्चल/चंचल/चन्चले/चञ्चले | chanchal | playful, restless | 😜
+चञ्चल/चन्चल/चंचल/चन्चले/चञ्चले/चञ्चली | chanchal | playful, restless | 😜
 अल्लारे/अल्लारी | allare | young and carefree | 😜
 नटखट | natkhat | naughty, mischievous | 😜
 उट्पट्याङ | utpatyang | silly, nonsense | 🤪
-शर्मिलो/लज्जालु/लजालु | lajalu | shy | 😳
+शर्मिलो/लज्जालु/लजालु | sharmilo/lajjalu/lajalu | shy | 😳
 चलाख | chalakh | clever, sly | 🦊
 चम्किलो | chamkilo | shiny | ✨
 रंगीन/रङ्गिन/रङ्गीन/रंगिन | rangin | colourful | 🎨
@@ -1506,7 +2029,7 @@
 एउटै/एकै | eutai/ekai | the same one, one and only | ☝️
 खास | khas | special, real | 🌟
 साधारण | sadharan | ordinary | 🙂
-प्रख्यात/प्रसिद्ध | prasiddha | famous | 🌟
+प्रख्यात/प्रसिद्ध | prakhyat/prasiddha | famous | 🌟
 तयार | tayar | ready | ✅
 व्यस्त/ब्यस्त | byasta | busy | 📆
 स्वार्थी | swarthi | selfish | 🙄
@@ -1530,6 +2053,58 @@
 अभागी/अभागि | abhagi | unlucky one | 🥀
 भाग्यमानी | bhagyamani | lucky | 🍀
 जिद्दी | jiddi | stubborn | 🐂
+सिपालु | sipalu | skilful, good at it | 👌
+काबिल | kabil | capable | 💪
+शुद्ध | shuddha | pure | 💧
+खाँटी | khati | genuine, pure | 💯
+चिप्लो | chiplo | slippery | 🫧
+बेग्लै/बेग्लो | beglai/beglo | separate, different | 🔀
+मुक्त | mukta | free | 🕊️
+थिर | thir | still, steady | ⚓
+ठिक्क | thikka | just right | 👌
+डबल | double | double | ✌️
+आधाउधी | adhaudhi | halfway, half and half | ➗
+आलो | aalo | fresh, still raw | 🩹
+खोटी/खोटो | khoti/khoto | false, flawed | 🎭 | = खोट
+रिसाहा | risaha | quick-tempered | 😠
+पिडाहा/पीडाहा | pidaha | full of pain | 😣
+थोत्रो | thotro | worn out | 🥾
+जरुरी/जरूरी | jaruri | necessary, urgent | ❗
+आधुनिक | adhunik | modern | 📱
+काल्पनिक | kalpanik | imaginary | 💭
+चुलबुले/चुलबुली | chulbule/chulbuli | bubbly, never still | 🦋
+नराम्ररी | naramrari | badly | 👎
+किसिम | kisim | kind, sort | 🔢
+नानारङ्गी | nanarangi | many-coloured | 🌈
+बदामी | badami | almond-coloured | 🤎
+मनपर्ने/मनपर्दो | manparne/manpardo | favourite, that one likes | 😍 | = मनपर्नु
+भूपू | bhupu | former, retired (soldier) | 🎖️
+लोला | lola | dreamy (eyes) | 👁️
+सदाबहार | sadabahar | evergreen | 🌲
+सुस्त | susta | slow, faint | 🐢
+बाँला/बांला | baala | beautiful (Newari) | ✨
+फिक्का | phikka | pale, faded | 🩶
+काँडे | kade | thorny, barbed | 🌵 | = काँडा
+गाजले | gajale | with kohl round the eyes | 👁️ | = गाजलु
+बिसन्चो/बिसञ्चो | bisancho | unwell | 🤒
+गोप्य | gopya | secret | 🤫
+दोषी | doshi | guilty | ⚖️
+व्यक्त | byakta | expressed | 💬
+अनेक | anek | many kinds | 🔢
+अनमोल | anmol | priceless | 💎
+योग्य | yogya | worthy | 👍
+हाजिर | hajir | here, ready | 🙋
+उल्टो | ulto | the wrong way round | 🙃
+भित्री | bhitri | inner | 🔍
+गलत | galat | wrong | ❌
+चर्को | charko | loud, harsh | 📢
+खोक्रो | khokro | hollow | 🪹
+अनगिन्ती | anginti | countless | ✨
+साकार | sakar | come true | 🌟
+धमिलो | dhamilo | blurry, dim | 🌫️
+नागबेली | nagbeli | winding, zigzag | 🐍
+निर्दोष | nirdosh | innocent | 😇
+नानाथरी | nanathari | all sorts | 🎨
 
 # ---------- colours ----------
 रातो/रातै | rato | red | 🔴
@@ -1569,6 +2144,11 @@
 दोस्रो | dosro | second | 🥈
 तेस्रो | tesro | third | 🥉
 साढे | sadhe | and a half | 🕧
+दुईचार/दुईचारै | duichar | two or three, a few | 🔢
+फेरो | phero | a turn, a round | 🔁
+सयौँ/सयौं/सयौ | sayau | hundreds | 💯
+कैयौँ/कैयौं | kaiyau | several, many | 🔢
+चौका | chauka | a four | 4️⃣
 
 # ---------- sounds, ways and feelings of moving ----------
 झटपट/झट्ट/झटपटै/झट्पट | jhatpat | quickly, in a flash | ⚡
@@ -1582,7 +2162,7 @@
 झिलिमिली/झिलिमिलि/झिलिमिले | jhilimili | twinkling with lights | ✨
 टिलपिल/टिल्पिल/टलपल/टल्पल | tilpil | brimming (with tears) | 🥹
 पिलपिल/पिलपिले/पिल्पिल/पिल्पिले | pilpil | flickering | 🕯️
-सिमसिम/सिमसिमे/सिमसिमी/सिम्सिमे/सिम्सिम | simsime | drizzling | 🌦️
+सिमसिम/सिमसिमे/सिमसिमी/सिम्सिमे/सिम्सिम | simsim/simsime/simsimi | drizzling | 🌦️
 झिमझिम/झिम्झिम/रिमझिम/रिमझिमे/झिमझिमे | jhimjhim/rimjhim | pattering, drizzling | 🌦️
 दर्के/दर्कने | darke | pouring down | 🌧️
 झमझम/झम्झम/झमझमी | jhamjham | pouring; jingling in step | 🌧️
@@ -1595,12 +2175,12 @@
 फनफनी/फन्फनी | phanphani | spinning round and round | 🌀
 हरर | harara | spreading (a scent), burning up | 💨
 सलल/सललल/सलललल | salala | flowing smoothly | 🏞️
-कलकल/कल्कल | kalkal | the babble of water | 🏞️
+कलकल/कल्कल/कललल | kalkal | the babble of water | 🏞️
 मगमग/मगमगी/मग्मग/मगमगाउँदो | magmag | giving off a sweet scent | 🌸
 धुरुधुरु/धुरुरुरु/धरधर/धर्धर | dhurudhuru | sobbing hard | 😭
 तपतप/तप्तप/तपतपी | taptap | drip, drip | 💧
 बरर/बररर/बरबर/बर्बर | barara | (tears) streaming down | 😭
-खिलखिल/खित्का/खित्खित | khitka | giggling | 😄
+खिलखिल/खित्का/खित्खित | khilkhil/khitka/khitkhit | giggling | 😄
 मुसुमुसु/मुसुक्क/मुसुमुसुमुसु/मुस्कुराई | musumusu/musukka | with a little smile | 😊
 टुलुटुलु/टुलुटुलुटुलु | tulutulu | staring on and on | 👀
 पुलुक्क/पुलुपुलु/पुलुक्कपुलुक्क | pulukka | with a quick glance | 👀
@@ -1608,7 +2188,7 @@
 लुसुक्क | lusukka | slipping in quietly | 🐈
 फुत्त/फुत्तै/फुत्कँदै | phutta | slipping out suddenly | 💨
 टपक्क/टप्प/ट्याप | tapakka | plucked in one go | 🤏
-चट्ट/चिटिक्क/चिट्ट/चिटिक्कै | chitikka | neat and pretty | 💅
+चट्ट/चिटिक्क/चिट्ट/चिटिक्कै | chatta/chitikka/chitta/chitikkai | neat and pretty | 💅
 टक्क/टक्कै | takka | coming to a stop | 🛑
 सर्लक्क/सरक्क | sarlakka | slim and graceful; sliding smoothly | 💨
 लसक्क | lasakka | dolled up, looking good | 💅
@@ -1618,7 +2198,7 @@
 हल्का/हल्काहल्का | halka | light, gentle | 🪶
 जोडले/जोडतोड | jodle | hard, loudly | 📢
 साउती/साउतीमारी/कानेखुसी/कानेखुशी | sauti/kanekhusi | whisper | 🤫
-एकनास/एकोहोरो/एकोहोरै | ekohoro | on and on; one-sided | ➿
+एकनास/एकोहोरो/एकोहोरै | eknaas/ekohoro/ekohorai | on and on; one-sided | ➿
 एकचोटि/एकपटक/एकफेर/एकपल्ट | ekchoti | once, one time | ☝️
 सँगसँगै/सँगसँग/संगसंगै | sangsangai | side by side | 👫
 टाढाटाढा | tadha-tadha | far, far away | 🔭
@@ -1641,6 +2221,44 @@
 आमनेसामने/आमुन्नेसामुन्ने | aamnesamne | face to face | 👥
 हातेमालो/हातेमाला | hatemalo | hand in hand | 🤝
 लाखे | lakhe | masked dancer of the Newar festivals | 👹
+सिरिरी/सिरिरि/सिरिसिरी/सिरिसिरि | siriri/siriri/sirisiri/sirisiri | (a breeze) blowing softly | 🍃
+जिरिरी/जिरिङ्ग | jiriri/jiringa | a tingle, a shiver | ⚡
+सुस्तरी | sustari | softly, slowly | 🐢
+कटक्क/कटक्कै | katakka/katakkai | sharply, right to the heart | 💘
+छपक्क/छपक्कै | chhapakka/chhapakkai | covered all over | 🫧
+टुप्लुक्क/टुप्लुक्कै | tuplukka/tuplukkai | turning up out of nowhere | 😲
+कुटुकुटु | kutukutu | gnawing away | 🐭
+झ्वाम/झ्वाम्म | jhwam/jhwamma | in one sudden rush | 💨
+बल्ड्याङ | baldyang | a tumble | 🤸
+मन्दमन्द/मन्द | mandamanda/manda | softly, gently | 🍃
+छड्के | chhadke | at a slant, sidelong | ↗️
+कर्के | karke | sidelong (a glance) | 👀
+घुरीघुरी/घुरी | ghurighuri/ghuri | staring hard | 👀
+मरिमेटी | marimeti | with all one’s might | 💪
+मिलीजुली/मिलिजुली | milijuli | all together | 🤝
+अल्पत्र/अल्पत्रै | alpatra | left stranded | 🏝️
+बलजफती/बलजफ्ती | baljaphti | by force | 💥
+गर्ल्यामगुर्लुम/गर्ल्यामगुर्लुङ | garlyamgurlum | crashing down | 💥
+घिन्ताङ | ghintang | the beat of the madal | 🥁
+सुरुरु | sururu | gliding along softly | 🍃
+भुरुरु | bhururu | fluttering off | 🐦
+छ्याङ्छ्याङ/छ्याङछ्याङ | chhyangchhyang | splashing (a stream over stones) | 🏞️
+गुटुङटुङ/गुटुङटुङटुङ | gutungtung | rumbling along | 🏍️
+उखुम्मै/उखुम्म | ukhummai/ukhumma | so, so much | ⬆️
+हेर्दाहेर्दै | herdaherdai | right before one’s eyes | 👀 | = हेर्नु
+चटक्क/चटक्कै | chatakka/chatakkai | clean, completely | ✂️
+एक्कासि/एक्कासी | ekkasi | suddenly | ⚡
+लुकिछिपी/लुकीछिपी | lukichhipi | in secret | 🤫
+जबरजस्ती/जबर्जस्ती | jabarjasti | by force | 💥
+झलल/झललल | jhalala/jhalalala/jhaljhal | shining, glittering | ✨
+छनन/छननन | chhanana | jingling | 🔔
+चिरबिर | chirbir | chirping | 🐦
+तानातान | tanatan | pulling both ways | 🪢
+सरसरी/सरसर | sarasari/sarsar | gliding along, swiftly | 🍃
+चुकचुक | chukchuk | tut-tut (feeling sorry) | 😞
+रफ्तार | raphtar | speed | 🏎️
+स्पर्श | sparsha | touch | 🤚
+जतन | jatan | care, looking after | 🤲
 
 # ---------- slang and borrowed words ----------
 मस्त/मस्ती | masta/masti | great, fun, carefree | 😎
@@ -1675,6 +2293,24 @@
 हिरोइन/हिरोनी | heroine | film heroine | 💃
 स्टाइल/इस्टाइल | style | style | 😎
 लाइन | line | line; (मार्नु) to flirt | 📏
+बोर | bore | bored | 🥱
+फन्टास्टिक | funtastic | fantastic, and fun | 🤩
+नेट | net | internet | 📶
+लोन | loan | loan | 🏦
+चाइनेजो/चाहिनेजो | chainejo | the one that’s needed | 🎯 | = चाहिनु
+चाइने/चाइँने | chaine | needed; who’s needed | 🎯 | = चाहिनु
+चाइँदैन/चाइन्न | chaidaina/chainna | isn’t needed | 🙅 | = चाहिनु
+गो | go | went (said for गयो) | 👣 | = जानु
+आछु | aachhu | I have come | 👣 | = आउनु
+आछौ/आछ्यौ | aachhau | you have come | 👣 | = आउनु
+आछ/आछन् | aachha | has come | 👣 | = आउनु
+आछैन | aachhaina | hasn’t come | 👣 | = आउनु
+तू | tu | you (Hindi) | 👉
+हाँ/हाँहाँ | haa | yes (Hindi) | 👍
+से | se | from, with (Hindi) |
+क्यूँ/क्यों | kyu | why (Hindi) | ❓
+यारा | yara | friend, mate (Hindi) | 🤜
+तोर | tor | your (Maithili) | 👉
 
 # ---------- verbs: doing, being, having ----------
 गर्नु | garnu | to do | 🛠️ | v
@@ -1727,6 +2363,28 @@
 पर्यो | paryo | had to; fell | ☝️ | = पर्नु
 पर्दैन | pardaina | don't have to | 🙅 | = पर्नु
 परोस् | paros | may it fall, may it be |  | = पर्नु
+धान्नु | dhannu | to bear, to keep going | 💪 | v
+बिराउनु | biraunu | to do wrong, to slip up | 🙇 | v
+टुङ्गिनु/टुंगिनु | tunginu | to be settled, to come to an end | 🏁 | v
+जुर्नु | jurnu | to come about, to be found | 🧩 | v
+चुक्नु | chuknu | to miss (a chance), to slip up | 🎯 | v
+आँट्नु | aatnu | to dare | 🦁 | v
+पचाउनु | pachaunu | to digest, to put up with | 😋 | v
+मास्नु | masnu | to waste, to spoil | 💸 | v
+सच्चिनु | sachchinu | to get better, to be put right | ✔️ | v
+साँच्नु | sachnu | to keep safe | 🗝️ | v
+हटाउनु | hataunu | to remove, to move away | 🚫 | v
+जमाउनु | jamaunu | to liven up (a party); to set | 🎉 | v
+क्यार्नु | kyarnu | what can one do (said for के गर्नु) | 🤷
+थाम्नु | thamnu | to hold up, to steady | ✋ | v
+थामिनु | thaminu | to stop, to calm down | ✋ | v
+टुङ्गेछ | tungechha | it turns out it has ended | 🏁 | = टुङ्गिनु
+मिसाउनु | misaunu | to mix | 🥣 | v
+झुक्काउनु | jhukkaunu | to fool, to trick | 🎭 | v
+बिलाउनु | bilaunu | to vanish | 🫥 | v
+गहिरिनु | gahirinu | to grow deep | 🌊 | v
+दबिनु | dabinu | to be pressed down | 🫳 | v
+जन्माउनु | janmaunu | to give birth to | 👶 | v
 
 # ---------- verbs: coming and going ----------
 जानु | jaanu/janu | to go | 👣 | v ग जा
@@ -1777,10 +2435,30 @@
 लैजानु/लानु | laijanu/lanu | to take away | 🧳 | v
 लग्नु | lagnu | to take away | 🧳 | v
 लैजाऊ/लैजाउ | laijau | take (me) away! | 🧳 | = लैजानु
-ल्याउनु | lyaunu | to bring | 🎁 | v
+ल्याउनु/ल्यानु | lyaunu | to bring | 🎁 | v
 पठाउनु | pathaunu | to send | 📨 | v
 बोक्नु | boknu | to carry | 🎒 | v
 टेक्नु | teknu | to step on, to lean on | 🦶 | v
+धाउनु | dhaunu | to keep going to, to hurry to | 🏃 | v
+उर्लनु/उर्लिनु | urlanu/urlinu | to surge, to swell | 🌊 | v
+उम्कनु | umkanu | to slip away | 🏃 | v
+छिराउनु | chhiraunu | to slip in | 🪡 | v
+खेद्नु | khednu | to chase | 🏃 | v
+गुडाउनु | gudaunu | to drive, to roll along | 🚗 | v
+उदाउनु | udaunu | to rise (sun, moon) | 🌅 | v
+फैलिनु | phailinu | to spread | 🌫️ | v
+फैलाउनु | phailaunu | to spread out | 🌫️ | v
+बिच्कनु/बिच्किनु | bichkanu | to shy away, to be spooked | 🐎 | v
+बहनु | bahanu | to flow, to blow (wind) | 🌬️ | v
+गुल्टिनु/गुल्टनु | gultinu/gultanu | to tumble, to roll down | 🤸 | v
+टाढिनु | tadhinu | to drift apart | 🛤️ | v
+पल्कनु/पल्किनु | palkanu/palkinu | to get used to coming | 🐦 | v
+हतारिनु | hatarinu | to be in a hurry | ⏩ | v
+लहराउनु | laharaunu | to wave, to sway | 🌊 | v
+सुइँकाउनु | suikaunu | to whisk away | 💨 | v
+पख | pakha | wait! (said for पर्ख) | ✋ | = पर्खनु
+गाछु | gachhu | I have gone (said for गएको छु) | 👣 | = जानु
+गाछ/गाछन् | gachha/gachhan | has gone, is getting (said for गएको छ) | 👣 | = जानु
 
 # ---------- verbs: love, meeting, parting ----------
 भेट्नु | bhetnu | to meet | 👋 | v
@@ -1791,7 +2469,7 @@
 जोडिनु | jodinu | to be joined | 🔗 | v
 गाँस्नु | gaasnu | to tie together (love, a bond) | 🪢 | v
 गाँसिनु | gaasinu | to be tied together | 🪢 | v
-बाँध्नु | baadhnu | to tie | 🪢 | v
+बाँध्नु/बान्नु | baadhnu | to tie | 🪢 | v
 बाँधिनु | baadhinu | to be tied | 🪢 | v
 अँगाल्नु/अंगाल्नु | angalnu | to embrace | 🤗 | v
 टाँसिनु | taasinu | to stick close | 🧲 | v
@@ -1809,7 +2487,7 @@
 जिस्काउनु/जिस्क्याउनु | jiskaunu | to tease | 😜 | v
 लजाउनु | lajaunu | to feel shy | 😳 | v
 लठ्ठिनु/लट्ठिनु | laththinu | to be besotted | 😵‍💫 | v
-लठ्याउनु/लट्ठ्याउनु/लोभ्याउनु | lobhyaunu | to charm, to enchant | 🪄 | v
+लठ्याउनु/लट्ठ्याउनु/लोभ्याउनु | lathyaunu/latthyaunu/lobhyaunu | to charm, to enchant | 🪄 | v
 लोभिनु | lobhinu | to crave, to be tempted | 🤤 | v
 पग्लनु/पग्लिनु | paglanu | to melt | 🫠 | v
 पगाल्नु | pagalnu | to melt (someone's heart) | 🫠 | v
@@ -1817,7 +2495,7 @@
 छुट्टिनु | chhuttinu | to part, to separate | 💔 | v
 छुटाउनु/छुट्याउनु | chhutaunu | to separate; to miss (a bus) | 💔 | v
 छोड्नु/छाड्नु | chhodnu/chhadnu | to leave, to let go | 👋 | v
-छाडिनु/छोडिनु | chhodinu | to be left | 👋 | v
+छाडिनु/छोडिनु | chhadinu/chhodinu | to be left | 👋 | v
 तोड्नु | todnu | to break | 💔 | v
 टुट्नु | tutnu | to snap, to break | 💔 | v
 टुटाउनु | tutaunu | to break off | 💔 | v
@@ -1841,7 +2519,18 @@
 अपनाउनु | apnaunu | to make one's own | 🫶 | v
 सुम्पनु | sumpanu | to hand over, to entrust | 🤲 | v
 सहनु | sahanu | to bear, to put up with | 😣 | v
-सम्हाल्नु/सम्हालिनु | samhalnu | to hold together, to take care | 🫂 | v
+सम्हाल्नु/सम्हालिनु/समाल्नु | samhalnu | to hold together, to take care | 🫂 | v
+मनपर्नु | manparnu | to be liked | 😍 | v
+मनपर्यो/मनपरेको | manparyo/manpareko | liked it; that one likes | 😍 | = मनपर्नु
+मनपर्छ | manparchha | I like it, he/she likes it | 😍 | = मनपर्नु
+मनपरी | manpari | she liked it; doing as one pleases | 😍 | = मनपर्नु
+मनपराउनु | manparaunu | to like | 😍 | v
+च्याप्नु | chyapnu | to hold tight | 🤗 | v
+छेड्नु | chhednu | to tease; to strike up (a tune) | 😜 | v
+लत्याउनु/लत्त्याउनु | latyaunu | to kick away, to spurn | 🦵 | v
+सन्काउनु | sankaunu | to give a sign with the eyes | 😉 | v
+डाक्नु | daknu | to call over | 📣 | v
+अल्झाउनु | aljhaunu | to tangle up, to hold up | 🪢 | v
 
 # ---------- verbs: looking, listening, talking, thinking ----------
 हेर्नु | hernu | to look, to watch | 👀 | v
@@ -1894,6 +2583,17 @@
 बन्द | banda | closed | 🔒
 हल्लिनु/हल्लनु | hallinu | to sway, to shake | 〰️ | v
 हल्लाउनु | hallaunu | to shake, to wave | 👋 | v
+टोलाउनु | tolaunu | to stare into space | 😶 | v
+झिमझिमाउनु | jhimjhimaunu | to twinkle, to blink | ✨ | v
+भुनभुनाउनु | bhunbhunaunu | to mutter, to hum | 🐝 | v
+कुर्लनु | kurlanu | to roar, to yell | 📢 | v
+घुर्नु | ghurnu | to growl, to glare | 😠 | v
+भुक्नु | bhuknu | to bark | 🐕 | v
+रटाउनु | rataunu | to teach by saying it over and over | 📚 | v
+छुपाउनु | chhupaunu | to hide (something) | 🙈 | v
+मच्चाउनु | machchaunu | to stir up (a noise) | 📢 | v
+झल्काइदऊ | jhalkaidau | let it shine! (said for झल्काइदेऊ) | ✨ | = झल्काउनु
+गाम्छ | gamchha | sings (said for गाउँछ) | 🎤 | = गाउनु
 
 # ---------- verbs: feelings ----------
 हाँस्नु | haasnu | to laugh, to smile | 😄 | v
@@ -1933,10 +2633,19 @@
 मर्कनु/मर्किनु/मर्काउनु | markanu | to sway coyly | 💃 | v
 मस्कनु/मस्किनु/मस्काउनु | maskanu | to put on flirty airs | 💅 | v
 लर्कनु/लर्किनु | larkanu | to swing, to droop | 🌾 | v
+रुच्नु | ruchnu | to like the taste of | 😋 | v
+शर्माउनु/सर्माउनु | sharmaunu | to feel shy | 😳 | v
+ठुस्कनु/ठुस्किनु | thuskanu/thuskinu | to sulk | 😤 | v
+सुस्ताउनु | sustaunu | to rest, to slow down | 😌 | v
+भड्कनु/भड्किनु | bhadkanu/bhadkinu | to flare up | 🔥 | v
+गुम्सिनु | gumsinu | to be bottled up, to be stuffy | 😶‍🌫️ | v
+रसाउनु | rasaunu | to well up (with tears) | 🥹 | v
+किट्नु | kitnu | to grit (one’s teeth) | 😬 | v
+धड्कनु/धड्किनु | dhadkanu/dhadkinu | to beat (a heart) | 💓 | v
 
 # ---------- verbs: music, play, work, home ----------
 गाउनु | gaunu | to sing | 🎤 | v
-नाच्नु | nachnu | to dance | 💃 | v
+नाच्नु/नाँच्नु | nachnu | to dance | 💃 | v
 नचाउनु | nachaunu | to make dance | 💃 | v
 बजाउनु | bajaunu | to play (an instrument) | 🥁 | v
 बज्नु | bajnu | to ring, to play | 🔔 | v
@@ -2037,7 +2746,7 @@
 भिजाउनु | bhijaunu | to wet | 💦 | v
 डुब्नु | dubnu | to sink, to set (the sun) | 🌅 | v
 डुबाउनु | dubaunu | to sink (something) | 🌊 | v
-तैरनु/तैरिनु/पौडिनु/पौडनु | pauidinu/pauidnu | to swim, to float | 🏊 | v
+तैरनु/तैरिनु/पौडिनु/पौडनु | tairanu/tairinu/paudinu/paudanu | to swim, to float | 🏊 | v
 बर्सनु/बर्सिनु | barsanu | to rain down | 🌧️ | v
 चम्कनु/चम्किनु | chamkanu | to shine | ✨ | v
 टल्कनु/टल्किनु | talkanu | to gleam | ✨ | v
@@ -2069,7 +2778,8 @@
 झुन्डिनु/झुण्डिनु | jhundinu | to hang from | 🪝 | v
 हौसिनु | hausinu | to be thrilled, to be egged on | 📣 | v
 अत्याउनु | atyaunu | to frighten | 😨 | v
-गुम्नु/गुमाउनु | gumaunu | to lose | 🕳️ | v
+गुम्नु | gumnu | to be lost, to go missing | 🕳️ | v
+गुमाउनु | gumaunu | to lose | 🕳️ | v
 गुन्गुनाउनु/गुनगुनाउनु | gungunaunu | to hum | 🎶 | v
 सुसाउनु | susaunu | to murmur (a river, the wind) | 🏞️ | v
 सुसेल्नु | suselnu | to whistle | 😗 | v
@@ -2089,12 +2799,54 @@
 भुट्नु | bhutnu | to roast | 🍳 | v
 चर्नु | charnu | to graze | 🐄 | v
 चराउनु | charaunu | to take (animals) grazing | 🐄 | v
-कसिनु/कस्नु | kasnu | to tighten | 🪢 | v
+कस्नु | kasnu | to tighten | 🪢 | v
+कसिनु | kasinu | to get tight | 🪢 | v
 गाड्नु | gadnu | to bury, to plant (a post) | ⛏️ | v
 खन्नु | khannu | to dig | ⛏️ | v
 मिच्नु | michnu | to trample, to rub | 🦶 | v
 माड्नु | madnu | to rub, to knead | 🤲 | v
 बित्थामा/बित्थै | bitthama | for nothing, in vain | 🗑️
+बुन्नु | bunnu | to weave, to knit | 🧶 | v
+तुन्नु | tunnu | to stitch | 🪡 | v
+काढ्नु/काड्नु | kadhnu | to take out; to embroider | 🪡 | v
+कात्नु | katnu | to spin (thread) | 🧵 | v
+खिच्नु | khichnu | to snap (a photo); to pull | 📸 | v
+झिक्नु | jhiknu | to take out | 🧤 | v
+चुँडाउनु/चुडाउनु | chudaunu | to snap, to break off | ✂️ | v
+चर्कनु/चर्किनु | charkanu/charkinu | to crack | 💥 | v
+फोर्नु | phornu | to break open | 🔨 | v
+फाट्नु | phatnu | to tear | 💔 | v
+रेट्नु | retnu | to saw, to slice | 🪚 | v
+तन्कनु/तन्किनु | tankanu/tankinu | to stretch | 🤸 | v
+रुझ्नु | rujhnu | to get soaked | 🌧️ | v
+चिसिनु | chisinu | to get cold | 🥶 | v
+चिसाउनु | chisaunu | to cool | ❄️ | v
+तात्नु | tatnu | to heat up | ♨️ | v
+लिप्नु | lipnu | to plaster with mud | 🏠 | v
+पोत्नु | potnu | to smear, to coat | 🖌️ | v
+जोत्नु | jotnu | to plough | 🐂 | v
+गोड्नु | godnu | to weed, to hoe | 🌱 | v
+सोर्नु | sornu | to sweep up | 🧹 | v
+उघाउनु | ughaunu | to collect, to draw (water) | 🪣 | v
+छाउनु | chhaunu | to spread over, to cover | 🌫️ | v
+फिँजाउनु/फिंजाउनु | phijaunu | to spread out | 🪽 | v
+कुहिनु | kuhinu | to rot | 🍂 | v
+पस्कनु/पस्किनु | paskanu/paskinu | to serve (food) | 🍛 | v
+चाट्नु | chatnu | to lick | 😋 | v
+जड्नु | jadnu | to set (a stone) | 💎 | v
+सुहाउनु | suhaunu | to suit, to look good on | 💃 | v
+निहुरिनु/निहुरनु | nihurinu | to bend down | 🙇 | v
+नुँघ्नु | nughnu | to bend low (a branch) | 🌿 | v
+अठ्याउनु | athyaunu | to press down, to pin | 🫳 | v
+नाँचे | nache | they danced; if (you) dance | 💃 | = नाच्नु
+मुसार्नु | musarnu | to stroke gently | 🤲 | v
+सँगाल्नु/संगाल्नु | sangalnu | to gather, to keep | 🧺 | v
+समेट्नु | sametnu | to gather up | 🧺 | v
+भत्कनु/भत्किनु | bhatkanu/bhatkinu | to fall to pieces | 🏚️ | v
+चिर्नु | chirnu | to split, to slit | 🔪 | v
+घस्नु | ghasnu | to rub on | 🧴 | v
+उनिनु | uninu | to be strung together | 📿 | v
+रुझाउनु | rujhaunu | to soak | 🌧️ | v
 
 # ---------- more words from songs and everyday talk ----------
 गको/गाको | gako | has gone (गएको) | 👣 | = जानु
@@ -2191,7 +2943,7 @@
 मायाली/मयाली | mayali | loving one | 🥰
 झिम्काउनु/झिम्क्याउनु | jhimkaunu | to blink, to bat (one's eyes) | 😉 | v
 रुमल्लिनु/रुमलिनु | rumallinu | to drift about lost | 🌀 | v
-रेली/रेलीमाई/रेलिमाई/रेलिमै | relimai | (a folk-song refrain) | 🎶
+रेली/रेलीमाई/रेलिमाई/रेलिमै | reli/relimai | (a folk-song refrain) | 🎶
 हैँसे/हैंसे/हैसे | hainse | (a work-song call) | 🎶
 जमुना/यमुना | jamuna | the Jamuna river; a girl's name | 🏞️
 काफ्ले | kafle | Kafle (a surname)

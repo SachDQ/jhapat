@@ -46,10 +46,26 @@ const songOf = c => state().songs.find(x => x.videos[x.vi] === c.videoId);
 const onSet = () => new Set(state().items.filter(i => i.on).map(i => i.id));
 const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t.item)).map(t => ({ at: t.t + (s.offset || 0), item: t.item })).sort((a, b) => a.at - b.at); };
 
+
+// The database's catalog() from playlists in their old bundle shape: every song once, each playlist as a list of its songs
+const catOf = (...bs) => { const songs = new Map(); bs.forEach(b => b.songs.forEach(x => songs.set(x.id, x)));
+  return { items: bs[0].items, songs: [...songs.values()], playlists: bs.map(b => ({ id: b.id, name: b.name, description: b.description || null, songs: b.songs.map(x => x.id) })) }; };
+const mkSong = (id, tags) => ({ id, title: 'Song ' + id, artist: 'A', status: 'tagged', videos: [{ yt: (id + 'xxxxxxxxxxx').slice(0, 11), offset: 0, synced: true }], tags });
+// Item balance: Maya is in all 14 songs, Paani in 4, Chithi in 2
+const IT9 = [{ id: 'maya', name: 'Maya', dev: 'माया' }, { id: 'paani', name: 'Paani', dev: 'पानी' }, { id: 'chithi', name: 'Chithi', dev: 'चिठी' }];
+const S9 = [];
+for (let k = 0; k < 14; k++) { const tg = [['maya', 30], ['maya', 95]]; if (k < 4) tg.push(['paani', 60]); if (k >= 12) tg.push(['chithi', 140]); S9.push(mkSong('e' + k, tg)); }
+const B9 = { id: 'party-mix', name: 'Nepali Party Mix', items: IT9, songs: S9 };
+
+// The sections come in parts that don't need each other, so `npm test` runs them at the same time: node tests/player.test.js a (or b, c, d, e; none: all)
+// parts: a b c d e
+const part = process.argv[2], want = x => !part || part === x;
+
 (async () => {
   await sleep(30);
   ok(fakes.length === 2, 'desktop gets two players: one in front, one getting the next song ready');
 
+  if (want('a')) {
   // 1. Start a round
   ok(d.querySelector('.now .title').textContent.includes('Start'), 'idle card shows before first drop');
   ok(d.querySelector('.now .meta').textContent.includes('7–10 seconds'), 'idle card says the 7–10s run-up');
@@ -190,7 +206,9 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
   click('[data-act="next"]');
   await sleep(500);
 
+  } if (want('e')) {
   // 12. Background preloading
+  const h = d.querySelector('#tapHint');
   change('#preload', true);
   click('[data-act="next"]');
   await sleep(500 + 3300);
@@ -246,6 +264,7 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
   ok(!b.hidden && b.textContent.includes('jhapat.live'), 'error 153 shows the cover with the web link');
   ok(d.querySelector('#idle').hidden, 'idle text is actually hidden now');
 
+  } if (want('b')) {
   // 11. An older save upgrades: new songs added, untagged seed songs get timings, the user's own songs and tags stay
   const oldState = { v: 1, seedV: 3, settings: { minLead: 3, maxLead: 8, autoNext: true, lag: 0.3 }, played: [], lastSong: null,
     items: [{ id: 'paani', name: 'Paani', words: 'paani', on: true }, { id: 'paisa', name: 'Paisa', words: 'paisa', on: true }],
@@ -278,9 +297,6 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
   const pl3 = dom3.window.document.querySelector('#preload');
   ok(pl3.disabled && !pl3.checked && dom3.window.document.body.textContent.includes('Not on iPhone'), 'and the preload switch is off with the reason');
 
-  // The database's catalog() from playlists in their old bundle shape: every song once, each playlist as a list of its songs
-  const catOf = (...bs) => { const songs = new Map(); bs.forEach(b => b.songs.forEach(x => songs.set(x.id, x)));
-    return { items: bs[0].items, songs: [...songs.values()], playlists: bs.map(b => ({ id: b.id, name: b.name, description: b.description || null, songs: b.songs.map(x => x.id) })) }; };
 
   // 15. Songs from the database's catalog replace the built-in list, keep the table choices, and use each upload's offset.
   //     A phone with no room to store the catalog keeps its songs in the save, as before v30.
@@ -307,7 +323,6 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
 
   // 16. Playlist picker: pick a playlist → only its items, with counts → play. Items are remembered per playlist; opened playlists work offline.
   const IT = [{ id: 'paani', name: 'Paani', dev: 'पानी' }, { id: 'phool', name: 'Phool', dev: 'फूल' }, { id: 'maya', name: 'Maya', dev: 'माया' }, { id: 'chiya', name: 'Chiya', dev: 'चिया' }];
-  const mkSong = (id, tags) => ({ id, title: 'Song ' + id, artist: 'A', status: 'tagged', videos: [{ yt: (id + 'xxxxxxxxxxx').slice(0, 11), offset: 0, synced: true }], tags });
   const B = {
     'party-mix': { id: 'party-mix', name: 'Nepali Party Mix', items: IT, songs: [mkSong('p1', [['paani', 30], ['phool', 60]]), mkSong('p2', [['paani', 40], ['maya', 80]])] },
     'love': { id: 'love', name: 'Love Songs', items: IT, songs: [mkSong('l1', [['maya', 30], ['phool', 50]]), mkSong('l2', [['maya', 45]])] },
@@ -448,10 +463,6 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
   ok(!d8.querySelector('.stage').classList.contains('off') && !!d8.querySelector('[data-act="pause"]'), 'Start opens the video box and brings Pause');
 
   // 19. Item balance: Maya is in all 14 songs, Paani in 4, Chithi in 2
-  const IT9 = [{ id: 'maya', name: 'Maya', dev: 'माया' }, { id: 'paani', name: 'Paani', dev: 'पानी' }, { id: 'chithi', name: 'Chithi', dev: 'चिठी' }];
-  const S9 = [];
-  for (let k = 0; k < 14; k++) { const tg = [['maya', 30], ['maya', 95]]; if (k < 4) tg.push(['paani', 60]); if (k >= 12) tg.push(['chithi', 140]); S9.push(mkSong('e' + k, tg)); }
-  const B9 = { id: 'party-mix', name: 'Nepali Party Mix', items: IT9, songs: S9 };
   async function run9(clicks, drops) { // clicks: presses of Item balance + (or − when negative) from the default 5
     const dom9 = new JSDOM(html, { runScripts: 'dangerously', url: 'https://sachdq.github.io/jhapat/', pretendToBeVisual: true,
       beforeParse(win) { win.fetch = async () => ({ ok: true, json: async () => catOf(B9) }); } });
@@ -473,7 +484,7 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
   const mid = await run9(0, 300), even = await run9(5, 300), songsOnly = await run9(-5, 300);
   ok(mid.shown === '5' && mid.summary.includes('Balance 5') && /^Next drop: Maya 52% · Paani 27% · Chithi 22%$/.test(mid.odds),
     'Item balance starts at 5, shows in the summary, and gives the next drop’s odds: ' + mid.odds);
-  ok(mid.got.maya > mid.got.paani && mid.got.paani > mid.got.chithi && mid.got.chithi >= 15 && mid.got.maya <= 240,
+  ok(mid.got.maya > Math.max(mid.got.paani, mid.got.chithi) && Math.min(mid.got.paani, mid.got.chithi) >= 15 && mid.got.maya <= 240, // Paani ahead of Chithi is in the odds above; over 300 random drops it isn't, one run in ten
     'at 5, Maya (in every song) gets the most, but Paani and Chithi still get their turns: ' + JSON.stringify(mid.got));
   ok(even.shown === '10' && even.st.settings.balance === 10 && /Maya 33% · Paani 33% · Chithi 33%/.test(even.odds) && even.got.chithi > songsOnly.got.chithi && even.got.maya < songsOnly.got.maya,
     'at 10 every item has the same odds; at 0 the drops follow the songs: ' + JSON.stringify(even.got) + ' vs ' + JSON.stringify(songsOnly.got));
@@ -556,6 +567,7 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
     'a playlist taken out of the studio hands over to the party mix, with its own table');
   ok(st12.played.join() === 'e1', 'songs already played stay played');
 
+  } if (want('c')) {
   // 23. Your own playlist from a YouTube link: read by YouTube's player, matched by upload and then by name (each Jhapat song once,
   //     in Jhapat's own version), the rest looked up on LRCLIB and asked for automatically, shared, and rebuilt from a link
   const IT23 = [{ id: 'maya', name: 'Maya', dev: 'माया' }, { id: 'paani', name: 'Paani', dev: 'पानी' }];
@@ -983,6 +995,7 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
     const vis = [...dd.querySelectorAll('.picker .lists > li')].filter(li => !li.hidden).map(li => li.querySelector('.t').textContent);
     ok(vis.join() === 'Dashain Nights' && !!dd.querySelector('#mkForm'), 'typing shows only the playlists that match, and Make your own stays: ' + vis.join()); }
 
+  } if (want('d')) {
   // 35. Tips (v42, v47): the intro says how to skip YouTube's ads (an ad blocker, or Messenger) right over Let's go, with a link to
   //     the Tips page's ad guide; the footer links to Tips (not an ad sentence)
   { const ia = d.querySelector('#intro .introbtns #introAds');
@@ -1405,6 +1418,8 @@ const tableTimes = s => { const on = onSet(); return s.tags.filter(t => on.has(t
       ok(app && app.isAccessibleForFree === true && app.offers.price === '0' && !('aggregateRating' in app) && ld['@graph'].some(x => x['@type'] === 'Person' && x.name === 'Sachin Kafle'),
         'the home page describes the game, free, made by its two people, with no made-up ratings');
       dm.window.close(); } }
+
+  }
 
   console.log(fails ? `\n${fails} FAILED` : '\nall passed');
   process.exit(fails ? 1 : 0);

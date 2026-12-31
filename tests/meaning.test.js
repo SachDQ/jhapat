@@ -32,6 +32,8 @@ ok(ids(J.slice(0, J.indexOf('"3":'))) === 'one:2' && M.fit(M.read(J.slice(0, J.i
 ok(ids(JSON.stringify({ songs: [Object.assign({}, A, { lines: Object.values(A.lines) })] })) === 'one:3', 'lines as a list work too');
 ok(M.read(q).error === 'question' && M.read(qq).error === 'question', 'the prompt pasted back by mistake is spotted');
 ok(ids(qq + '\n\n' + JJ) === 'one:3 test-sun-2:2', 'and a whole chat, prompt and answer together, still reads');
+ok(ids(q + '\n\nChatGPT said:\n' + J + '\n\nYou said:\n' + M.prompt([two]) + '\n\nChatGPT said:\n' + JSON.stringify({ songs: [B] })) === 'one:3 test-sun-2:2', 'so does one with several prompts and answers in it: every answer counts');
+ok(ids(q.slice(0, 900) + '… Show more\n\n' + J) === 'one:3' && M.read(q.slice(0, 2600)).error === 'question', 'a prompt that’s folded up in the chat doesn’t hide the answer under it');
 ok([ 'Sorry, I can’t help with that.', '', '{"a":1}', '[1,2]', '{"songs":[]}' ].every(t => M.read(t).error === 'shape'), 'anything that isn’t an answer says so');
 const by = o => (M.which(o, SONGS) || { id: null }).id; ok(by({ song: 'ID: Test-Sun-2 ' }) === 'test-sun-2' && by({ song: 'testsun2' }) === 'test-sun-2' && by({ song: 'Test Sun' }) === 'test-sun-2' && by({ title: 'test sun' }) === 'test-sun-2', 'an ID that lost its dashes or case still finds its song, and so does a title');
 ok(by({ song: 'Test Rain' }) === null && by({ song: 'nope' }) === null && by({}) === null, 'a title two songs share, or an ID nobody has, finds none');

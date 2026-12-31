@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=63">
+<link rel="stylesheet" href="../lib/look.css?v=64">
 <style>
 /* Sachin's own study page: one Nepali song a day, every word, every line, the whole song. Calmer than the party player: the same colours, and
    nothing moves but the line being sung. */
@@ -138,7 +138,7 @@ details p{margin-top:8px}
 .lab{font-weight:700;margin-top:12px}
 .brow{width:100%;display:flex;gap:10px;align-items:center;justify-content:space-between;border:0;border-top:1px solid var(--line);background:none;text-align:left;padding:8px 0;min-height:44px;cursor:pointer} .brow:first-of-type{border-top:0}
 .brow b{display:block;line-height:1.3} .brow>span:first-child{min-width:0} .brow>span:last-child{white-space:nowrap;color:var(--muted);font-size:14px} .brow.ok>span:last-child{color:var(--ok);font-weight:700}
-.got{color:var(--ok);font-weight:700;margin-top:10px;line-height:1.35} .sizes .btn{padding:8px 11px;font-size:14px;min-height:40px}
+.got{color:var(--ok);font-weight:700;margin-top:10px;line-height:1.35} :is(.sizes .btn,.btn.next){padding:8px 11px;font-size:14px;min-height:40px} .btn.next{white-space:nowrap}
 .keys{display:none}
 .sheet{max-height:82vh;max-height:82dvh;overflow:auto}
 .head2{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
@@ -202,13 +202,13 @@ details p{margin-top:8px}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=63"></script>
-<script src="../lib/songs.js?v=63"></script>
-<script src="../lib/meaning.js?v=63"></script>
+<script src="../lib/words.js?v=64"></script>
+<script src="../lib/songs.js?v=64"></script>
+<script src="../lib/meaning.js?v=64"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 63; // `npm run bump` raises it with the other pages
+const VERSION = 64; // `npm run bump` raises it with the other pages
 const W = window.JWords, J = window.JSongs, M = window.JMeaning, esc = J.esc, $ = s => document.querySelector(s);
 const LIST = 'dohori', KEY = 'jhapat.study';   // LIST: the playlist the daily song comes from (Nepali Dohori, from Sachin's Spotify list)
 const STEPS = [['listen', '🎧', 'Listen'], ['words', '🔤', 'Words'], ['lines', '📜', 'Lines'], ['story', '📖', 'Story']];
@@ -530,14 +530,14 @@ const late = () => !!cur.pass && Date.now() - cur.ended < 900; // the line has j
 const NOT = { question: 'That’s the prompt. Paste it into ChatGPT, then copy its answer.', shape: 'That isn’t ChatGPT’s answer. Copy the whole reply and try again.', lost: 'No song in Jhapat has the ID in that answer. Copy the whole reply and try again.', offline: 'Couldn’t reach Jhapat to match the lines. Paste it again in a moment.' };
 async function linesFor(id) { if (cur && cur.s.id === id) return cur.P.uniq; if (LY.has(id)) return LY.get(id).uniq; const s = await J.song(id); return s ? cut(s).uniq : null; }
 async function take(text) {
-  const r = M.read(text), from = cur, got = [], odd = []; if (r.error) return r.error; let off = false;
+  const r = M.read(text), from = cur, odd = []; if (r.error) return r.error; let off = false, got = [];
   for (const o of r.songs) {
     const c = M.which(o, CAT.songs) || (from && !o.song ? from.s : null), U = c && await linesFor(c.id); if (c && !U) { off = true; continue; }
-    const f = U && M.fit(o, U); if (!f) { odd.push('“' + (o.song || o.title || '?') + '”'); continue; }
+    const f = U && M.fit(o, U); if (!f) { if (!c) odd.push('“' + (o.song || o.title || '?') + '”'); continue; }
     const s = from && from.s.id === c.id ? from.s : { id: c.id }, old = J.notesOf(s) || {}, n = f.notes, lines = Object.assign({}, old.lines, n.lines), left = U.filter(u => !lines[u.key]).length;
-    J.mine.notes[c.id] = { at: new Date().toISOString(), about: n.about || old.about || '', who: n.who || old.who || '', left, lines }; delete S.sent[c.id]; J.push(s, 'notes'); got.push({ id: c.id, title: c.title, left });
+    J.mine.notes[c.id] = { at: new Date().toISOString(), about: n.about || old.about || '', who: n.who || old.who || '', left, lines }; delete S.sent[c.id]; J.push(s, 'notes'); got = got.filter(x => x.id !== c.id).concat({ id: c.id, title: c.title, left }); // a song answered in two goes counts once
   }
-  if (!got.length) return off ? 'offline' : 'lost'; const kept = J.keep('notes'), own = from && got.length === 1 && got[0].id === from.s.id, all = got.filter(x => !x.left);
+  if (!got.length) return off ? 'offline' : odd.length ? 'lost' : 'shape'; const kept = J.keep('notes'), own = from && got.length === 1 && got[0].id === from.s.id, all = got.filter(x => !x.left);
   const tell = own ? (got[0].left ? 'Got it. ' + plural(got[0].left, 'line') + (got[0].left === 1 ? ' is' : ' are') + ' still missing: ask again for those.' : 'Every line has its meaning now.') :
     [all.length ? '✓ ' + names(all.map(x => x.title)) + (all.length === 1 ? ' has its meanings.' : ' have their meanings.') : ''].concat(got.filter(x => x.left).map(x => x.title + ' still needs ' + plural(x.left, 'line') + '.'), odd.length ? ['No song here has the ID ' + names(odd) + '.'] : [], off ? ['Couldn’t reach Jhapat for the rest: paste it again in a moment.'] : []).filter(Boolean).join(' ');
   if (from) didToday(); else save(); if (all.length) J.burst(['📖', '✨', '🎉'], null, 14, 1.1); toast(!kept ? 'This browser won’t keep them. Turn off private browsing.' : cur || own ? tell : plural(got.length, 'song') + ' linked.');
@@ -576,12 +576,12 @@ const stateOf = b => (b.every(id => !leftOf(id).length) ? 'ok' : b.some(id => S.
 const promptFor = b => { const some = b.filter(id => leftOf(id).length); return M.prompt((some.length ? some : b).map(id => ({ song: LY.get(id).s, U: LY.get(id).uniq, order: LY.get(id).order, need: leftOf(id) })).filter(x => x.U.length)); };
 function meaningsHTML() {
   const L = batches(), ids = L.flat(); if (!ids.length || ids.some(id => !LY.has(id))) return lyState === 'off' ? '<p class="empty">Couldn’t reach Jhapat’s database.</p><button class="btn wide" data-act="lyAgain">Try again</button>' : '<p class="empty">Getting the words of your songs…</p>';
-  const st = L.map(stateOf), full = ids.filter(id => !leftOf(id).length).length; if (!L[bat]) bat = Math.max(0, st.findIndex(x => x !== 'ok')); const b = L[bat], now = st[bat];
+  const st = L.map(stateOf), full = ids.filter(id => !leftOf(id).length).length; if (!L[bat]) bat = Math.max(0, st.findIndex(x => x !== 'ok')); const b = L[bat], now = st[bat], next = now === 'wait' ? L.findIndex((x, i) => !st[(bat + 1 + i) % L.length]) : -1, to = (bat + 1 + next) % L.length;
   const row = id => { const n = leftOf(id).length, all = LY.get(id).uniq.length; return '<button class="brow' + (n ? '' : ' ok') + '" data-act="open" data-arg="' + esc(id) + '/lines"><span><b>' + esc(byId(id).title) + '</b></span><span>' + (n && n < all ? all - n + ' of ' + plural(all, 'line') : (n ? '' : '✓ ') + plural(all, 'line')) + '</span></button>'; };
   return '<section class="card ask"><div class="head2"><h2>What each line says</h2><span class="muted small" style="white-space:nowrap">' + full + ' of ' + plural(ids.length, 'song') + '</span></div><div class="bar"><i style="width:' + Math.round(full / ids.length * 100) + '%"></i></div>' + (said ? '<p class="got">' + esc(said) + '</p>' : '') +
-    '<p class="kicker" style="margin:14px 0 2px">Batch ' + (bat + 1) + ' of ' + L.length + (now === 'ok' ? ' · done' : now ? ' · waiting for its answer' : '') + '</p>' + b.map(row).join('') +
-    '<div class="two"><a class="btn' + (now ? '' : ' primary') + '" href="' + GPT + '" target="_blank" rel="noopener" data-act="askBatch">1. Ask ChatGPT' + (now ? ' again' : '') + '</a><button class="btn' + (now === 'wait' ? ' primary' : '') + '" data-act="pasteAll">2. Paste answer</button></div><div id="pasteBox"></div>' +
-    '<p class="muted small" style="margin-top:10px">1 copies the prompt and opens ChatGPT: paste it there. Copy its whole answer, come back and press 2. Each song has its own ID, so every answer finds its song.</p></section>' +
+    '<div class="head2" style="align-items:center;margin-top:10px;min-height:40px"><p class="kicker">Batch ' + (bat + 1) + ' of ' + L.length + (now === 'ok' ? ' · done' : now ? ' · asked' : '') + '</p>' + (next > -1 ? '<button class="btn next" data-act="batch" data-arg="' + to + '">Batch ' + (to + 1) + ' →</button>' : '') + '</div>' + b.map(row).join('') +
+    '<div class="two"><a class="btn' + (now ? '' : ' primary') + '" href="' + GPT + '" target="_blank" rel="noopener" data-act="askBatch">1. Ask ' + (now ? 'again' : 'ChatGPT') + '</a><button class="btn' + (now === 'wait' ? ' primary' : '') + '" data-act="pasteAll">2. Paste answer</button></div><div id="pasteBox"></div>' +
+    '<p class="muted small" style="margin-top:10px">1 copies the prompt and opens ChatGPT: paste it there. Copy its answer, come back and press 2. Every song has its own ID, so answers find their songs in any order, or several batches at once.</p></section>' +
     '<section class="card"><div class="head2" style="align-items:center"><h2>Batches</h2><div class="row sizes" role="group" aria-label="Songs in each prompt">' + [1, 3, 5].map(n => '<button class="btn" data-act="size" data-arg="' + n + '" aria-pressed="' + (S.batch === n) + '">' + plural(n, 'song') + '</button>').join('') + '</div></div>' +
     '<div class="strip wrap">' + L.map((x, i) => '<button data-act="batch" data-arg="' + i + '"' + (st[i] ? ' class="' + st[i] + '"' : '') + (i === bat ? ' aria-current="true"' : '') + ' aria-label="Batch ' + (i + 1) + (st[i] === 'ok' ? ', done' : st[i] ? ', waiting for its answer' : '') + '">' + (i + 1) + '</button>').join('') + '</div></section>';
 }

@@ -3,10 +3,11 @@
 const fs = require('fs'), path = require('path');
 const W = require('../lib/words.js'), text = fs.readFileSync(path.join(__dirname, '..', 'lib', 'words.txt'), 'utf8'), B = W.bank(text);
 let fails = 0;
+const isAbc = l => /^[a-z/-]+\s*=/.test(l); // jau = जाऊँ: how an ABC spelling is read
 const ok = (c, msg) => { if (!c) { fails++; console.log('FAIL', msg); } else console.log('ok  ', msg); };
 
 // the file
-{ const rows = text.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim())), seen = new Map(), twice = [];
+{ const rows = text.split('\n').filter(l => l.trim() && l[0] !== '#' && !isAbc(l)).map(l => l.split('|').map(x => x.trim())), seen = new Map(), twice = [];
   ok(rows.length > 2000 && rows.length === B.size, 'the word bank has over 2,000 words: ' + rows.length);
   ok(rows.every(c => c.length >= 3 && c.length <= 5 && c[0] && c[2]), 'each line is word | roman | meaning | emoji | kind: ' + rows.filter(c => c.length < 3 || c.length > 5 || !c[0] || !c[2]).map(c => c.join('|')).slice(0, 3));
   rows.forEach(c => c[0].split('/').forEach(w => { if (seen.has(w)) twice.push(w); seen.set(w, 1); }));
@@ -37,6 +38,14 @@ all('in the middle of doing it, the long way and the short', [['गाइरह�
 { const right = [['भोको', 'hungry'], ['भोकैले', 'by hunger'], ['दिमाग', 'mind'], ['घण्टा', 'an hour'], ['रक्षा', 'protection'], ['नाकैमा', 'in nose'], ['nakaima', 'in nose'], ['बोलमा', 'in words'], ['बोल', 'speak!'], ['खोजमा', 'in a search'], ['खोज', 'look for!'], ['जूनमा', 'in moon'], ['जूनझैँ', 'like moon'],
     ['परानै', 'life'], ['सुनाउनै', 'to tell at all'], ['ना-ना', 'no (a sung'], ['ता-रा-रा', 'a sung sound'], ['सा-रे-सा', 'notes of the scale'], ['यहीँ', 'right here'], ['यही', 'this very one'], ['बाको', 'of dad'], ['वा', 'or'], ['बना', 'the woods'], ['जगा', 'wake'], ['रोकी', 'stopped'], ['रोको', 'cried'], ['केलाई', 'to what'], ['कसकी', 'whose']],
     bad = right.filter(([w, m]) => !(B.look(w) || { mean: '' }).mean.includes(m)); ok(!bad.length, 'an ending goes on a thing, not on a command or a tiny word, and sung sounds aren’t words: ' + (bad.map(([w]) => w + ' → ' + (B.look(w) || {}).mean).join('; ') || right.length + ' words')); }
+{ const L = text.split('\n').filter(isAbc), seen = new Set(), bad = []; // ABC spellings that mean one certain word
+  L.forEach(l => { const m = l.match(/^([a-z/-]+)\s*=\s*([^|]*?)\s*(?:\|\s*(.+))?$/); m[1].split('/').forEach(x => { const r = B.look(x, 0); if (seen.has(x) || (m[2] === '-' ? r : !r) || (!m[2] && !m[3])) bad.push(x); seen.add(x); }); });
+  ok(L.length > 80 && !bad.length, 'every ABC spelling in the list points at a word that’s there, once: ' + seen.size + ' ' + bad.join(' '));
+  const right = [['jau', 'let me go'], ['haru', 'more than one'], ['vanda', 'than'], ['navandai', 'before saying'], ['vari', 'full of'], ['yo', 'this'], ['bolney', 'will speak'], ['mailay', 'I (did it)'], ['tesaile', 'that'], ['yesto', 'like this'], ['gardeu', 'do! (for'],
+      ['banaidiula', 'I will make'], ['herirachu', 'I am looking'], ['nachaunla', 'we will dance'], ['keto', 'boy'], ['muskanai', 'smile'], ['mayalai', 'to love'], ['aankhaahru', 'eyes'], ['jeevan', 'life'], ['k', 'what'], ['lagtheo', 'used to feel'], ['chhau', 'are']],
+    off = right.filter(([w, m]) => !(B.look(w, 0) || { mean: '' }).mean.includes(m)), none = ['hmm', 'mmm', 'the', 'so', 'a'].filter(w => B.look(w, 0));
+  ok(!off.length && !none.length, 'Nepali typed in ABC the way people type it (v for bh, ey for e, tes for tyas, two verbs in one), and humming or English isn’t a word: ' + off.map(([w]) => w + ' → ' + (B.look(w, 0) || {}).mean).concat(none).join('; '));
+  ok(W.abc('yo man timro') === 0 && W.abc('the party is so good yo') === 2, 'yo is यो in a Nepali line, and doesn’t make it an English one'); ok(B.spell('jau') === 'जाऊँ' && B.look('kholi', 0).from.w === 'खोल्नु', 'and one of them typed in Sung differently? comes out in Nepali letters'); }
 ok(B.look('गरिदेऊ').short === 'do!' && B.look('साथीचाहिँ').short === 'friend' && B.look('ना-ना').roman === 'na-na' && B.look('ता-रा-रा').from === null, 'under a word in a line there’s only the short of it: ' + ['गरिदेऊ', 'साथीचाहिँ'].map(w => B.look(w).short).join(', '));
 all('more endings', [['मौरीसरि', 'मौरी', 'like honey bee'], ['तिमीबाहेक', 'तिमी', 'except you'], ['गर्नलाई', 'गर्नु', 'in order to do'], ['भाकैमा', 'भाका', 'in melody'], ['मतिरै', 'म', 'towards me'], ['झ्यालबाटै', 'झ्याल', 'right from window'], ['मसँग', 'म', 'with me'], ['शब्दहरू', 'शब्द', 'words']]);
 { const two = [['घामछाया', 'sunshine + shadow'], ['खोलैखोला', 'stream after stream'], ['सुरुरुरुरु', 'gliding along softly'], ['धेरै-धेरै', 'a lot']], bad = two.filter(([w, m]) => !(B.look(w) || { mean: '' }).mean.startsWith(m)); ok(!bad.length, 'two words said as one, a word said twice, and a drawn-out one: ' + bad.map(([w]) => w + ' is ' + (B.look(w) || {}).mean).join('; ')); }
@@ -53,7 +62,7 @@ ok(W.roman('घर') === 'ghar' && W.roman('गरेर') === 'garera' && W.rom
 // a word is shown the way it's sung, not in its dictionary form
 { const roman = [['बिरानी', 'birani'], ['माईली', 'maili'], ['डाली', 'daali'], ['सानी', 'sani'], ['मेरी', 'meri'], ['राम्रा', 'raamra'], ['झरी', 'jhari'], ['झर्‍यो', 'jharyo'], ['लेकको', 'lekko'], ['ज्यानले', 'jyanle'], ['घरकाे', 'gharko'], ['रैछ', 'raichha'], ['राम्री-राम्री', 'ramri-ramri'], ['भुईँतिर', 'bhuintira']];
   const bad = roman.filter(([w, r]) => { const x = B.look(w), a = x ? x.roman : W.roman(w); return a.replace(/aa/g, 'a') !== r.replace(/aa/g, 'a'); }); ok(!bad.length, 'roman letters follow the word that’s sung: ' + bad.map(([w, r]) => w + ' should be ' + r + ', is ' + (B.look(w) || {}).roman).join('; '));
-  const rows = text.split('\n').filter(l => l.trim() && l[0] !== '#').map(l => l.split('|').map(x => x.trim())), ends = []; rows.forEach(c => c[0].split('/').forEach(w => { const x = B.look(w); if (/[ीि]$/.test(w) && x && /o$/.test(x.roman)) ends.push(w); if (/ो$/.test(w) && x && /i$/.test(x.roman)) ends.push(w); }));
+  const rows = text.split('\n').filter(l => l.trim() && l[0] !== '#' && !isAbc(l)).map(l => l.split('|').map(x => x.trim())), ends = []; rows.forEach(c => c[0].split('/').forEach(w => { const x = B.look(w); if (/[ीि]$/.test(w) && x && /o$/.test(x.roman)) ends.push(w); if (/ो$/.test(w) && x && /i$/.test(x.roman)) ends.push(w); }));
   ok(!ends.length, 'no word in the bank ending in ी is shown ending in o, or the other way round: ' + ends.join(' ')); }
 { const f = w => { const x = B.look(w).from; return x ? x.w : null; };
   ok(f('बिरानी') === 'बिरानो' && f('गयो') === 'जानु' && f('मनमा') === 'मन' && f('मलाई') === 'म', 'and the dictionary word it comes from is named under it');

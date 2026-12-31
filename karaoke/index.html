@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=61">
+<link rel="stylesheet" href="../lib/look.css?v=62">
 <style>
 /* A Nepali night concert: the video is the big screen at the back, the words are out front, and the crowd jumps on every word.
    Nothing ever sits over the video. Everything that moves is transform or opacity and stops for anyone who turned motion down. */
@@ -170,12 +170,12 @@ body{overflow-x:hidden}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=61"></script>
-<script src="../lib/songs.js?v=61"></script>
+<script src="../lib/words.js?v=62"></script>
+<script src="../lib/songs.js?v=62"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 61; // `npm run bump` raises it with the other pages
+const VERSION = 62; // `npm run bump` raises it with the other pages
 const W = window.JWords, J = window.JSongs, esc = J.esc, $ = s => document.querySelector(s);
 const KEY = 'jhapat.karaoke';
 const LAG = 0.12;                              // seconds between a word being sung and the tap landing, when you're tapping along in time

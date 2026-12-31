@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=60">
+<link rel="stylesheet" href="../lib/look.css?v=61">
 <style>
 /* Sachin's own study page: one Nepali song a day, every word, every line, the whole song, then from memory. Calmer than the party
    player: the same colours, and nothing moves but the line being sung. */
@@ -186,13 +186,13 @@ details p{margin-top:8px}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=60"></script>
-<script src="../lib/songs.js?v=60"></script>
-<script src="../lib/meaning.js?v=60"></script>
+<script src="../lib/words.js?v=61"></script>
+<script src="../lib/songs.js?v=61"></script>
+<script src="../lib/meaning.js?v=61"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 60; // `npm run bump` raises it with the other pages
+const VERSION = 61; // `npm run bump` raises it with the other pages
 const W = window.JWords, J = window.JSongs, M = window.JMeaning, esc = J.esc, $ = s => document.querySelector(s);
 const LIST = 'dohori', KEY = 'jhapat.study';   // LIST: the playlist the daily song comes from (Nepali Dohori, from Sachin's Spotify list)
 const STEPS = [['listen', '🎧', 'Listen'], ['words', '🔤', 'Words'], ['lines', '📜', 'Lines'], ['story', '📖', 'Story'], ['heart', '🎤', 'By heart']];

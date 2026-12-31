@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=59">
+<link rel="stylesheet" href="../lib/look.css?v=60">
 <style>
 /* A Nepali night concert: the video is the big screen at the back, the words are out front, and the crowd jumps on every word.
    Nothing ever sits over the video. Everything that moves is transform or opacity and stops for anyone who turned motion down. */
@@ -60,6 +60,7 @@ body{overflow-x:hidden}
 .line.now{min-height:2.6em;align-content:center;animation:stepup .34s cubic-bezier(.2,.9,.3,1.15)}
 @keyframes stepup{from{transform:translateY(.95em) scale(.72);opacity:.45}}
 .line.next{font-size:max(17px,calc(var(--fs,34px)*.56));opacity:.62;margin-top:14px;pointer-events:none}
+.lean .line.next .e,.lean .line.next .rm,.lean .line.next .en{display:none}.only .line.next{display:none}
 .kw{border:0;background:none;padding:0 .06em;cursor:pointer;display:inline-grid;justify-items:center;position:relative;border-radius:12px;line-height:1.2;max-width:100%}
 .kw .e{font-size:.82em;line-height:1.15;height:1.15em;transition:transform .12s}
 .kw .d{font-family:var(--body);font-weight:800;padding:.06em .02em 0;background:linear-gradient(90deg,var(--gold-fill),var(--gold) 0) 0 0/var(--p,0%) 100% no-repeat,linear-gradient(var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 rgba(15,11,30,.9)) drop-shadow(0 0 10px rgba(15,11,30,.8))}
@@ -124,11 +125,14 @@ body{overflow-x:hidden}
   .bar{padding:8px 20px} .bar b{font-size:24px}
   .lines{padding-bottom:80px} .crowd{font-size:46px;bottom:6px} .hills{bottom:74px;height:110px;background-size:900px 110px}
 }
+@media (min-width:900px) and (min-height:621px) and (max-height:799px){ /* a laptop's window: a smaller video leaves the words their room */
+  .tv{width:min(56vw,calc(33vh*16/9))} .lines{padding:14px 12px 62px} .crowd{font-size:36px} .hills{bottom:46px;height:60px;background-size:640px 60px}
+}
 @media (max-height:620px) and (min-width:600px){ /* a phone on its side: the video on the left, the words on the right */
   #show{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);grid-template-rows:auto 1fr auto}
   .bar{grid-column:1/-1;padding:2px 10px} .tv{align-self:center} .stage{grid-row:2/4;grid-column:2} .keys{grid-column:1;border:0} .lights{display:none}
 }
-@media (max-height:700px) and (max-width:599px){.crowd{font-size:26px}.lines{padding-bottom:44px}.hills{bottom:38px}.keys .btn{min-height:46px}}
+@media (max-height:700px) and (max-width:599px){.crowd{font-size:26px}.lines{padding-bottom:44px}.hills{bottom:34px;height:44px;background-size:400px 44px}.keys .btn{min-height:46px}}
 @media (prefers-reduced-motion:reduce){.fly,.beam{display:none}}
 </style>
 </head>
@@ -165,12 +169,12 @@ body{overflow-x:hidden}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=59"></script>
-<script src="../lib/songs.js?v=59"></script>
+<script src="../lib/words.js?v=60"></script>
+<script src="../lib/songs.js?v=60"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 59; // `npm run bump` raises it with the other pages
+const VERSION = 60; // `npm run bump` raises it with the other pages
 const W = window.JWords, J = window.JSongs, esc = J.esc, $ = s => document.querySelector(s);
 const KEY = 'jhapat.karaoke';
 const LAG = 0.12;                              // seconds between a word being sung and the tap landing, when you're tapping along in time
@@ -230,7 +234,7 @@ function leave() { if (tube) tube.pause(); cur = null; $('#show').hidden = true;
 
 /* drawing the words */
 const wide = () => window.innerWidth >= 900;
-function size(l) { const w = Math.min($('#stage').clientWidth || window.innerWidth, 1200) - 24, n = Math.max(8, l.x.length + l.words.length); return Math.round(Math.max(27, Math.min(wide() ? 68 : 46, w * (wide() ? 1.8 : 2.5) / n, wide() ? $('#stage').clientHeight / 5.1 || 68 : 46))); }
+function size(l) { const w = Math.min($('#stage').clientWidth || window.innerWidth, 1200) - 24, n = Math.max(8, l.x.length + l.words.length); return Math.round(Math.max(27, Math.min(wide() ? 68 : 46, w * (wide() ? 1.8 : 2.5) / n, wide() ? ($('#stage').clientHeight - 90) / 4.3 || 68 : 46))); }
 function wordHTML(o, i, j) {
   const both = S.script === 'both', rom = S.script === 'roman' && o.rm;
   return '<button class="kw" data-act="say" data-arg="' + i + ':' + j + '" data-j="' + j + '"><span class="e">' + ((o.r && o.r.emoji) || '') + '</span><span class="d">' + esc(rom ? W.bare(o.rm) || o.w : o.w) + '</span>' + (both && o.rm ? '<span class="rm">' + esc(o.rm) + '</span>' : '') + (S.en ? '<span class="en">' + esc(o.r ? o.r.short : '') + '</span>' : '') + '</button>';
@@ -239,8 +243,18 @@ const lineHTML = (l, cls) => '<div class="line ' + cls + '" style="--fs:' + size
 const nextSung = i => { for (let k = i + 1; k < cur.L.length; k++) if (cur.L[k].x) return cur.L[k]; return null; };
 function paint(i) { // line i out front with the next one under it; a gap in the singing shows the band and counts the singer in
   cur.at = i; cur.w = -1; const l = cur.L[i], n = nextSung(i), box = $('#lines');
-  if (!l || !l.x || cur.gap) { box.innerHTML = '<div class="gapnote"><div class="band" aria-hidden="true">' + BAND.map((b, k) => '<i style="--i:' + k + '">' + b + '</i>').join('') + '</div><div class="count" id="count" aria-hidden="true"><i></i><i></i><i></i></div></div>' + (n ? lineHTML(n, 'next') : ''); box.querySelectorAll('.line').forEach(even); return; }
-  box.innerHTML = lineHTML(l, 'now') + (n ? lineHTML(n, 'next') : ''); box.querySelectorAll('.line').forEach(even);
+  if (!l || !l.x || cur.gap) { box.innerHTML = '<div class="gapnote"><div class="band" aria-hidden="true">' + BAND.map((b, k) => '<i style="--i:' + k + '">' + b + '</i>').join('') + '</div><div class="count" id="count" aria-hidden="true"><i></i><i></i><i></i></div></div>' + (n ? lineHTML(n, 'next') : ''); fit(box); return; }
+  box.innerHTML = lineHTML(l, 'now') + (n ? lineHTML(n, 'next') : ''); fit(box);
+}
+function fit(box) { // everything on the stage stays in view: smaller letters first, then the next line without its extras, then this line alone
+  const L = [...box.querySelectorAll('.line')], room = $('#stage').clientHeight, big = L.map(el => parseFloat(el.style.getPropertyValue('--fs')));
+  const set = (k, least) => L.forEach((el, i) => { el.style.setProperty('--fs', Math.max(Math.min(least, big[i]), Math.floor(big[i] * k)) + 'px'); el.style.maxWidth = ''; even(el); });
+  box.classList.remove('lean', 'only'); L.forEach(even); if (!room || !L.length) return;
+  for (const [c, least] of [['', 24], ['lean', 20], ['only', 15]]) {
+    let k = 1; if (c) { box.classList.add(c); set(k, least); }
+    for (let n = 0; n < 5 && box.offsetHeight > room; n++) { k *= Math.max(0.7, Math.min(0.96, room / box.offsetHeight)); set(k, least); }
+    if (box.offsetHeight <= room) return;
+  }
 }
 function even(el) { // a line that wraps gets rows of about the same length, not one word left over
   const ws = [...el.children].map(x => x.offsetWidth), room = el.clientWidth, gap = parseFloat(el.style.getPropertyValue('--fs')) * (el.classList.contains('next') ? 0.19 : 0.34), sum = ws.reduce((a, b) => a + b + gap, 0); if (!room || sum <= room) return;

@@ -40,6 +40,14 @@ async sing() {
   click('[data-act="next"]'); ok(near(yt.seeks[yt.seeks.length - 1], 40 + 1.5 - 0.8), 'next skips over the gap to the next line'); yt.t = 1.5 + 19; click('[data-act="prev"]'); ok([14, 18].some(t => near(yt.seeks[yt.seeks.length - 1], t + 1.5 - 0.8)), 'and back goes to a line before');
   click('#slowBtn'); ok(yt.rate === 0.75 && d.querySelector('#slowBtn').getAttribute('aria-pressed') === 'true', 'Slow plays at three-quarter speed'); click('#slowBtn');
 
+  /* A small screen (jsdom draws nothing, so the heights are made up): letters get smaller, then the next line loses its extras, then this line stands alone. */
+  { let room = 0; const H = w.HTMLElement.prototype, box = d.querySelector('#lines'), fs = x => parseFloat(x.style.getPropertyValue('--fs')), lines = () => [...box.querySelectorAll('.line')];
+    const tall = () => lines().reduce((a, x) => a + (x.matches('.next') ? (box.classList.contains('only') ? 0 : fs(x) * (box.classList.contains('lean') ? 1 : 3)) : fs(x) * 5), 0), was = ['offsetHeight', 'clientHeight'].map(k => Object.getOwnPropertyDescriptor(H, k) || Object.getOwnPropertyDescriptor(w.Element.prototype, k));
+    Object.defineProperty(H, 'offsetHeight', { configurable: true, get() { return this.id === 'lines' ? tall() : 0; } }); Object.defineProperty(H, 'clientHeight', { configurable: true, get() { return this.id === 'stage' ? room : 0; } });
+    yt.t = 1.5 + 15; await until(() => first() === 'आकाशमा'); click('[data-act="settings"]'); const got = [600, 400, 150, 100].map(r => { room = r; click('[data-act="script"][data-arg="dev"]'); click('[data-act="script"][data-arg="both"]'); return [tall() <= r, box.className.replace('lines', '').trim(), fs(lines()[0])]; });
+    ok(got.every(g => g[0]) && got.map(g => g[1]).join('|') === '||lean|lean only' && got[0][2] > got[1][2] && got[1][2] > got[2][2], 'the words fit the screen they’re on: ' + JSON.stringify(got));
+    delete H.offsetHeight; delete H.clientHeight; was.forEach((x, n) => { if (x && !['offsetHeight', 'clientHeight'][n] in H) Object.defineProperty(H, ['offsetHeight', 'clientHeight'][n], x); }); click('[data-act="script"][data-arg="both"]'); click('[data-act="hide"]'); }
+
   yt.t = 1.5 + 15; await until(() => first() === 'आकाशमा'); click('[data-act="settings"]'); click('[data-act="script"][data-arg="roman"]'); ok(first() === 'aakashma' && !d.querySelector('.line.now .rm'), 'roman letters only: ' + first());
   click('[data-act="script"][data-arg="dev"]'); ok(first() === 'आकाशमा' && !d.querySelector('.line.now .rm'), 'or Nepali only'); click('[data-act="script"][data-arg="both"]');
   click('[data-act="en"][data-arg="1"]'); ok(d.querySelector('.line.now .en').textContent === 'in sky', 'or English under every word'); click('[data-act="en"][data-arg="0"]');

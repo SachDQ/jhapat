@@ -45,7 +45,8 @@ function open(page, opts) {
   return { w, d, yt, db, click, type, sleep, until, up, text };
 }
 /* The database for someone signed in at the studio: tables = { word_times: { songId: row }, song_notes: {…} }; error answers every call with that error. */
-const sbOf = (signedIn, tables, error) => ({ auth: { getSession: async () => ({ data: { session: signedIn ? { user: { id: 'u1' } } : null } }) }, from: t => ({
-  select: () => ({ then: done => done(error ? { data: null, error } : { data: Object.values(tables[t] || {}).map(r => Object.assign({ left: r.notes && r.notes.left }, r)), error: null }), eq: (c, id) => ({ maybeSingle: async () => (error ? { error } : { data: (tables[t] || {})[id] || null, error: null }) }) }),
-  upsert: async row => { if (error) return { error }; (tables[t] = tables[t] || {})[row.song_id] = row; return { error: null }; } }) });
+const sbOf = (signedIn, tables, error) => { let asked = 0; const rows = (t, a, b) => { asked++; return error ? { data: null, error } : { data: Object.values(tables[t] || {}).map(r => Object.assign({ left: r.notes && r.notes.left }, r)).slice(a || 0, Math.min(b === undefined ? Infinity : b + 1, (a || 0) + 1000)), error: null }; }; // 1,000 rows at most, like the real one
+  return { asked: () => asked, auth: { getSession: async () => ({ data: { session: signedIn ? { user: { id: 'u1' } } : null } }) }, from: t => ({
+    select: () => { const q = { then: done => done(rows(t)), order: () => q, range: async (a, b) => rows(t, a, b), eq: (c, id) => ({ maybeSingle: async () => (error ? { error } : { data: (tables[t] || {})[id] || null, error: null }) }) }; return q; },
+    upsert: async row => { if (error) return { error }; (tables[t] = tables[t] || {})[row.song_id] = row; return { error: null }; } }) }; };
 module.exports = { open, makeDb, sbOf, sleep, rd, ROOT };

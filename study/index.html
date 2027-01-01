@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&family=Yatra+One&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="../lib/look.css?v=64">
+<link rel="stylesheet" href="../lib/look.css?v=65">
 <style>
 /* Sachin's own study page: one Nepali song a day, every word, every line, the whole song. Calmer than the party player: the same colours, and
    nothing moves but the line being sung. */
@@ -44,6 +44,7 @@
 .songrow b{display:block;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .songrow span.a{display:block;color:var(--muted);font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tag{font:800 12px/1 var(--body);border-radius:999px;padding:6px 9px;background:var(--raise);color:var(--muted);white-space:nowrap}
+.scopes{flex-wrap:nowrap;margin-top:12px} .scopes .btn{flex:1 1 auto;padding:11px 8px;white-space:nowrap} .scopes .n{font-weight:600;opacity:.7}
 .tag.on{background:rgba(255,164,27,.18);color:var(--gold)} .tag.ok{background:rgba(126,226,168,.16);color:var(--ok)}
 
 /* a song */
@@ -202,13 +203,13 @@ details p{margin-top:8px}
 </div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Word" hidden></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../lib/words.js?v=64"></script>
-<script src="../lib/songs.js?v=64"></script>
-<script src="../lib/meaning.js?v=64"></script>
+<script src="../lib/words.js?v=65"></script>
+<script src="../lib/songs.js?v=65"></script>
+<script src="../lib/meaning.js?v=65"></script>
 <script>
 (() => {
 'use strict';
-const VERSION = 64; // `npm run bump` raises it with the other pages
+const VERSION = 65; // `npm run bump` raises it with the other pages
 const W = window.JWords, J = window.JSongs, M = window.JMeaning, esc = J.esc, $ = s => document.querySelector(s);
 const LIST = 'dohori', KEY = 'jhapat.study';   // LIST: the playlist the daily song comes from (Nepali Dohori, from Sachin's Spotify list)
 const STEPS = [['listen', '🎧', 'Listen'], ['words', '🔤', 'Words'], ['lines', '📜', 'Lines'], ['story', '📖', 'Story']];
@@ -288,6 +289,12 @@ const toJudge = P => P.words.filter(x => !x.small && !(S.words[x.k] && (S.words[
 
 /* ---------- songs ---------- */
 const byId = id => CAT && CAT.songs.find(s => s.id === id);
+/* songs whose every line has a meaning: put in here, or in the database from any device (editors only) */
+let away = new Set(), awayAsked = false;
+const hasNotes = id => away.has(id) || !!(J.mine.notes[id] && !J.mine.notes[id].left), withNotes = () => CAT.songs.filter(s => hasNotes(s.id)), pool = () => (scope === 'all' ? CAT.songs : scope === 'ready' ? withNotes() : listSongs());
+async function getAway() { // once, when the song list opens; someone typing in the search box isn't interrupted
+  if (awayAsked) return; awayAsked = true; const A = await J.noted(); if (!A.size) return; away = A; if (cur || tab !== 'songs' || quiz) return;
+  if (document.activeElement && document.activeElement.id === 'q') { $('#scopes').innerHTML = scopesHTML(); $('#songlist').innerHTML = songList(J.find(pool(), q)); } else render(); }
 const listSongs = () => { const p = CAT && CAT.playlists.find(x => x.id === LIST); return p ? p.songs.map(byId).filter(Boolean) : []; };
 function daily() { // today's song: the one picked, until it's finished; then the next one on the list from the next day on
   const L = listSongs(); if (!L.length) return null;
@@ -298,7 +305,7 @@ function daily() { // today's song: the one picked, until it's finished; then th
 const nextUp = not => listSongs().find(s => s.id !== not && !(seen(s.id) && seen(s.id).done)) || null;
 const doneSteps = id => { const st = seen(id); return st ? STEPS.filter(x => st.steps[x[0]]).length : 0; };
 const back = st => !!(st && st.done && st.due <= today()); // finished before, and due to be heard again
-function tagOf(id) { const st = seen(id); if (st && st.done) return back(st) ? '<span class="tag on">Hear again</span>' : '<span class="tag ok">Done</span>'; const n = doneSteps(id); return n ? '<span class="tag on">' + n + ' of ' + STEPS.length + '</span>' : ''; }
+function tagOf(id) { const st = seen(id); if (st && st.done) return back(st) ? '<span class="tag on">Hear again</span>' : '<span class="tag ok">Done</span>'; const n = doneSteps(id); return n ? '<span class="tag on">' + n + ' of ' + STEPS.length + '</span>' : tab === 'songs' && scope === 'all' && hasNotes(id) ? '<span class="tag" title="Every line has its meaning">📖</span>' : ''; }
 const rowHTML = s => { const c = J.cover(s); return '<button class="songrow" data-act="open" data-arg="' + esc(s.id) + '">' + (c ? '<img src="' + c + '" alt="" loading="lazy" width="84" height="47">' : '<span class="no"></span>') + '<span style="min-width:0"><b>' + esc(s.title) + '</b><span class="a">' + esc(s.artist || '') + '</span></span>' + tagOf(s.id) + '</button>'; };
 
 /* ---------- the home tabs ---------- */
@@ -306,7 +313,7 @@ let q = '', scope = 'list', wq = '', shown = 40, missing = null, quiz = null;
 function render() {
   if (!B || !CAT) return;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.arg === tab)));
-  streak(); $('#view').innerHTML = quiz ? quizHTML() : tab === 'songs' ? songsHTML() : tab === 'words' ? wordsHTML() : tab === 'meanings' ? meaningsHTML() : todayHTML(); if (tab === 'meanings') getLyrics();
+  streak(); $('#view').innerHTML = quiz ? quizHTML() : tab === 'songs' ? songsHTML() : tab === 'words' ? wordsHTML() : tab === 'meanings' ? meaningsHTML() : todayHTML(); if (tab === 'meanings') getLyrics(); if (tab === 'songs') getAway();
 }
 function todayHTML() {
   const s = daily(), L = listSongs(), d = due(), again = songsDue().map(byId).filter(Boolean); let h = '';
@@ -324,10 +331,11 @@ function todayHTML() {
     '<label class="sr" for="paste">Progress copied from another device</label><textarea class="field" id="paste" rows="2" style="margin-top:10px" placeholder="Paste progress here"></textarea><button class="btn" style="margin-top:8px" data-act="putAll">Put it in</button></details>';
   return h;
 }
+const scopesHTML = () => { const n = withNotes().length, b = (k, x, c) => '<button class="btn" data-act="scope" data-arg="' + k + '" aria-pressed="' + (scope === k) + '">' + x + ' <span class="n">' + c.toLocaleString('en') + '</span></button>';
+  return b('list', 'Dohori', listSongs().length) + b('all', 'All', CAT.songs.length) + (n ? b('ready', '📖 Meanings', n) : ''); };
 function songsHTML() {
-  const base = scope === 'list' ? listSongs() : CAT.songs, L = J.find(base, q);
-  return '<div class="row" style="margin-top:12px"><button class="btn" data-act="scope" data-arg="list" aria-pressed="' + (scope === 'list') + '">My dohori list</button><button class="btn" data-act="scope" data-arg="all" aria-pressed="' + (scope === 'all') + '">All ' + CAT.songs.length.toLocaleString('en') + ' songs</button></div>' +
-    '<label class="sr" for="q">Find a song</label><input class="field" style="margin-top:10px" type="search" id="q" placeholder="Find a song or artist" value="' + esc(q) + '" autocomplete="off"><section class="card" id="songlist">' + songList(L) + '</section>';
+  return '<div class="row scopes" id="scopes" role="group" aria-label="Which songs">' + scopesHTML() + '</div>' + (scope === 'ready' ? '<p class="muted small" style="margin-top:8px">Every line of these songs is explained.</p>' : '') +
+    '<label class="sr" for="q">Find a song</label><input class="field" style="margin-top:10px" type="search" id="q" placeholder="Find a song or artist" value="' + esc(q) + '" autocomplete="off"><section class="card" id="songlist">' + songList(J.find(pool(), q)) + '</section>';
 }
 const songList = L => (L.length ? L.slice(0, shown).map(rowHTML).join('') + (L.length > shown ? '<button class="btn wide" style="margin-top:10px" data-act="more">Show more</button>' : '') : '<p class="empty">No song by that name in Jhapat yet.</p>');
 function wordsHTML() {
@@ -564,11 +572,11 @@ function storyHTML() {
 /* ---------- meanings: prompts for ChatGPT, a few songs at a time ----------
    The songs on the list, cut into batches in list order; a batch's prompt holds only what's still missing. Answers can come back in any order, several
    at once: every song carries its ID, so each answer finds its own. */
-const LY = new Map(); let lyState = '', away = new Set(), bat = -1, said = ''; // LY: songId → its lines; away: songs another device has put in the database; said: what the last answer brought
+const LY = new Map(); let lyState = '', bat = -1, said = ''; // LY: songId → its lines; said: what the last answer brought
 async function getLyrics() {
   const want = listSongs().map(s => s.id).filter(id => !LY.has(id)), show = () => { if (tab === 'meanings' && !cur) render(); }; if (!want.length || lyState) return; lyState = 'busy';
   const L = await J.lyrics(want); lyState = L ? '' : 'off'; if (L) { want.forEach(id => LY.set(id, { s: byId(id), uniq: [], order: [] })); L.forEach(s => LY.set(s.id, Object.assign(cut(s), { s }))); }
-  show(); if (L) { away = await J.noted(); if (away.size) show(); }
+  show(); if (L) { const A = await J.noted(); if (A.size) { away = A; show(); } }
 }
 const leftOf = id => { const x = LY.get(id), N = J.mine.notes[id]; return !N && away.has(id) ? [] : x.uniq.filter(u => !(N && N.lines && N.lines[u.key])).map(u => u.u); }; // a song's lines that have no meaning yet
 const batches = () => { const ids = listSongs().map(s => s.id), out = []; for (let i = 0; i < ids.length; i += S.batch) out.push(ids.slice(i, i + S.batch)); return out; };
@@ -731,7 +739,7 @@ function putAll(t) { let o = null; try { o = JSON.parse(t); } catch (e) {} if (!
   Object.assign(S.days, o.days); if (o.pick) S.pick = o.pick; save(); render(); toast('Your progress is here now.'); }
 let typeT = null;
 document.addEventListener('input', e => { const el = e.target, v = el.value;
-  if (el.id === 'q') { q = v; shown = 40; $('#songlist').innerHTML = songList(J.find(scope === 'list' ? listSongs() : CAT.songs, q)); }
+  if (el.id === 'q') { q = v; shown = 40; $('#songlist').innerHTML = songList(J.find(pool(), q)); }
   else if (el.id === 'wq') { wq = v; const ks = Object.keys(S.words).filter(k => S.words[k].k || S.words[k].due).map(face).filter(f => [f.w, f.roman, f.mean].some(x => x.toLowerCase().includes(wq.toLowerCase()))); $('#wordlist').innerHTML = wordRows(ks) || '<p class="empty">No word like that yet.</p>'; }
   else if (el.id === 'mean' && cur) { cur.st.lines[el.dataset.key] = v; later(); } else if (el.id === 'whole' && cur) { cur.st.say = v; later(); }
   else if (el.id === 'answer') { if (v.trim().length > 30 && (e.inputType === 'insertFromPaste' || /\}\s*(```)?\s*$/.test(v))) take(v).then(no => { if (no) toast(NOT[no]); }); }
